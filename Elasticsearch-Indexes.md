@@ -20,6 +20,7 @@ This index contains the assessment of the strategic indicators.
 
 ## Product factors and process factors
 This index contains the assessment of the factors.
+
 **Name of the index**: `factors.suffix`
 
 **Attributes**:
@@ -37,9 +38,9 @@ This index contains the assessment of the factors.
 ## Assessed metrics
 This index contains the assessment of the metrics.
 
-** Name of the index**: `metrics.suffix`
+**Name of the index**: `metrics.suffix`
 
-** Attributes**:
+**Attributes**:
 * project (keyword)
 * metric (keyword)
 * evaluationDate (date)
@@ -54,9 +55,9 @@ This index contains the assessment of the metrics.
 ## Relations
 This index contains the information about how the assessment has been calculated, which elements and weights has been used in an especific assessment. For example for factor1, the index contains one entry per each metric used in its computation and the computation details.
 
-** Name of the index **: `relations.suffix`
+**Name of the index**: `relations.suffix`
 
-** Attributes**:
+**Attributes**:
 * evaluationDate (date)
 * project (keyword)
 * relation(keyword)
