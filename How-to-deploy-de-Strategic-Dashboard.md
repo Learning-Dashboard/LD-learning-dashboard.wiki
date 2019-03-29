@@ -1,4 +1,4 @@
-Q-Rapids Dashboard is a web application developed with Java. Some data is stored in a PostgreSQL database and some in an Elasticsearch Cluster. It is composed by 3 components
+Q-Rapids Dashboard is a web application developed with Java. Some data is stored in a PostgreSQL database and some in an Elasticsearch Cluster. It is composed by 4 components:
 * **qrapids-dasboard**: web application providing all the functionality
 * **qrapids-si_assessment-rest**: RESTful services providing strategic indicators assessment using Bayesian Networks instead of an average
 * **qrapids-forecast-rest**: RESTful service prodiding prediction functionality
