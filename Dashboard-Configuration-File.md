@@ -1,7 +1,7 @@
 The dashboard is configuring using an `application.properties` file. If you are using Tomcat as a Web Server, this file is located at: `<Tomcat folder>\webapps\qrapids-dasbhoard-X.Y.Z\ WEB-INF\classes`.
 
 ### **#Local database connection**
-**spring.datasource.url=** jdbc:postgresql://<postgresql IP>:<postgresql PORT>/qrdashboard
+**spring.datasource.url=** `jdbc:postgresql://<postgresql IP>:<postgresql PORT>/<DATABASE NAME>`
 **spring.datasource.username=**<postgresql user>
 **spring.datasource.password=**<postgresql password>
 
