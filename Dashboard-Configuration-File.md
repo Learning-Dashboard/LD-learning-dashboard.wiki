@@ -27,7 +27,7 @@ The dashboard is configuring using an `application.properties` file. If you are 
 ### #Forecast connection – prediction RESTful services
 **forecast.url=**`<FORECAST SERVICES URL>`
 
-**forecast.technique=**default technique to be applied for forecasting. The possible values are: ARIMA, ARIMA_FORCE_SEASONALITY, THETA, ETS, ETSDAMPED, BAGGEDETS, STL, NN, HYBRID, PROPHET)
+**forecast.technique=** default technique to be applied for forecasting. The possible values are: ARIMA, ARIMA_FORCE_SEASONALITY, THETA, ETS, ETSDAMPED, BAGGEDETS, STL, NN, HYBRID, PROPHET)
 
 ### #SI Assessment connection - si_asssessment RESTful services
 **assessSI.url=**`<SI_ASSESSMENT SERVICES URL>`
