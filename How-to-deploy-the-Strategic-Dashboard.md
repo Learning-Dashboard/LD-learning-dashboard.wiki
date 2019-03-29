@@ -36,11 +36,12 @@ The installation package should contain 4 war files  and one text file containin
 1. Configure forecasting 
 `Rserve.host=<RSERVER IP>`<br>
 `Rserve.port=<RSERVER PORT>`<br>
-`Rscripts.location=<RSCRIP_FOLDER>/NewTimeSeriesFunctions.R`
+`Rscripts.location=<RSCRIP_FOLDER>/TimeSeriesFunctions-X.Y.X.R`
 1. Installing some R packages, from an R console<br>
 `>install.packages("Rserve")`<br>
 `>install.packages("forecast")`<br>
 `>install.packages("elastic")`<br>
+`>install.packages("prophet")`<br>
 `>install.packages("forecastHybrid")`<br>
 
 The Rserve is already prepared to be run:<br>
