@@ -19,14 +19,20 @@ The data is ingested and analysed by the following components
 * Q-Rapids Data Analysis component ([qrapids-eval](https://github.com/q-rapids/qrapids-eval))
 
 # Deployment Steps
+The installation package should contain 4 war files (**qrapids-dashboard-X.Y.X.war**, **qrapids-forescast-rest-X.Y.X.war**,  **qrapids-si_assessment-X.Y.X.war**, and **qrapids-backlog-XXX.war**) and one text file containing some R scripts (**TimeSeriesFunctions-X.Y.X.R**)
+
+
 ## Step 1: Deploy Strategic Indicators Assessment RESTful services
-1. Deploy qrapids-si_assessment-rest.war in your Web Server
+1. Deploy **qrapids-si_assessment-X.Y.X.war** in your Web Server
 
 ## Step 2: Deploy Forecasting RESTful services
-1. Deploy qrapids-forecast-rest.war in your Web Server
+1. Deploy **qrapids-forescast-rest-X.Y.X.war** in your Web Server
+1. Copy **TimeSeriesFunctions-X.Y.X.R** to a accesible folder (RSCRIP_FOLDER)
+1. Configure forecasting 
 `Rserve.host=<RSERVER IP>`<br>
 `Rserve.port=<RSERVER PORT>`<br>
-1. Installing some R packages<br>
+`Rscripts.location=<RSCRIP_FOLDER>/NewTimeSeriesFunctions.R`
+1. Installing some R packages, from an R console<br>
 `>install.packages("Rserve")`<br>
 `>install.packages("forecast")`<br>
 `>install.packages("elastic")`<br>
@@ -40,14 +46,13 @@ By default, Rserve will start the server listening on the 6311 port. You can cha
 `>Rserve(port=6312)`
 
 ## Step 3: Deploy Backlog RESTful services
-1. Deploy the corresponding qrapids-backlog-XXX.war in your Web Server
+1. Deploy the corresponding **qrapids-backlog-XXX.war** in your Web Server
 
 ## Step 4: Deploy Dashboard web application
 1. Create a database in the PostgreSQL database system:<br>
 `CREATE DATABASE qrdashboard;`
-1. Deploy the qrapids-dashbaord.war in your Web Server
-
-Details about the dashboard configuration are in [[Dashboard Configuration file]]
+1. Deploy the **qrapids-dashboard-X.Y.X.war** in your Web Server
+1. Configure the dashboard. Details about the dashboard configuration are in [[Dashboard Configuration file]]
 
 
 
