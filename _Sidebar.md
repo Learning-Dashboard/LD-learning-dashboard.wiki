@@ -3,6 +3,4 @@
 
 
 ### Developers
-[[How to setup the develepment enviroment]]<br>
-[[How to build]]<br>
-[[How to deploy]]<br>
+[[How to deploy de Strategic Dashboard]]<br>
