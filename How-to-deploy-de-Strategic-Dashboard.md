@@ -65,35 +65,35 @@ Check if you have the indexes for each product you have configured for the **qra
 
 `PUT strategic_indicators.default`<br>
 `{`<br>
-    `"aliases": {},`<br>
-    `"mappings": {`<br>
-      `"strategic_indicators": {`<br>
-        `"properties": {`<br>
-          `"datasource": {`<br>
-            `"type": "keyword"`<br>
-          `},`<br>
-          `"description": {`<br>
-            `"type": "text"`<br>
-          `},`<br>
-          `"evaluationDate": {`<br>
-            `"type": "date"`<br>
-          `},`<br>
-          `"strategic_indicator":{`<br>
-            `"type": "keyword"`<br>
-          `},`<br>
-          `"name": {`<br>
-            `"type": "keyword"`<br>
-          `},`<br>
-          `"project": {`<br>
-            `"type": "keyword"`<br>
-          `},`<br>
-          `"value": {`<br>
-            `"type": "double"`<br>
-          `}`<br>
-        `}`<br>
-      `}`<br>
-    `}`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`"aliases": {},`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`"mappings": {`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"strategic_indicators": {`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"properties": {`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"datasource": {`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"type": "keyword"`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`},`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"description": {`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"type": "text"`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`},`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"evaluationDate": {`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"type": "date"`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`},`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"strategic_indicator":{`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"type": "keyword"`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`},`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"name": {`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"type": "keyword"`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`},`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"project": {`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"type": "keyword"`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`},`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"value": {`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"type": "double"`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`}`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`}`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`}`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`}`<br>
 `}`<br>
 
-
+Detailed information aobut the Elasticsearch indexes accessed by the dashboard in [[Elasticsearch Indexes]]
 
