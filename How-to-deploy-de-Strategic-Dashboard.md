@@ -1,0 +1,57 @@
+Q-Rapids Dashboard is a web application developed with Java. Some data is stored in a PostgreSQL database and some in an Elasticsearch Cluster. It is composed by 3 components
+* qrapids-dasboard: web application providing all the functionality
+* qrapids-si_assessment-rest: RESTful services providing strategic indicators assessment using Bayesian Networks instead of an average
+* qrapids-forecast-rest: RESTful service prodiding prediction functionality
+* qrapids-backlog-XXX: RESTful services to export the quality requirements to the specific tools that manage the backlog. For instance [qrapids-backlog-openproject](https://github.com/q-rapids/qrapids-backlog-openproject) if the backlog is managed in OpenProject or https://github.com/q-[qrapids-backlog-jira](https://github.com/q-rapids/qrapids-backlog-jira)rapids/qrapids-backlog-jira if the backlog is managed in Jira.
+
+# Requisites
+The requisites to deploy Q-Rapids Dashboard are:
+* A web server, e.g. Tomcat
+* Oracle Java JRE
+* PostgreSQL, an open source object-relational database system. The information that you are going to need to configure the connection to the database is: URL and PORT where PostgreSQL is accessible, username, and password
+* Elastic Search
+* R Server
+* PABRE restfull services
+
+# Other Q-Rapids components
+The data is ingested and analysed by the following components
+* Q-Rapids Source Data Connectors ([qrapids-connect](https://github.com/q-rapids/qrapids-connect))
+* Q-Rapids Data Analysis component ([qrapids-eval](https://github.com/q-rapids/qrapids-eval))
+
+# Deployment Steps
+## Step 1: Deploy Strategic Indicators Assessment RESTful services
+1. Deploy qrapids-si_assessment-rest.war in your Web Server
+
+## Step 2: Deploy Forecasting RESTful services
+1. Deploy qrapids-forecast-rest.war in your Web Server
+1. Configure the connection to R in the application.properties file
+`# Configuration for the connection to the Rserver`
+`Rserve.host=<RSERVER IP>`
+`Rserve.port=<RSERVER PORT>`
+1. Installing some R packages
+`>install.packages("Rserve")`
+`>install.packages("forecast")`
+`>install.packages("elastic")`
+`>install.packages("forecastHybrid")`
+
+The Rserve is already prepared to be run:
+`> library(Rserve)`
+`> Rserve()`
+
+By default, Rserve will start the server listening on the 6311 port. You can change it if you prefer to use another port with the parameter “port”:
+`>Rserve(port=6312)`
+
+## Step 3: Deploy Backlog RESTful services
+1. Deploy the corresponding qrapids-backlog-XXX.war in your Web Server
+
+## Step 4: Deploy Dashboard web application
+1. Create a database in the PostgreSQL database system:
+`CREATE DATABASE qrdashboard;`
+1. Deploy the qrapids-dashbaord.war in your Web Server
+
+Details about the dashboard configuration are in a separate page.
+
+
+
+
+
