@@ -1,33 +1,26 @@
 The dashboard is configuring using an `application.properties` file. If you are using Tomcat as a Web Server, this file is located at: `<Tomcat folder>\webapps\qrapids-dasbhoard-X.Y.Z\ WEB-INF\classes`.
 
 ### #Local database connection
-**spring.datasource.url=** `jdbc:postgresql://<postgresql IP>:<postgresql PORT>/<DATABASE NAME>`
-
-**spring.datasource.username=**`<postgresql user>`
-
-**spring.datasource.password=**`<postgresql password>`
+**spring.datasource.url=** `jdbc:postgresql://<postgresql IP>:<postgresql PORT>/<DATABASE NAME>`<br>
+**spring.datasource.username=**`<postgresql user>`<br>
+**spring.datasource.password=**`<postgresql password>`<br>
 
 
 ### #QMA (Quality Model Assessment), connection to the elasticsearch
-**qma.ip=**`AAA.BB.CC.CC`
-
-**qma.port=**`XXX`
-
-**qma.path=**`YYY`
-
-**qma.prefix**=prefix used in the indexes name(if necessary)
-
-**qma.username=**(if necessary)
-
-**qma.password=**(if necessary)
+**qma.ip=**`AAA.BB.CC.CC`<br>
+**qma.port=**`XXX`<br>
+**qma.path=**`YYY`<br>
+**qma.prefix**=prefix used in the indexes name(if necessary)<br>
+**qma.username=**(if necessary)<br>
+**qma.password=**(if necessary)<br>
 
 ### #URL where the raw data dashboards are accessible
-**rawdata.dashboard=**`<KIBANA IP>:<KIBANA PORT>/app/kibana#/dashboards?_g=()`
+**rawdata.dashboard=**`<KIBANA IP>:<KIBANA PORT>/app/kibana#/dashboards?_g=()`<br>
 
 ### #Forecast connection – prediction RESTful services
-**forecast.url=**`<FORECAST SERVICES URL>`
+**forecast.url=**`<FORECAST SERVICES URL>`<br>
 
-**forecast.technique=** default technique to be applied for forecasting. The possible values are: ARIMA, ARIMA_FORCE_SEASONALITY, THETA, ETS, ETSDAMPED, BAGGEDETS, STL, NN, HYBRID, PROPHET)
+**forecast.technique=** default technique to be applied for forecasting. The possible values are: ARIMA, ARIMA_FORCE_SEASONALITY, THETA, ETS, ETSDAMPED, BAGGEDETS, STL, NN, HYBRID, PROPHET)<br>
 
 ### #SI Assessment connection - si_asssessment RESTful services
 **assessSI.url=**`<SI_ASSESSMENT SERVICES URL>`
@@ -39,6 +32,5 @@ The dashboard is configuring using an `application.properties` file. If you are 
 **backlog.url=**`<NEW ISSUE END POINT>`
 
 ### Web Server
-**server.url=**`<DASHBOARD SERVICE URL>`
-
+**server.url=**`<DASHBOARD SERVICE URL>`<br>
 **server.port=**`<WEBSERVER PORT>`
