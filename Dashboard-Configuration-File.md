@@ -2,8 +2,8 @@ The dashboard is configuring using an `application.properties` file. If you are 
 
 ### **#Local database connection**
 **spring.datasource.url=** `jdbc:postgresql://<postgresql IP>:<postgresql PORT>/<DATABASE NAME>`
-**spring.datasource.username=**<postgresql user>
-**spring.datasource.password=**<postgresql password>
+**spring.datasource.username=**`<postgresql user>`
+**spring.datasource.password=**`<postgresql password>`
 
 **#QMA (Quality Model Assessment), connection to the elasticsearch **
 qma.ip=AAA.BB.CC.CC
