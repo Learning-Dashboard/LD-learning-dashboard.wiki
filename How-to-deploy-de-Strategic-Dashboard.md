@@ -24,29 +24,26 @@ The data is ingested and analysed by the following components
 
 ## Step 2: Deploy Forecasting RESTful services
 1. Deploy qrapids-forecast-rest.war in your Web Server
-1. Configure the connection to R in the application.properties file
-`# Configuration for the connection to the Rserver`</br>
-`Rserve.host=<RSERVER IP>`</br>
-`Rserve.port=<RSERVER PORT>`</br>
-1. Installing some R packages
-`>install.packages("Rserve")`</br>
-`>install.packages("forecast")`</br>
-`>install.packages("elastic")`</br>
-`>install.packages("forecastHybrid")`</br>
+`Rserve.host=<RSERVER IP>`<br>
+`Rserve.port=<RSERVER PORT>`<br>
+1. Installing some R packages<br>
+`>install.packages("Rserve")`<br>
+`>install.packages("forecast")`<br>
+`>install.packages("elastic")`<br>
+`>install.packages("forecastHybrid")`<br>
 
-The Rserve is already prepared to be run:
+The Rserve is already prepared to be run:<br>
+`> library(Rserve)`<br>
+`> Rserve()`<br>
 
-`> library(Rserve)`
-`> Rserve()`
-
-By default, Rserve will start the server listening on the 6311 port. You can change it if you prefer to use another port with the parameter “port”:
+By default, Rserve will start the server listening on the 6311 port. You can change it if you prefer to use another port with the parameter “port”:<br>
 `>Rserve(port=6312)`
 
 ## Step 3: Deploy Backlog RESTful services
 1. Deploy the corresponding qrapids-backlog-XXX.war in your Web Server
 
 ## Step 4: Deploy Dashboard web application
-1. Create a database in the PostgreSQL database system:
+1. Create a database in the PostgreSQL database system:<br>
 `CREATE DATABASE qrdashboard;`
 1. Deploy the qrapids-dashbaord.war in your Web Server
 
