@@ -2,7 +2,7 @@ Q-Rapids Dashboard is a web application developed with Java. Some data is stored
 * **qrapids-dasboard**: web application providing all the functionality to the final user
 * **qrapids-si_assessment-rest**: RESTful services providing strategic indicators assessment using Bayesian Networks instead of an average
 * **qrapids-forecast-rest**: RESTful service prodiding prediction functionality
-* **qrapids-backlog-XXX**: RESTful services to export the quality requirements to the specific tools that manage the backlog. For instance [qrapids-backlog-openproject](https://github.com/q-rapids/qrapids-backlog-openproject) if the backlog is managed in OpenProject or https://github.com/q-[qrapids-backlog-jira](https://github.com/q-rapids/qrapids-backlog-jira)rapids/qrapids-backlog-jira if the backlog is managed in Jira.
+* **qrapids-backlog-XXX**: RESTful services to export the quality requirements to the specific tools that manage the backlog. For instance [qrapids-backlog-openproject](https://github.com/q-rapids/qrapids-backlog-openproject) if the backlog is managed in _OpenProject _or [qrapids-backlog-jira](https://github.com/q-rapids/qrapids-backlog-jira) if the backlog is managed in _Jira_.
 
 # Requisites
 The requisites to deploy Q-Rapids Dashboard are:
