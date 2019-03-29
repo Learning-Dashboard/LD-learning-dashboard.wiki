@@ -25,16 +25,17 @@ The data is ingested and analysed by the following components
 ## Step 2: Deploy Forecasting RESTful services
 1. Deploy qrapids-forecast-rest.war in your Web Server
 1. Configure the connection to R in the application.properties file
-`# Configuration for the connection to the Rserver`
-`Rserve.host=<RSERVER IP>`
-`Rserve.port=<RSERVER PORT>`
+`# Configuration for the connection to the Rserver`</br>
+`Rserve.host=<RSERVER IP>`</br>
+`Rserve.port=<RSERVER PORT>`</br>
 1. Installing some R packages
-`>install.packages("Rserve")`
-`>install.packages("forecast")`
-`>install.packages("elastic")`
-`>install.packages("forecastHybrid")`
+`>install.packages("Rserve")`</br>
+`>install.packages("forecast")`</br>
+`>install.packages("elastic")`</br>
+`>install.packages("forecastHybrid")`</br>
 
 The Rserve is already prepared to be run:
+
 `> library(Rserve)`
 `> Rserve()`
 
