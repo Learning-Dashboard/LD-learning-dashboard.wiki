@@ -10,10 +10,15 @@ The dashboard is configuring using an `application.properties` file. If you are 
 
 ### #QMA (Quality Model Assessment), connection to the elasticsearch
 **qma.ip=**`AAA.BB.CC.CC`
+
 **qma.port=**`XXX`
+
 **qma.path=**`YYY`
+
 **qma.prefix**=prefix used in the indexes name(if necessary)
+
 **qma.username=**(if necessary)
+
 **qma.password=**(if necessary)
 
 ### #URL where the raw data dashboards are accessible
@@ -21,6 +26,7 @@ The dashboard is configuring using an `application.properties` file. If you are 
 
 ### #Forecast connection – prediction RESTful services
 **forecast.url=**`<FORECAST SERVICES URL>`
+
 **forecast.technique=**default technique to be applied for forecasting. The possible values are: ARIMA, ARIMA_FORCE_SEASONALITY, THETA, ETS, ETSDAMPED, BAGGEDETS, STL, NN, HYBRID, PROPHET)
 
 ### #SI Assessment connection - si_asssessment RESTful services
@@ -34,4 +40,5 @@ The dashboard is configuring using an `application.properties` file. If you are 
 
 ### Web Server
 **server.url=**`<DASHBOARD SERVICE URL>`
+
 **server.port=**`<WEBSERVER PORT>`
