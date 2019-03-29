@@ -47,7 +47,7 @@ By default, Rserve will start the server listening on the 6311 port. You can cha
 `CREATE DATABASE qrdashboard;`
 1. Deploy the qrapids-dashbaord.war in your Web Server
 
-Details about the dashboard configuration are in a separate page.
+Details about the dashboard configuration are in [[Dashboard Configuration file]]
 
 
 
