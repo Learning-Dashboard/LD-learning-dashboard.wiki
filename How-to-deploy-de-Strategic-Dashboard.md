@@ -19,7 +19,12 @@ The data is ingested and analysed by the following components
 * Q-Rapids Data Analysis component ([qrapids-eval](https://github.com/q-rapids/qrapids-eval))
 
 # Deployment Steps
-The installation package should contain 4 war files (**qrapids-dashboard-X.Y.X.war**, **qrapids-forescast-rest-X.Y.X.war**,  **qrapids-si_assessment-X.Y.X.war**, and **qrapids-backlog-XXX.war**) and one text file containing some R scripts (**TimeSeriesFunctions-X.Y.X.R**)
+The installation package should contain 4 war files  and one text file containing some R scripts:
+* **qrapids-dashboard-X.Y.X.war**
+* **qrapids-forescast-rest-X.Y.X.war**
+* **qrapids-si_assessment-X.Y.X.war**
+* **qrapids-backlog-XXX.war**
+* **TimeSeriesFunctions-X.Y.X.R**
 
 
 ## Step 1: Deploy Strategic Indicators Assessment RESTful services
