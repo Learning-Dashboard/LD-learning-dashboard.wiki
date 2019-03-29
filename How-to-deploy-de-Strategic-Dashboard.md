@@ -59,7 +59,41 @@ By default, Rserve will start the server listening on the 6311 port. You can cha
 1. Deploy the **qrapids-dashboard-X.Y.X.war** in your Web Server
 1. Configure the dashboard. Details about the dashboard configuration are in [[Dashboard Configuration file]]
 
+## Step 5: Check ElasticSerach indexes
 
+Check if you have the indexes for each product you have configured for the **qrapids-eval**. If the strategic_indicators indexes are missing, you must create them manually with the following statement:
+
+`PUT strategic_indicators.default`<br>
+`{`<br>
+    `"aliases": {},`<br>
+    `"mappings": {`<br>
+      `"strategic_indicators": {`<br>
+        `"properties": {`<br>
+          `"datasource": {`<br>
+            `"type": "keyword"`<br>
+          `},`<br>
+          `"description": {`<br>
+            `"type": "text"`<br>
+          `},`<br>
+          `"evaluationDate": {`<br>
+            `"type": "date"`<br>
+          `},`<br>
+          `"strategic_indicator":{`<br>
+            `"type": "keyword"`<br>
+          `},`<br>
+          `"name": {`<br>
+            `"type": "keyword"`<br>
+          `},`<br>
+          `"project": {`<br>
+            `"type": "keyword"`<br>
+          `},`<br>
+          `"value": {`<br>
+            `"type": "double"`<br>
+          `}`<br>
+        `}`<br>
+      `}`<br>
+    `}`<br>
+`}`<br>
 
 
 
