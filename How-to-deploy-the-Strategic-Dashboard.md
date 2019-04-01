@@ -1,8 +1,8 @@
-Q-Rapids Dashboard is a web application developed with Java. Some data is stored in a PostgreSQL database and some in an Elasticsearch Cluster. It is composed by 4 components:
+Q-Rapids Dashboard is a web application developed in Java. Some data is stored in a PostgreSQL database and some in an Elasticsearch Cluster. It is composed by 4 components:
 * **qrapids-dasboard**: web application providing all the functionality to the final user
-* **qrapids-si_assessment-rest**: RESTful services providing strategic indicators assessment using Bayesian Networks instead of an average
+* **qrapids-si_assessment-rest**: RESTful service providing strategic indicators assessment using Bayesian Networks instead of an average
 * **qrapids-forecast-rest**: RESTful service prodiding prediction functionality
-* **qrapids-backlog-XXX**: RESTful services to export the quality requirements to the specific tools that manage the backlog. For instance [qrapids-backlog-openproject](https://github.com/q-rapids/qrapids-backlog-openproject) if the backlog is managed in _OpenProject _or [qrapids-backlog-jira](https://github.com/q-rapids/qrapids-backlog-jira) if the backlog is managed in _Jira_.
+* **qrapids-backlog-XXX**: RESTful services to export the quality requirements to the specific tools that manage the backlog. For instance [qrapids-backlog-openproject](https://github.com/q-rapids/qrapids-backlog-openproject) is used if the backlog is managed in _OpenProject _or [qrapids-backlog-jira](https://github.com/q-rapids/qrapids-backlog-jira) if the backlog is managed in _Jira_.
 
 # Requisites
 The requisites to deploy Q-Rapids Dashboard are:
@@ -11,7 +11,7 @@ The requisites to deploy Q-Rapids Dashboard are:
 * PostgreSQL, an open source object-relational database system. The information that you are going to need to configure the connection to the database is: URL and PORT where PostgreSQL is accessible, username, and password
 * Elastic Search
 * R Server
-* PABRE restfull services
+* PABRE RESTful service (available at https://github.com/OpenReqEU/requirement-patterns)
 
 # Other Q-Rapids components
 The data is ingested and analysed by the following components
