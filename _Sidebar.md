@@ -3,6 +3,6 @@
 
 
 ### Developers
-[[How to deploy de Strategic Dashboard]]<br>
+[[How to deploy the Strategic Dashboard]]<br>
 [[Dashboard Configuration File]]<br>
 [[Elasticsearch Indexes]]
