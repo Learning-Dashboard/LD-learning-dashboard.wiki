@@ -13,15 +13,15 @@ Example of the REST API endpoint
 ### REQUEST
 `curl -XPOST <qr-issuetracker URL>/createIssue -H 'Content-Type: application/json' -d '`<br>
 `{`<br>
-    `"issue_summary": "QRAPIDS: This is a test issue",`<br>
-    `"issue_description": "Lorem ipsum",`<br>
-    `"issue_type": "Story"`<br>
+&nbsp; &nbsp; &nbsp;`"issue_summary": "QRAPIDS: This is a test issue",`<br>
+&nbsp; &nbsp; &nbsp;`"issue_description": "Lorem ipsum",`<br>
+&nbsp; &nbsp; &nbsp;`"issue_type": "Story"`<br>
 `}'`<br>
 
 ### RESPONSE
 `{`<br>
-    `"issue_url": "https://<your jira url>/rest/api/latest/issue/201860",`<br>
-    `"issue_id": "RPA-425"`<br>
+&nbsp; &nbsp; &nbsp;`"issue_url": "https://<your jira url>/rest/api/latest/issue/201860",`<br>
+&nbsp; &nbsp; &nbsp;`"issue_id": "RPA-425"`<br>
 `}`<br>
 
 ## Import Milestones
@@ -30,18 +30,18 @@ Example of the REST API endpoint
 ### REQUEST
 `curl -XPOST <qr-issuetracker URL>/milestones -H 'Content-Type: application/json' -d '`<br>
 `{`<br>
-    `"project_id": "PR_X12",`<br>
+&nbsp; &nbsp; &nbsp;`"project_id": "PR_X12",`<br>
 `}'`<br>
 
 ### RESPONSE
 `[{`<br>
-    `"milestone_date": "01/04/2019",`<br>
-    `"milestone_description": "Version 1.2.5"`<br>
-    `"milestone_type": "Internal release",`<br>
+&nbsp; &nbsp; &nbsp;`"milestone_date": "01/04/2019",`<br>
+&nbsp; &nbsp; &nbsp;`"milestone_description": "Version 1.2.5"`<br>
+&nbsp; &nbsp; &nbsp;`"milestone_type": "Internal release",`<br>
 `},{`<br>
-    `"milestone_date": "30/06/2019",`<br>
-    `"milestone_description": "Version 1.3"`<br>
-    `"milestone_type": "Release",`<br>
+&nbsp; &nbsp; &nbsp;`"milestone_date": "30/06/2019",`<br>
+&nbsp; &nbsp; &nbsp;`"milestone_description": "Version 1.3"`<br>
+&nbsp; &nbsp; &nbsp;`"milestone_type": "Release",`<br>
 `}]`<br>
 
 ## Import Phases
@@ -50,25 +50,25 @@ Example of the REST API endpoint
 ### REQUEST
 `curl -XPOST <qr-issuetracker URL>/phases -H 'Content-Type: application/json' -d '`<br>
 `{`<br>
-    `"project_id": "PR_X12",`<br>
+&nbsp; &nbsp; &nbsp;`"project_id": "PR_X12",`<br>
 `}'`<br>
 
 ### RESPONSE
 `[{`<br>
-    `"date_from": "01/04/2019",`<br>
-    `"date_to": "07/04/2019"`<br>
-    `"phase_description": "Srpint 23",`<br>
+&nbsp; &nbsp; &nbsp;`"date_from": "01/04/2019",`<br>
+&nbsp; &nbsp; &nbsp;`"date_to": "07/04/2019"`<br>
+&nbsp; &nbsp; &nbsp;`"phase_description": "Srpint 23",`<br>
 `},{`<br>
-    `"date_from": "08/04/2019",`<br>
-    `"date_to": "14/04/2019"`<br>
-    `"phase_description": "Srpint 24",`<br>
+&nbsp; &nbsp; &nbsp;`"date_from": "08/04/2019",`<br>
+&nbsp; &nbsp; &nbsp;`"date_to": "14/04/2019"`<br>
+&nbsp; &nbsp; &nbsp;`"phase_description": "Srpint 24",`<br>
 `},{`<br>
-    `"date_from": "15/04/2019",`<br>
-    `"date_to": "21/04/2019"`<br>
-    `"phase_description": "Srpint 25",`<br>
+&nbsp; &nbsp; &nbsp;`"date_from": "15/04/2019",`<br>
+&nbsp; &nbsp; &nbsp;`"date_to": "21/04/2019"`<br>
+&nbsp; &nbsp; &nbsp;`"phase_description": "Srpint 25",`<br>
 `},{`<br>
-    `"date_from": "22/04/2019",`<br>
-    `"date_to": "28/04/2019"`<br>
-    `"phase_description": "Srpint 26",`<br>
+&nbsp; &nbsp; &nbsp;`"date_from": "22/04/2019",`<br>
+&nbsp; &nbsp; &nbsp;`"date_to": "28/04/2019"`<br>
+&nbsp; &nbsp; &nbsp;`"phase_description": "Srpint 26",`<br>
 `}]`<br>
 
