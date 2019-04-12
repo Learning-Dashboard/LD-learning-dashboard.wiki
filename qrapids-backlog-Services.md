@@ -1,5 +1,8 @@
 # Connection to the Backlog Tool
-qrapids-backlog RESTful services are used to connect the dashboard with a concrete Backlog Tool. The dashoard uses this connection to export the generated QRs.
+qrapids-backlog RESTful services are used to connect the dashboard with a concrete Backlog Tool. The dashoard uses this connection to:
+* export the generated QRs.
+* know the list of milestones for a project (under development): Milestone is referring to important dates for the project (internal releases, releases, quality check points,...).
+* Know the list of phases for a project (under development): A phase is any kind of period of time (project phases, sprints, ...).
 
 In order to configure the connection to these services, you need to configure the `backlog.url` in the `application.properties` file (detailed information in [[Dashboard Configuration File]])
 
@@ -20,3 +23,52 @@ Example of the REST API endpoint
     `"issue_url": "https://<your jira url>/rest/api/latest/issue/201860",`<br>
     `"issue_id": "RPA-425"`<br>
 `}`<br>
+
+## Import Milestones
+Example of the REST API endpoint
+
+### REQUEST
+`curl -XPOST <qr-issuetracker URL>/milestones -H 'Content-Type: application/json' -d '`<br>
+`{`<br>
+    `"project_id": "PR_X12",`<br>
+`}'`<br>
+
+### RESPONSE
+`[{`<br>
+    `"milestone_date": "01/04/2019",`<br>
+    `"milestone_description": "Version 1.2.5"`<br>
+    `"milestone_type": "Internal release",`<br>
+`},{`<br>
+    `"milestone_date": "30/06/2019",`<br>
+    `"milestone_description": "Version 1.3"`<br>
+    `"milestone_type": "Release",`<br>
+`}]`<br>
+
+## Import Phases
+Example of the REST API endpoint
+
+### REQUEST
+`curl -XPOST <qr-issuetracker URL>/phases -H 'Content-Type: application/json' -d '`<br>
+`{`<br>
+    `"project_id": "PR_X12",`<br>
+`}'`<br>
+
+### RESPONSE
+`[{`<br>
+    `"date_from": "01/04/2019",`<br>
+    `"date_to": "07/04/2019"`<br>
+    `"phase_description": "Srpint 23",`<br>
+`},{`<br>
+    `"date_from": "08/04/2019",`<br>
+    `"date_to": "14/04/2019"`<br>
+    `"phase_description": "Srpint 24",`<br>
+`},{`<br>
+    `"date_from": "15/04/2019",`<br>
+    `"date_to": "21/04/2019"`<br>
+    `"phase_description": "Srpint 25",`<br>
+`},{`<br>
+    `"date_from": "22/04/2019",`<br>
+    `"date_to": "28/04/2019"`<br>
+    `"phase_description": "Srpint 26",`<br>
+`}]`<br>
+
