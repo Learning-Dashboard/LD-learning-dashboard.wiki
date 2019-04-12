@@ -1,9 +1,9 @@
 ### Users
-[[How to configure Categories]]<br>
+* [[How to configure Categories]]<br>
 
 
 ### Developers
-[[How to deploy the Strategic Dashboard]]<br>
-[[Dashboard Configuration File]]<br>
-[[Elasticsearch Indexes]] <br>
-[[qrapids-backlog Services]]
+* [[How to deploy the Strategic Dashboard]]<br>
+* [[Dashboard Configuration File]]<br>
+* [[Elasticsearch Indexes]] <br>
+* [[qrapids-backlog Services]]
