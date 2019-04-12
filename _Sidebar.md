@@ -5,5 +5,5 @@
 ### Developers
 [[How to deploy the Strategic Dashboard]]<br>
 [[Dashboard Configuration File]]<br>
-[[Elasticsearch Indexes]]
+[[Elasticsearch Indexes]] <br>
 [[qrapids-backlog sServices]]
