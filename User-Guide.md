@@ -2,7 +2,7 @@
 
 ## List of Content
 &nbsp;1. Quality Assessment Visualization<br>
-&nbsp;1. Product Porfolio Quality Assessment Visualization<br>
+&nbsp;2. Product Porfolio Quality Assessment Visualization<br>
 &nbsp;3. Quality Assessment Prediction<br>
 &nbsp;4. Simulation (what-if analysis)<br>
 &nbsp;&nbsp;&nbsp;4.1 Simulation from Metrics to Strategic Indicators<br>
