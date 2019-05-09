@@ -1,21 +1,19 @@
 # Q-Rapids Strategic Dashboard User's Guide
 
 ## List of Content
-&nbsp;1. Quality Assessment Visualization<br>
-&nbsp;2. Quality Assessment Prediction<br>
+&nbsp;1. [[Quality Assessment Visualization]]<br>
+&nbsp;2. [[Quality Assessment Prediction]]<br>
 &nbsp;3. Simulation (what-if analysis)<br>
-&nbsp;&nbsp;&nbsp;3.1 Simulation from Factors to Strategic Indicators<br>
-&nbsp;&nbsp;&nbsp;3.2 Simulation from Metrics to Strategic Indicators<br>
-&nbsp;&nbsp;&nbsp;3.3 Simulation from Quality Requirements to Strategic Indicators<br>
-&nbsp;4. Quality Requirments Generation<br>
-&nbsp;&nbsp;&nbsp;5.1 Automatic generation of QR from Quality Alerts<br>
-&nbsp;&nbsp;&nbsp;5.2 Manual generation of QR from QR Catalogue<br>
-&nbsp;5. Decisions<br>
-&nbsp;6. Product Porfolio Quality Assessment Visualization<br>
+&nbsp;&nbsp;&nbsp;3.1 [[Simulation from Factors to Strategic Indicators]]<br>
+&nbsp;&nbsp;&nbsp;3.2 [[Simulation from Metrics to Strategic Indicators]]<br>
+&nbsp;&nbsp;&nbsp;3.3 [[Simulation from Quality Requirements to Strategic Indicators]]<br>
+&nbsp;4. [[Quality Requirments Generation]]<br>
+&nbsp;5. [[Decisions]]<br>
+&nbsp;6. [[Product Porfolio Quality Assessment Visualization]]<br>
 &nbsp;7. Configuration<br>
-&nbsp;&nbsp;&nbsp;7.1 How to manage Strategic Indicators<br>
-&nbsp;&nbsp;&nbsp;7.2 How to manage Products portfolio<br>
-&nbsp;&nbsp;&nbsp;7.3 How to manage Assessed projects<br>
+&nbsp;&nbsp;&nbsp;7.1 [[How to manage Strategic Indicators]]<br>
+&nbsp;&nbsp;&nbsp;7.2 [[How to manage Products portfolio]]<br>
+&nbsp;&nbsp;&nbsp;7.3 [[How to manage Assessed projects]]<br>
 &nbsp;&nbsp;&nbsp;7.4 [[How to configure Categories]]<br>
 
 
