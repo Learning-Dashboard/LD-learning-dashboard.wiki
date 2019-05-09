@@ -40,19 +40,23 @@ The corresponding **qrapids-backlog-XXX.war** (if need) is available in the corr
 1. Configure forecasting 
 `Rserve.host=<RSERVER IP>`<br>
 `Rserve.port=<RSERVER PORT>`<br>
-`Rscripts.location=<RSCRIP_FOLDER>/TimeSeriesFunctions-X.Y.X.R`
-1. Installing some R packages, from an R console<br>
-`>install.packages("Rserve")`<br>
-`>install.packages("forecast")`<br>
-`>install.packages("elastic")`<br>
-`>install.packages("prophet")`<br>
-`>install.packages("forecastHybrid")`<br>
+`Rscripts.location=<RSCRIPT_FOLDER>/TimeSeriesFunctions-X.Y.X.R`
+1. [Download](https://cran.r-project.org/bin/) and install R in the machine where the R server will be deployed. For Linux, version 3.4.4 is recommended, and for Windows, version 3.5.3. For Linux, the libraries libssl and libcurl may be needed to install the R packages, install the corresponding ones for your distro. For Windows, Rtools may be needed.
+1. (Optional step) For Linux, the installation of the "prophet" package can be speeded up installing the "rstan" binaries beforehand. [RStan on Linux ( Section "Installing from the repository")](https://github.com/stan-dev/rstan/wiki/Installing-RStan-on-Linux)
+1. Installing the required R packages, from an R console:<br>
+`>install.packages("devtools")`<br>
+`>library(devtools)`<br>
+`>install_version("forecast", version="8.7")`<br>
+`>install_version("prophet", version="0.4")`<br>
+`>install_version("Rserve", version="1.7-3.1")`<br>
+`>install_version("elastic", version="0.8.4")`<br>
+`>install_version("forecastHybrid", version="4.2.17")`<br>
 
 The Rserve is already prepared to be run:<br>
 `> library(Rserve)`<br>
 `> Rserve()`<br>
 
-By default, Rserve will start the server listening on the 6311 port. You can change it if you prefer to use another port with the parameter “port”:<br>
+By default, Rserve will start the server listening on the 6311 port. You can change it if you prefer to use another port with the parameter “port” (and setting the corresponding one in the application property Rserve.port) :<br>
 `>Rserve(port=6312)`
 
 ## Step 3: Deploy Backlog RESTful services
