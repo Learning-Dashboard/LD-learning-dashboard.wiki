@@ -11,7 +11,7 @@ The requisites to deploy Q-Rapids Dashboard are:
 * PostgreSQL, an open source object-relational database system. The information that you are going to need to configure the connection to the database is: URL and PORT where PostgreSQL is accessible, username, and password
 * Elastic Search
 * R Server
-* PABRE RESTful service (available at https://github.com/OpenReqEU/requirement-patterns)
+* PABRE RESTful service (available at https://github.com/OpenReqEU/requirement-patterns). Please, follow the instructions shown at section "Running the project with pabre-ws.war" in the README.md to correctly deploy PABRE.
 
 # Other Q-Rapids components needed
 The data is ingested and analysed by the following components
