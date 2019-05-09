@@ -37,7 +37,7 @@ The corresponding **qrapids-backlog-XXX.war** (if need) is available in the corr
 ## Step 2: Deploy Forecasting RESTful services
 1. Deploy **qrapids-forescast-rest-X.Y.X.war** in your Web Server
 1. Copy **TimeSeriesFunctions-X.Y.X.R** to an accesible folder (RSCRIP_FOLDER). You can use the APACHE version of the scripts (included in the installation package), including only one forecasting method, or use the GPL version of the scripts containing the complete set of forecasting methods, available in the [forecast-R_script repository](https://github.com/q-rapids/qrapids-forecast-R_script)
-1. Configure forecasting 
+1. Configure forecasting <br>
 `Rserve.host=<RSERVER IP>`<br>
 `Rserve.port=<RSERVER PORT>`<br>
 `Rscripts.location=<RSCRIPT_FOLDER>/TimeSeriesFunctions-X.Y.X.R`
