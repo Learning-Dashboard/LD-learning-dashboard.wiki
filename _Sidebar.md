@@ -1,5 +1,5 @@
 ### Users
-* [[How to configure Categories]]<br>
+* [[User Guide]]<br>
 
 
 ### Developers
