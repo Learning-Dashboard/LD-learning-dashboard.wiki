@@ -31,6 +31,11 @@ The dashboard is configuring using an `application.properties` file. If you are 
 ### #Backlog connection – Backlog RESTful services
 **backlog.url=**`<NEW ISSUE END POINT>`
 
+### #Help menu links
+**help.process=**`<Q-Rapids Process webpage>`
+**help.userguide=**`<User Guide page in the dashboard wiki>`
+**help.support=**`<Issues section of the dashboard repository>`
+
 ### Web Server
 **server.url=**`<DASHBOARD SERVICE URL>`<br>
 **server.port=**`<WEBSERVER PORT>`
