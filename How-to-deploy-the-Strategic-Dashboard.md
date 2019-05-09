@@ -11,7 +11,7 @@ The requisites to deploy Q-Rapids Dashboard are:
 * PostgreSQL, an open source object-relational database system. The information that you are going to need to configure the connection to the database is: URL and PORT where PostgreSQL is accessible, username, and password
 * Elastic Search
 * R Server
-* PABRE RESTful service (available at https://github.com/OpenReqEU/requirement-patterns). Please, follow the instructions shown at section "Running the project with pabre-ws.war" in the README.md to correctly deploy PABRE.
+* PABRE RESTful service, the corresponding version is included in as part of the installation package. The code is available at https://github.com/OpenReqEU/requirement-patterns, you can also follow the instructions shown at section "Running the project with pabre-ws.war" in the README.md to correctly deploy PABRE.
 
 # Other Q-Rapids components Required
 The data is ingested and analysed by the following components
@@ -27,6 +27,7 @@ The installation package should contain 4 war files  and one text file containin
 * **qrapids-forescast-rest-X.Y.X.war**
 * **qrapids-si_assessment-X.Y.X.war**
 * **TimeSeriesFunctions-X.Y.X.R**
+* **pabre-ws.war**
 
 The corresponding **qrapids-backlog-XXX.war** (if need) is available in the corresponding repository.
 
@@ -56,6 +57,10 @@ By default, Rserve will start the server listening on the 6311 port. You can cha
 
 ## Step 3: Deploy Backlog RESTful services
 1. Deploy the corresponding **qrapids-backlog-XXX.war** in your Web Server
+
+## Step 4: Deploy PABRE RESTful services
+1. Deploy **pabre-ws.war** in your Web Server
+1. Import the QR patterns catalogue to PABRE
 
 ## Step 4: Deploy Dashboard web application
 1. Create a database in the PostgreSQL database system:<br>
