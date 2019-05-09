@@ -13,7 +13,7 @@ The requisites to deploy Q-Rapids Dashboard are:
 * R Server
 * PABRE RESTful service (available at https://github.com/OpenReqEU/requirement-patterns). Please, follow the instructions shown at section "Running the project with pabre-ws.war" in the README.md to correctly deploy PABRE.
 
-# Other Q-Rapids components required
+# Other Q-Rapids components Required
 The data is ingested and analysed by the following components
 * Q-Rapids Source Data Connectors ([qrapids-connect](https://github.com/q-rapids/qrapids-connect))
 * Q-Rapids Data Analysis component ([qrapids-eval](https://github.com/q-rapids/qrapids-eval))
