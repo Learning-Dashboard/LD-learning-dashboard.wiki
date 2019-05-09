@@ -61,9 +61,8 @@ By default, Rserve will start the server listening on the 6311 port. You can cha
 ## Step 3: Deploy Backlog RESTful services
 1. Deploy the corresponding **qrapids-backlog-XXX.war** in your Web Server
 
-## Step 4: Deploy PABRE RESTful services
-1. Deploy **pabre-ws.war** in your Web Server
-1. Import the QR patterns catalogue to PABRE
+## Step 4: Configure PABRE-WS to be used by Q-Rapids Strategic Dashboard
+If you have a QR patterns catalogue, you need to import the catalogue
 
 ## Step 5: Deploy Dashboard web application
 1. Create a database in the PostgreSQL database system:<br>
