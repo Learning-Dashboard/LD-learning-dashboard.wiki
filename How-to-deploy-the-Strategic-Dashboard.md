@@ -43,10 +43,14 @@ The corresponding **qrapids-backlog-XXX.war** (if need) is available in the corr
 `Rserve.host=<RSERVER IP>`<br>
 `Rserve.port=<RSERVER PORT>`<br>
 `Rscripts.location=<RSCRIPT_FOLDER>/TimeSeriesFunctions-X.Y.X.R`
-1. Installing the required R packages, from an R console, depending on the .R you have u:<br>
-    1. If you have deployed the .R file included in the installation package:<br>
+1. Installing the required R packages, from an R console, depending on the .R script file you have u:<br>
+    1. If you deployed the .R script file (APACHE version) included in the installation package:<br>
+`>install.packages("devtools")`<br>
+`>library(devtools)`<br>
+`>install_version("prophet", version="0.4")`<br>
+`>install_version("Rserve", version="1.7-3.1")`<br>
 `>install_version("elastic", version="0.8.4")`<br>
-    1. If you deployed the .R file from [qrapids-forecast-R_script](https://github.com/q-rapids/qrapids-forecast-R_script) repository:<br>
+    1. If you deployed the .R script file (GPL version) from [qrapids-forecast-R_script](https://github.com/q-rapids/qrapids-forecast-R_script) repository:<br>
 `>install.packages("devtools")`<br>
 `>library(devtools)`<br>
 `>install_version("forecast", version="8.7")`<br>
