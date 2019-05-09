@@ -51,8 +51,7 @@ The corresponding **qrapids-backlog-XXX.war** (if need) is available in the corr
 `>install_version("Rserve", version="1.7-3.1")`<br>
 `>install_version("elastic", version="0.8.4")`<br>
 `>install_version("forecastHybrid", version="4.2.17")`<br>
-
-The Rserve is already prepared to be run:<br>
+1. The Rserve is already prepared to be run:<br>
 `> library(Rserve)`<br>
 `> Rserve()`<br>
 
