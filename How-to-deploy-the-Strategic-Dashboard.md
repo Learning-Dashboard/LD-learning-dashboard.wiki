@@ -66,7 +66,7 @@ By default, Rserve will start the server listening on the 6311 port. You can cha
 
 ## Step 4: Configure PABRE-WS
 If you have a QR patterns catalogue, you need to import the catalogue.
-1. Invoke the endpoint /pabre-ws/api/catalogue/import, with a POST request, including in the body of the message the JSON file of the QR patterns catalogue.
+1. Invoke the endpoint `/pabre-ws/api/catalogue/import`, with a POST request, including in the body of the message the JSON file of the QR patterns catalogue.
 
 ## Step 5: Deploy Dashboard web application
 1. Create a database in the PostgreSQL database system:<br>
