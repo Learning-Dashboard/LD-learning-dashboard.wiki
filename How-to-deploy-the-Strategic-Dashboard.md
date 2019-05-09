@@ -28,6 +28,8 @@ The installation package should contain 4 war files  and one text file containin
 * **qrapids-si_assessment-X.Y.X.war**
 * **TimeSeriesFunctions-X.Y.X.R**
 
+The corresponding **qrapids-backlog-XXX.war** (if need) is available in the corresponding repository.
+
 ## Step 1: Deploy Strategic Indicators Assessment RESTful services
 1. Deploy **qrapids-si_assessment-X.Y.X.war** in your Web Server
 
