@@ -62,13 +62,13 @@ By default, Rserve will start the server listening on the 6311 port. You can cha
 1. Deploy **pabre-ws.war** in your Web Server
 1. Import the QR patterns catalogue to PABRE
 
-## Step 4: Deploy Dashboard web application
+## Step 5: Deploy Dashboard web application
 1. Create a database in the PostgreSQL database system:<br>
 `CREATE DATABASE qrdashboard;`
 1. Deploy the **qrapids-dashboard-X.Y.X.war** in your Web Server
 1. Configure the dashboard. Details about the dashboard configuration are in [[Dashboard Configuration file]]
 
-## Step 5: Check ElasticSerach indexes
+## Step 6: Check ElasticSerach indexes
 
 Check if you have the indexes for each product you have configured for the **qrapids-eval**. If the strategic_indicators indexes are missing, you must create them manually with the following statement:
 
