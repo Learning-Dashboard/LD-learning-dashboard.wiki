@@ -45,7 +45,10 @@ The corresponding **qrapids-backlog-XXX.war** (if need) is available in the corr
 `Rscripts.location=<RSCRIPT_FOLDER>/TimeSeriesFunctions-X.Y.X.R`
 1. [Download](https://cran.r-project.org/bin/) and install R in the machine where the R server will be deployed. For Linux, version 3.4.4 is recommended, and for Windows, version 3.5.3. For Linux, the libraries libssl and libcurl may be needed to install the R packages, install the corresponding ones for your distro. For Windows, Rtools may be needed.
 1. (Optional step) For Linux, the installation of the "prophet" package can be speeded up installing the "rstan" binaries beforehand. [RStan on Linux ( Section "Installing from the repository")](https://github.com/stan-dev/rstan/wiki/Installing-RStan-on-Linux)
-1. Installing the required R packages, from an R console:<br>
+1. Installing the required R packages, from an R console, depending on the .R you have u:<br>
+    1. If you have deployed the .R file included in the installation package:<br>
+`>install_version("elastic", version="0.8.4")`<br>
+    1. If you deployed the .R file from [qrapids-forecast-R_script](https://github.com/q-rapids/qrapids-forecast-R_script) repository:<br>
 `>install.packages("devtools")`<br>
 `>library(devtools)`<br>
 `>install_version("forecast", version="8.7")`<br>
