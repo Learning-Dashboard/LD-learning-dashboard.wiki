@@ -31,7 +31,7 @@ The installation package should contain 5 war files  and one text file containin
 
 The corresponding **qrapids-backlog-XXX.war** (if need) is available in the corresponding repository.
 
-**Note*: In the installation package, there is the R script file containing 1 forecasting technique: <name of the technique>. More techniques are available in the [qrapids-forecast-R_script](https://github.com/q-rapids/qrapids-forecast-R_script). You can download the corresponding [.R file](https://github.com/q-rapids/qrapids-forecast-R_script/blob/master/TimeSeriesFunctions_GPL.R) and use it instead of the one provided in the installation package.
+**Note**: In the installation package, there is the R script file containing 1 forecasting technique: <name of the technique>. More techniques are available in the [qrapids-forecast-R_script](https://github.com/q-rapids/qrapids-forecast-R_script). You can download the corresponding [.R file](https://github.com/q-rapids/qrapids-forecast-R_script/blob/master/TimeSeriesFunctions_GPL.R) and use it instead of the one provided in the installation package.
 
 ## Step 1: Deploy Strategic Indicators Assessment RESTful services
 1. Deploy **qrapids-si_assessment-X.Y.X.war** in your Web Server
