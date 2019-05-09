@@ -14,7 +14,7 @@
 &nbsp;6. Decisions<br>
 &nbsp;7. Configuration<br>
 &nbsp;&nbsp;&nbsp;7.1 How to create new Strategic Indicators<br>
-&nbsp;&nbsp;&nbsp;7.1 How to define categories (for strategic indicators and factors)<br>
+&nbsp;&nbsp;&nbsp;7.1 [How to configure Categories]<br>
 &nbsp;&nbsp;&nbsp;7.1 How to manage products portfolio<br>
 &nbsp;&nbsp;&nbsp;7.1 How to manage assessed projects<br>
 
