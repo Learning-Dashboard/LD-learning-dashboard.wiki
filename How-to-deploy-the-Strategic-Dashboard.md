@@ -43,27 +43,27 @@ The corresponding **qrapids-backlog-XXX.war** (if need) is available in the corr
 `Rserve.host=<RSERVER IP>`<br>
 `Rserve.port=<RSERVER PORT>`<br>
 `Rscripts.location=<RSCRIPT_FOLDER>/TimeSeriesFunctions-X.Y.X.R`
-1. Installing the required R packages, from an R console, depending on the .R script file you have u:<br>
+1. Installing the required R packages, from an R console, depending on the .R script file you have deployed:<br>
     1. If you deployed the .R script file (APACHE version) included in the installation package:<br>
-`>install.packages("devtools")`<br>
-`>library(devtools)`<br>
-`>install_version("prophet", version="0.4")`<br>
-`>install_version("Rserve", version="1.7-3.1")`<br>
-`>install_version("elastic", version="0.8.4")`<br>
+`install.packages("devtools")`<br>
+`library(devtools)`<br>
+`install_version("prophet", version="0.4")`<br>
+`install_version("Rserve", version="1.7-3.1")`<br>
+`install_version("elastic", version="0.8.4")`<br>
     1. If you deployed the .R script file (GPL version) from [qrapids-forecast-R_script](https://github.com/q-rapids/qrapids-forecast-R_script) repository:<br>
-`>install.packages("devtools")`<br>
-`>library(devtools)`<br>
-`>install_version("forecast", version="8.7")`<br>
-`>install_version("prophet", version="0.4")`<br>
-`>install_version("Rserve", version="1.7-3.1")`<br>
-`>install_version("elastic", version="0.8.4")`<br>
-`>install_version("forecastHybrid", version="4.2.17")`<br>
+`install.packages("devtools")`<br>
+`library(devtools)`<br>
+`install_version("forecast", version="8.7")`<br>
+`install_version("prophet", version="0.4")`<br>
+`install_version("Rserve", version="1.7-3.1")`<br>
+`install_version("elastic", version="0.8.4")`<br>
+`install_version("forecastHybrid", version="4.2.17")`<br>
 1. The Rserve is already prepared to be run:<br>
-`> library(Rserve)`<br>
-`> Rserve()`<br>
+`library(Rserve)`<br>
+`Rserve()`<br>
 
 By default, Rserve will start the server listening on the 6311 port. You can change it if you prefer to use another port with the parameter “port” (and setting the corresponding one in the application property Rserve.port) :<br>
-`>Rserve(port=6312)`
+`Rserve(port=6312)`
 
 ## Step 3: Deploy Backlog RESTful services
 1. Deploy the corresponding **qrapids-backlog-XXX.war** in your Web Server
