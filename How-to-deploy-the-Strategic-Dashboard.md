@@ -11,6 +11,8 @@ The requisites to deploy Q-Rapids Dashboard are:
 * PostgreSQL, an open source object-relational database system. The information that you are going to need to configure the connection to the database is: URL and PORT where PostgreSQL is accessible, username, and password
 * Elastic Search
 * R Server
+    1. [Download](https://cran.r-project.org/bin/) and install R in the machine where the R server will be deployed. For Linux, version 3.4.4 is recommended, and for Windows, version 3.5.3. For Linux, the libraries libssl and libcurl may be needed to install the R packages, install the corresponding ones for your distro. For Windows, Rtools may be needed.
+    1. (Optional step) For Linux, the installation of the "prophet" package can be speeded up installing the "rstan" binaries beforehand. [RStan on Linux ( Section "Installing from the repository")](https://github.com/stan-dev/rstan/wiki/Installing-RStan-on-Linux)
 * PABRE-WS, the corresponding version is included in as part of the installation package (pabre-ws.war). Please, follow the instructions shown at section "Running the project with pabre-ws.war" in the [README.md](https://github.com/OpenReqEU/requirement-patterns/blob/master/README.md) to correctly deploy PABRE. The code is available at https://github.com/OpenReqEU/requirement-patterns
 
 # Other Q-Rapids components Required
@@ -37,12 +39,10 @@ The corresponding **qrapids-backlog-XXX.war** (if need) is available in the corr
 ## Step 2: Deploy Forecasting RESTful services
 1. Deploy **qrapids-forescast-rest-X.Y.X.war** in your Web Server
 1. Copy **TimeSeriesFunctions-X.Y.X.R** to an accesible folder (RSCRIP_FOLDER). You can use the APACHE version of the scripts (included in the installation package), including only one forecasting method, or use the GPL version of the scripts containing the complete set of forecasting methods, available in the [forecast-R_script repository](https://github.com/q-rapids/qrapids-forecast-R_script)
-1. Configure forecasting <br>
+1. Configure forecasting, setting the correponding values in the following application.properties file: <br>
 `Rserve.host=<RSERVER IP>`<br>
 `Rserve.port=<RSERVER PORT>`<br>
 `Rscripts.location=<RSCRIPT_FOLDER>/TimeSeriesFunctions-X.Y.X.R`
-1. [Download](https://cran.r-project.org/bin/) and install R in the machine where the R server will be deployed. For Linux, version 3.4.4 is recommended, and for Windows, version 3.5.3. For Linux, the libraries libssl and libcurl may be needed to install the R packages, install the corresponding ones for your distro. For Windows, Rtools may be needed.
-1. (Optional step) For Linux, the installation of the "prophet" package can be speeded up installing the "rstan" binaries beforehand. [RStan on Linux ( Section "Installing from the repository")](https://github.com/stan-dev/rstan/wiki/Installing-RStan-on-Linux)
 1. Installing the required R packages, from an R console, depending on the .R you have u:<br>
     1. If you have deployed the .R file included in the installation package:<br>
 `>install_version("elastic", version="0.8.4")`<br>
