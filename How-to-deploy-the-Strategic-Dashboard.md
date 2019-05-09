@@ -26,7 +26,7 @@ The installation package should contain 5 war files  and one text file containin
 * **qrapids-dashboard-X.Y.X.war**
 * **qrapids-forescast-rest-X.Y.X.war**
 * **qrapids-si_assessment-X.Y.X.war**
-* **TimeSeriesFunctions-X.Y.X.R**
+* **TimeSeriesFunctions-X.Y.X.R** (see **Note** below)
 * **pabre-ws.war**
 
 The corresponding **qrapids-backlog-XXX.war** (if need) is available in the corresponding repository.
