@@ -32,8 +32,8 @@ The dashboard is configuring using an `application.properties` file. If you are 
 **backlog.url=**`<NEW ISSUE END POINT>`
 
 ### #Help menu links
-**help.process=**`<Q-Rapids Process webpage>`
-**help.userguide=**`<User Guide page in the dashboard wiki>`
+**help.process=**`<Q-Rapids Process webpage>`<br>
+**help.userguide=**`<User Guide page in the dashboard wiki>`<br>
 **help.support=**`<Issues section of the dashboard repository>`
 
 ### Web Server
