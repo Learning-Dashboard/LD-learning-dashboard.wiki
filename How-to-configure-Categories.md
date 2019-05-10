@@ -1,6 +1,7 @@
-:rewind: 6. Product Porfolio Quality Assessment Visualization | :no_entry_sign:
------------- | ------------
-:arrow_backward: 7.3 [[How to manage Assessed projects]] | :no_entry_sign:
+:rewind: [[User Guide]] >> Configuration >> 7.3 How to configure Categories <br>
+:arrow_backward: 7.3 [[How to manage Assessed projects]]
+
+***
 
 The user can define the categories for the assessment of the strategic indicators and factors. If you see only needles when you open the dashboard means that the categories are not defined yet.
 
