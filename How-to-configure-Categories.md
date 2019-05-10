@@ -1,4 +1,4 @@
-:rewind: [[User Guide]] >> Configuration >> 7.3 How to configure Categories <br>
+:rewind: [[User Guide]] >> Configuration >> 7.4 How to configure Categories <br>
 :arrow_backward: 7.3 [[How to manage Assessed projects]]
 
 ***
