@@ -1,6 +1,5 @@
 # Q-Rapids Strategic Dashboard User's Guide
 
-## List of Content
 &nbsp;1. [[Quality Assessment Visualization]]<br>
 &nbsp;2. [[Quality Assessment Prediction]]<br>
 &nbsp;3. Simulation (what-if analysis)<br>
