@@ -9,7 +9,7 @@
 &nbsp;&nbsp;&nbsp;3.3 [[Simulation from Quality Requirements to Strategic Indicators]]<br>
 &nbsp;4. [[Quality Requirments Generation]]<br>
 &nbsp;5. [[Decisions]]<br>
-&nbsp;6. [[Product Porfolio Quality Assessment Visualization]]<br>
+&nbsp;6. [[Product Portfolio Quality Assessment Visualization]]<br>
 &nbsp;7. Configuration<br>
 &nbsp;&nbsp;&nbsp;7.1 [[How to manage Strategic Indicators]]<br>
 &nbsp;&nbsp;&nbsp;7.2 [[How to manage Products portfolio]]<br>
