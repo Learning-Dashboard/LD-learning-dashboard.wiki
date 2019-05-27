@@ -7,9 +7,7 @@ qrapids-backlog RESTful services are used to connect the dashboard with a concre
 In order to configure the connection to these services, you need to configure the `backlog.url` in the `application.properties` file (detailed information in [[Dashboard Configuration File]])
 
 ## Export QR service
-
 Example of the REST API endpoint
-
 ### REQUEST
 `curl -XPOST <qr-issuetracker URL>/createIssue -H 'Content-Type: application/json' -d '`<br>
 `{`<br>
@@ -25,6 +23,9 @@ Example of the REST API endpoint
 &nbsp; &nbsp; &nbsp;`"issue_url": "https://<your jira url>/rest/api/latest/issue/201860",`<br>
 &nbsp; &nbsp; &nbsp;`"issue_id": "RPA-425"`<br>
 `}`<br>
+
+The project_id is comming from the "Backlog Id" attribute from the project, it can be customised in the Products configuration form. It the project does not have a backlog id, the product_id will be filled with the project id used by Q-Rapids Tool for projects (the text used for the indexes suffix in the Elastic).
+
 
 ## Import Milestones
 Example of the REST API endpoint
