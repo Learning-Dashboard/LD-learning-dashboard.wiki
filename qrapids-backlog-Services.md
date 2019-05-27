@@ -24,7 +24,7 @@ Example of the REST API endpoint
 &nbsp; &nbsp; &nbsp;`"issue_id": "RPA-425"`<br>
 `}`<br>
 
-The project_id is comming from the "Backlog Id" attribute from the project, it can be customised in the Products configuration form. It the project does not have a backlog id, the product_id will be filled with the project id used by Q-Rapids Tool for projects (the text used for the indexes suffix in the Elastic).
+The `project_id` paremeter is comming from the `Backlog Id` attribute from the project, it can be customised in the Products configuration form. If the project does not have a backlog id, the product_id will be filled with the project id used by Q-Rapids Tool for identifying the assessed projects (the text used for the indexes suffix in the Elastic).
 
 
 ## Import Milestones
