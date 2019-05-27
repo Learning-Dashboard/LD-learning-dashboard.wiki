@@ -15,7 +15,9 @@ Example of the REST API endpoint
 `{`<br>
 &nbsp; &nbsp; &nbsp;`"issue_summary": "QRAPIDS: This is a test issue",`<br>
 &nbsp; &nbsp; &nbsp;`"issue_description": "Lorem ipsum",`<br>
-&nbsp; &nbsp; &nbsp;`"issue_type": "Story"`<br>
+&nbsp; &nbsp; &nbsp;`"issue_type": "Story",`<br>
+&nbsp; &nbsp; &nbsp;`"project_id": "testproject",`<br>
+&nbsp; &nbsp; &nbsp;`"decision_rationale": "Lorem ipsum"`<br>
 `}'`<br>
 
 ### RESPONSE
@@ -71,4 +73,3 @@ Example of the REST API endpoint
 &nbsp; &nbsp; &nbsp;`"date_to": "28/04/2019"`<br>
 &nbsp; &nbsp; &nbsp;`"phase_description": "Srpint 26",`<br>
 `}]`<br>
-
