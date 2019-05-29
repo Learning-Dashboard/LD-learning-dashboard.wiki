@@ -78,7 +78,7 @@ If you have a QR patterns catalogue, you need to import the catalogue.
 1. Create a database in the PostgreSQL database system:<br>
 `CREATE DATABASE qrdashboard;`
 1. Deploy the **qrapids-dashboard-X.Y.X.war** in your Web Server
-1. Configure the dashboard. Details about the dashboard configuration are in [[Dashboard Configuration file]]
+1. Configure the dashboard. Details about the dashboard configuration are in [[Strategic Dashboard Configuration file]]
 
 ## Step 6: Check ElasticSerach indexes
 
