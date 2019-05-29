@@ -1,8 +1,7 @@
-
-[](images/dashboard_architecture.png)
+![](images/dashboard_architecture.png)
 
 | Repository | Name | Description | Lead Organization |
-| ---| ---- | ----------- | :-------------:| 
+| ---| ---- | ----------- | -------------| 
 | [qrapids-dashboard](https://github.com/q-rapids/qrapids-dashboard) | Q-Rapids Strategic Dashboard | A dashboard for visualizing the quality of the company's products. This **strategic** dashboard is complemented with some specific features to support decision-makers managing **quality requirements**. | UPC|
 | [qrapids-forecast](https://github.com/q-rapids/qrapids-forecast) | Q-Rapids Forecasting | A library that provides forecasting for metrics and factors that are used to assess quality of the company's products. | UPC|
 | [qrapids-forecast-rest](https://github.com/q-rapids/qrapids-forecast-rest) | Q-Rapids Forecasting RESTful services| RESTful services that provides forecasting for metrics and factors that are used to assess quality of the company's products. This component integrates the  [qrapids-forecast](https://github.com/q-rapids/qrapids-forecast) and it is used by the [qrapids-dashboard](https://github.com/q-rapids/qrapids-dashboard). | UPC |
