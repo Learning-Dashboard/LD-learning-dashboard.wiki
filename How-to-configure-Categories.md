@@ -5,14 +5,29 @@
 
 The user can define the categories for the assessment of the strategic indicators and factors. If you see only needles when you open the dashboard means that the categories are not defined yet.
 
-1. Click in the "New SI" button (top-right, just below the view mode menu)
-1. As you don't have categories yet, a form to create the categories will be shown. You can choose as many categories as you need and you need to select the color for each one (the form includes three by default). For the factors, the width of the categories is defined introducing the thresholds. For the strategic indicators, the areas for each category will be automatically calculated to have areas with the same width.
-1. Click "Save" button.
-1. If you want to define the categories again, you need to click on "Reset categories" button in the New SI Form. 
+![](images/screenshots/categories/dashboard_no_categories.png)
+
+## Step 1 - Click in the "New SI" button 
+
+You can find the *New SI* button in the *Assessment/Strategic Indicators* menu option, at the top-right of the form (just below the view mode menu)
+
+![](images/screenshots/categories/new_SI.png)
+
+## Step 2 - Configuring Categories (first time)
+
+![](images/screenshots/categories/categories_form.png)
+
+This form only appears when the categories are not defined in the system, some categories are shown as default. You can choose as many categories as you need and you need to select the color for each one (the form includes three by default). For the factors, the width of the categories is defined introducing the thresholds. For the strategic indicators, the areas for each category will be automatically calculated to have areas with the same width.
 
 In the categories form, you have the following options:
-* plus sign: this button allows the user to create a new category (strategic indicator or factor)
-* cross sign: this button allows the user to delete the corresponding category
-* up/down arrows: these buttons allow the user to move categories. The list of categories should be ordered descendant, i.e. first category corresponds to the best value
-* coloured button: this button allows the user to select the color that will be used in the graphical representation, e.g. the gauge charts in the graphical view for the current strategic indicator assessment
+|Icon|Action
+|----|------
+|![](images/plus.png)|this button allows the user to create a new category (strategic indicator or factor)
+|![](images/cross.png)|this button allows the user to delete the corresponding category
+|![](images/double_arrow.png)|these buttons allow the user to move categories. The list of categories should be ordered descendant, i.e. first category corresponds to the best value
+|![](images/colour_button.png)|this button allows the user to select the color that will be used in the graphical representation, e.g. the gauge charts in the graphical view for the current strategic indicator assessment
+
+To finish the configuration, you need to click on the *Save* button
+
+**Note.** If you want to define the categories again, you need to click on *Reset categories* button in the New Strategic Indicators Form. 
 
