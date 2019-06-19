@@ -2,8 +2,8 @@
 
 &nbsp;1. [[Quality Assessment Visualization]]<br>
 &nbsp;&nbsp;&nbsp;1.1 [[Current Assessment Visualization]] <img src="images/logos/youtube_social_icon_red.png" width="20" 
- alt="YouTube"> [Project Assessment Demo](https://www.youtube.com/watch?v=zKxr-FLfG_k&t=40s)<br>
-&nbsp;&nbsp;&nbsp;1.2 [[Assessment Evolution Visualization]] <img src="images/logos/youtube_social_icon_red.png" width="20" alt="YouTube"> [Project Evolution Demo](https://www.youtube.com/watch?v=8xctgdKkkXs&t=46s)<br>
+ alt="YouTube"> [Project Assessment Demo](https://www.youtube.com/watch?v=zKxr-FLfG_k)<br>
+&nbsp;&nbsp;&nbsp;1.2 [[Assessment Evolution Visualization]] <img src="images/logos/youtube_social_icon_red.png" width="20" alt="YouTube"> [Project Evolution Demo](https://www.youtube.com/watch?v=8xctgdKkkXs)<br>
 &nbsp;2. [[Quality Assessment Prediction]] <img src="images/logos/youtube_social_icon_red.png" width="20" 
  alt="YouTube"> [Project Evolution Demo](https://www.youtube.com/watch?v=uVumzekT4-s)<br>
 &nbsp;3. Simulation (what-if analysis)<br>
