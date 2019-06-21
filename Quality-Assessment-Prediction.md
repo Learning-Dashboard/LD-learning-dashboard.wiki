@@ -7,7 +7,7 @@ The Prediction functionality allows the user to see the assessment forecasting o
 
 The contextual menu for this option shows four data views: **Strategic Indicators**, **Detailed Strategic Indicators**, **Factors** ,and **Metrics**. 
 
-<img src="images/logos/youtube_social_icon_red.png"
+<img src="images/logos/youtube_social_icon_red.png" width="20"
  alt="YouTube"> [Project Evolution Video Tutorial](https://www.youtube.com/watch?v=uVumzekT4-s)
 
 In order to perform the prediction, the user must choose the desired data view, select the desired forecasting technique with the dropdown and adjust the horizon of the prediction in the date filter at the top of the assessment area. 
