@@ -3,6 +3,12 @@
 
 ***
 
-The second option in the Simulation contextual menu is Metrics, which allows the user to simulate the Strategic Indicators assessed values based on the user’s modification of the Metrics that compose the Quality Factors related to the Strategic Indicators. This view works very similarly to the Factors view, but now the sliders on the left represent the Metrics. The subsequent columns show the current values of the Quality Factors, the Detailed Strategic Indicators and the Strategic Indicators, and when a simulation is executed the simulated value is shown on top of the current one, in a different colour.
+The second option in the Simulation contextual menu is Metrics, which allows the user to simulate the Strategic Indicators assessed values based on the user’s modification of the Metrics that compose the Quality Factors related to the Strategic Indicators. 
+
+This view works very similarly to the Factors view:
+* Metrics on the left, with their values represented by a slider that can be adjusted to the user’s choice.
+* Quality Factors on the left, second column, the user can see which Metrics affect to each Factor
+* Detailed Strategic Indicators, third column, the user can see which Quality Factors affect to each Strategic Indicator. * Strategic Indicators, on the right, the user can see the impact on each Strategic Indicator
+
 
 ![Metrics Simulation View](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/metrics_simulation.png)
