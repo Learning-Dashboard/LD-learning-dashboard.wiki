@@ -5,7 +5,7 @@
 
 In order to configure the Product Portfolio feature and create a new product, the user must go first to the Configuration area by clicking on the last option of the menu. 
 
-The contextual menu shows the Products option, which shows the view that enables the products configuration. 
+The contextual menu shows the **Products** option, which shows the view that enables the products configuration. 
 
 # New Project
 Inside this view, the user must click on the **New Product** button, and the system will guide the user through the necessary steps in order to create a new product. 
