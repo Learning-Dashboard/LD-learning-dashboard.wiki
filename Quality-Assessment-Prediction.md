@@ -3,7 +3,13 @@
 
 ***
 
-The Prediction functionality allows the user to see the assessment forecasting of the quality model elements. The contextual menu for this option shows four data views (Strategic Indicators, Detailed Strategic Indicators, Factors and Metrics). In order to perform the prediction, the user must choose the desired data view, select the desired forecasting technique with the dropdown and adjust the horizon of the prediction in the date filter at the top of the assessment area. The prediction always starts from the current day, and the representation of the data is only available in graphical mode, showing line charts with one or several time series depending on the Data View.
+The Prediction functionality allows the user to see the assessment forecasting of the quality model elements. 
+
+The contextual menu for this option shows four data views: **Strategic Indicators**, **Detailed Strategic Indicators**, **Factors** ,and **Metrics**. 
+
+In order to perform the prediction, the user must choose the desired data view, select the desired forecasting technique with the dropdown and adjust the horizon of the prediction in the date filter at the top of the assessment area. 
+
+The prediction always starts from the current day, and the representation of the data is only available in graphical mode, showing line charts with one or several time series depending on the Data View.
 
 # Strategic Indicators
 ![Strategic Indicators Data View – Prediction](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/si_prediction.png)
