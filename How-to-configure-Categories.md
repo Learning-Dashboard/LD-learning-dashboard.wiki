@@ -22,13 +22,13 @@ You can find the *New SI* button in the *Assessment/Strategic Indicators* menu o
 This form only appears when the categories are not defined in the system, some categories are shown as default. You can choose as many categories as you need and you need to select the color for each one (the form includes three by default). For the factors, the width of the categories is defined introducing the thresholds. For the strategic indicators, the areas for each category will be automatically calculated to have areas with the same width.
 
 In the categories form, you have the following options:
-|Icon|Action
-|----|------
-|![](images/plus.png)|this button allows the user to create a new category (strategic indicator or factor)
-|![](images/cross.png)|this button allows the user to delete the corresponding category
-|![](images/double_arrow.png)|these buttons allow the user to move categories. The list of categories should be ordered descendant, i.e. first category corresponds to the best value
-|![](images/colour_button.png)|this button allows the user to select the color that will be used in the graphical representation, e.g. the gauge charts in the graphical view for the current strategic indicator assessment
+* ![](images/plus.png): this button allows the user to create a new category (strategic indicator or factor)
+* ![](images/cross.png): this button allows the user to delete the corresponding category
+* ![](images/double_arrow.png): these buttons allow the user to move categories. The list of categories should be ordered descendant, i.e. first category corresponds to the best value
+* ![](images/colour_button.png): this button allows the user to select the color that will be used in the graphical representation, e.g. the gauge charts in the graphical view for the current strategic indicator assessment
 
 To finish the configuration, you need to click on the *Save* button
 
-**Note.** If you want to define the categories again, you need to click on *Reset categories* button in the New Strategic Indicators Form. 
+# Redefine Categories
+
+If you want to define the categories again, you need to click on **Reset categories** button in the New Strategic Indicators Form. 
