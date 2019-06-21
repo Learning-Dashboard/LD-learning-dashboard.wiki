@@ -8,7 +8,8 @@ The second option in the Simulation contextual menu is Metrics, which allows the
 This view works very similarly to the Factors view:
 * Metrics on the left, with their values represented by a slider that can be adjusted to the user’s choice.
 * Quality Factors on the left, second column, the user can see which Metrics affect to each Factor
-* Detailed Strategic Indicators, third column, the user can see which Quality Factors affect to each Strategic Indicator. * Strategic Indicators, on the right, the user can see the impact on each Strategic Indicator
+* Detailed Strategic Indicators, third column, the user can see which Quality Factors affect to each Strategic Indicator
+* Strategic Indicators, on the right, the user can see the impact on each Strategic Indicator
 
 
 ![Metrics Simulation View](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/metrics_simulation.png)
