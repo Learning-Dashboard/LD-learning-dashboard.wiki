@@ -1,3 +1,8 @@
+:rewind: [[User Guide]] >> 4. Quality Requirements Generation <br>
+:arrow_backward: 3.3. [[Simulation from Quality Requirements to Strategic Indicators]]  | 5 [[Decisions]]:arrow_forward:
+
+***
+
 In order to initiate improvements, based on a certain assessment, the tool provides quality requirements that can be added to the product backlog. When an assessment value is below a given threshold, the user receives an alert warning her/him about this situation. In order to inform the user about this alert, a message is shown in the upper right corner of the dashboard, indicating how many new alerts are available and how many of them contain associated quality requirements.
 
 ![New alert message](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/alert_message.png)
