@@ -3,7 +3,9 @@
 
 ***
 
-In order to visualise the data for trend analysis, the dashboard provides the view mode option “_Historical Data_” (fourth option in the _view mode_ menu). There are two different kind of visualizations:
+In order to visualise the data for trend analysis, the dashboard provides the view mode option **Historical Data** (fourth option in the _view mode_ menu). 
+
+There are two different kind of visualizations:
 * Lines charts including one series that shows the evolution of the assessed value, when we only have one number to show. These charts are used in the _Strategic Indicators Data View_ and _Metrics Data View_.
 * Lines charts including several series that show the evolution of the assessed value for all the elements used to calculate the assessed element. These charts are used in the _Detailed Strategic Indicators Data View_, showing the assessed value for the factors used to calculate the strategic indicators, and in the _Quality Factors Data View_, showing the assessed value for the metrics used to calculate the factor.
 
