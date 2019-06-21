@@ -1,3 +1,5 @@
+[[Wiki Home]]
+
 ### Users
 * [[User Guide]]<br>
 
