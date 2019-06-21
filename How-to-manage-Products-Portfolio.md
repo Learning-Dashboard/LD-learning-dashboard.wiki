@@ -18,8 +18,10 @@ The user must click on the **Save Product** button in order to save the new prod
 
 # Edit Project
 
-In order to modify a project, the user should select the project from the on the left, and use the **Save** button.
+In order to modify a project, the user should select the project from the on the left, and use the **Save** button (at the bottom).
+
+![Product modification](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/product_edit.png)
 
 # Delete Project
 
-In order to delete a project, the user should select the project from the on the left, and use the **Delete** button.
+In order to delete a project, the user should select the project from the on the left, and use the **Delete** button (at the bottom).
