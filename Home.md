@@ -9,7 +9,7 @@ In the Q-Rapids Strategic Dashboard Wiki you can find different kinds of documen
 <th>Communication</th>
 </tr>
   <tr>
-<th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/team_user_icon.png">End Users</th>
+<th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/team_user_icon.png" width="50">End Users</th>
 <td>    
 <ul>
 <li>[[User Guide]]</li>
@@ -22,9 +22,8 @@ In the Q-Rapids Strategic Dashboard Wiki you can find different kinds of documen
 </ul>
     </td>
   </tr>
-
   <tr>
-    <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/team_configuration.png">System Admin</th> 
+    <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/team_configuration.png" width="50">System Admin</th> 
     <td>
 <ul>
 <li>[[How to deploy the Strategic Dashboard]]</li>
@@ -41,7 +40,7 @@ In the Q-Rapids Strategic Dashboard Wiki you can find different kinds of documen
 </td> 
   </tr>
   <tr>
-    <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/quality_modellers_icon.png">Quality Modeller</th>
+    <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/quality_modellers_icon.png" width="50">Quality Modeller</th>
     <td>
 <ul>
 <li>[[How to manage Strategic Indicators]]</li>
@@ -55,7 +54,7 @@ In the Q-Rapids Strategic Dashboard Wiki you can find different kinds of documen
 </td>
   </tr>
   <tr>
-    <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/team_developers_icon.png">Developers</th>
+    <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/team_developers_icon.png"  width="50">Developers</th>
     <td>
 <ul>
 <li>[[Strategic Dashboard Architecture]]</li>
