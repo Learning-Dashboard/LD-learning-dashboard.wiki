@@ -1,3 +1,8 @@
+:rewind: [[User Guide]] >> 3.3. Simulation from Quality Requirements to Strategic Indicators <br>
+:arrow_backward: 3.2. [[Simulation from Metrics to Strategic Indicators]]  | 4. [[Quality Requirements Generation]]:arrow_forward:
+
+***
+
 The last option in the Simulation contextual menu is Quality Requirements. In this view, the user can simulate the effect that a Quality Requirement with a specific value for one Metric would have in the assessed values of the Strategic Indicators. First of all, the user must select one Quality Requirement from the list that appears when the button next to the text Quality Requirement Candidate is clicked. After that, the content of the Quality Requirement is shown in the fields of the left column, with the slider corresponding to the Metric affected by this requirement below it. The subsequent columns show the same information as in the Metrics view, and the result of the simulation is shown on top of them.
 
 ![Quality Requirements Simulation View](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/qr_simulation.png)
