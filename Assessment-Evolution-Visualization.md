@@ -9,9 +9,15 @@ In order to visualise the data for trend analysis, the dashboard provides the vi
 
 In the historical data view, the user can select the inspected period using the date filters at the top of the assessment area.
 
+# Strategic Indicators
+
 ![Strategic Indicators Data View - Historical & Graphical](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/si_historical_graphical.png)
 
+# Detailed Strategic Indicators
+
 ![Detailed Strategic Indicators Data View - Historical & Graphical](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/dsi_historical_graphical.png)
+
+# Metrics (textual)
 
 The textual option shows the data in a table, where each row corresponds to the assessment of the element for a specific day.
 
