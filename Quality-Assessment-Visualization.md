@@ -1,5 +1,5 @@
 :rewind: [[User Guide]] >> 1. Quality Assessment Visualization <br>
-:1.1 [[Current Assessment Visualization]]:arrow_forward:
+1.1 [[Current Assessment Visualization]]:arrow_forward:
 
 ***
 
