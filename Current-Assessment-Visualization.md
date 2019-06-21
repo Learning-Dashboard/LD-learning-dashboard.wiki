@@ -5,6 +5,9 @@
 
 The assessment features allow the user to inspect the result of the current and past status of the project assessments. In order to include role-dependents views, the contextual menu includes five different data views: **Strategic Indicators**, **Detailed Strategic Indicators**, **Factors**, **Metrics**, and **Quality Model**. These views are complemnted with and an additional link to Kibana Dashboards (Raw Data). These views allow the user to inspect different level of abstraction that could be more adequate to his/her role.
 
+<img src="images/logos/youtube_social_icon_red.png" width="20" 
+ alt="YouTube"> [Project Assessment Video Tutorial](https://www.youtube.com/watch?v=zKxr-FLfG_k)
+
 In addition, the contextual menu includes different view mode options in order to select how the data should be shown. The options allow graphical and textual visualization (two options on the left) of the current status or the historical data (two options on the right).
 
 In order to inspect the current project status, the dashboard provide the “Current” mode in all the data views. There are two different visualizations:
