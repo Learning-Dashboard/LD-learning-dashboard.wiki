@@ -27,7 +27,9 @@ In the categories form, you have the following options:
 * ![](images/screenshots/categories/double_arrow.png): these buttons allow the user to move categories. The list of categories should be ordered descendant, i.e. first category corresponds to the best value
 * ![](images/screenshots/categories/colour_button.png): this button allows the user to select the color that will be used in the graphical representation, e.g. the gauge charts in the graphical view for the current strategic indicator assessment
 
-To finish the configuration, you need to click on the *Save* button
+# Step 3: Save
+
+To finish the configuration, you need to click on the **Save** button
 
 # Redefine Categories
 
