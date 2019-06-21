@@ -1,0 +1,26 @@
+:rewind: [[User Guide]] >> 1.2. Assessment Evolution Visualization <br>
+:arrow_backward: 1.1. [[Current Assessment Visualization]]  | 2. [[Quality Assessment Prediction]]:arrow_forward:
+
+***
+
+In order to visualise the data for trend analysis, the dashboard provides the view mode option **Historical Data** (fourth option in the _view mode_ menu). 
+
+There are two different kind of visualizations:
+* Lines charts including one series that shows the evolution of the assessed value, when we only have one number to show. These charts are used in the _Strategic Indicators Data View_ and _Metrics Data View_.
+* Lines charts including several series that show the evolution of the assessed value for all the elements used to calculate the assessed element. These charts are used in the _Detailed Strategic Indicators Data View_, showing the assessed value for the factors used to calculate the strategic indicators, and in the _Quality Factors Data View_, showing the assessed value for the metrics used to calculate the factor.
+
+In the historical data view, the user can select the inspected period using the date filters at the top of the assessment area.
+
+# Strategic Indicators
+
+![Strategic Indicators Data View - Historical & Graphical](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/si_historical_graphical.png)
+
+# Detailed Strategic Indicators
+
+![Detailed Strategic Indicators Data View - Historical & Graphical](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/dsi_historical_graphical.png)
+
+# Metrics (textual)
+
+The textual option shows the data in a table, where each row corresponds to the assessment of the element for a specific day.
+
+![Metrics Data View - Historical & Textual](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/metrics_historical_textual.png)

@@ -5,7 +5,7 @@
 
 The user can define the categories for the assessment of the strategic indicators and factors. If you see only needles when you open the dashboard means that the categories are not defined yet.
 
-![](images/screenshots/categories/dashboard_no_categories.png)
+![](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/dashboard_no_categories.png)
 
 ## Step 1 - Click in the "New SI" button 
 
@@ -30,4 +30,3 @@ In the categories form, you have the following options:
 To finish the configuration, you need to click on the *Save* button
 
 **Note.** If you want to define the categories again, you need to click on *Reset categories* button in the New Strategic Indicators Form. 
-
