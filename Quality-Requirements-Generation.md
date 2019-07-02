@@ -7,7 +7,7 @@ In order to initiate improvements, based on a certain assessment, the tool provi
 
 ![New alert message](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/alert_message.png)
 
-When the user clicks this message, the Alerts view is shown. This view informs about all the alerts that have been received, highlighting the new ones in red. If the user wants to analyze the evolution of the element that caused the alert, the Name field can be clicked in order to see the historic assessment of the element. Next to the alert, if there is a quality requirement associated, a button “Quality Requirement” appears next to it.
+When the user clicks this message, the Alerts view is shown (details in Section 4.[[Quality Alerts]]). This view informs about all the alerts that have been received, highlighting the new ones in red. If the user wants to analyze the evolution of the element that caused the alert, the Name field can be clicked in order to see the historic assessment of the element. Next to the alert, if there is a quality requirement associated, a button “Quality Requirement” appears next to it.
 
 ![New alert with quality requirement](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/alert_qr.png)
 
