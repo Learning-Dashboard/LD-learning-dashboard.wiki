@@ -1,5 +1,5 @@
-:rewind: [[User Guide]] >> 4. Quality Alerts <br>
-:arrow_backward: 3.3. [[Simulation from Quality Requirements to Strategic Indicators]]  | 5. [[Quality Requirements Generation]]:arrow_forward:
+:rewind: [[User Guide]] >> 4. [[Quality Requirements Generation]] >> 4.1 Quality Alerts<br>
+:arrow_backward: 3.3. [[Simulation from Quality Requirements to Strategic Indicators]]  | 4.2. [[Quality Requirements]]:arrow_forward:
 
 ***
 
