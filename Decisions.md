@@ -1,5 +1,5 @@
-:rewind: [[User Guide]] >> 5. Decisions <br>
-:arrow_backward: 4. [[Quality Requirements Generation]]  | 6. [[Product Portfolio Quality Assessment Visualization]]:arrow_forward:
+:rewind: [[User Guide]] >> 6. Decisions <br>
+:arrow_backward: 5. [[Quality Requirements Generation]]  | 7. [[Product Portfolio Quality Assessment Visualization]]:arrow_forward:
 
 ***
 
