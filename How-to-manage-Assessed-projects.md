@@ -1,5 +1,5 @@
-:rewind: [[User Guide]] >> 8. Configuration >> 8.3 How to manage Assessed projects <br>
-:arrow_backward: 8.2 [[How to manage Products portfolio]] | 8.4 [[How to configure Categories]]:arrow_forward:
+:rewind: [[User Guide]] >> 6. Configuration >> 6.3 How to manage Assessed projects <br>
+:arrow_backward: 6.2 [[How to manage Products portfolio]] | 6.4 [[How to configure Categories]]:arrow_forward:
 
 ***
 
