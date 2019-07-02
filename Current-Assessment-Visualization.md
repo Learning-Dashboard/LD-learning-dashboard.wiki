@@ -21,9 +21,9 @@ In order to inspect the current project status, the dashboard provide the “Cur
 # Detailed Strategic Indicators
 ![Detailed Strategic Indicators Data View - Current & Graphical](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/dsi_current_graphical.png)
 
-For the data views, the “Textual” option in the view mode menu allows the user to visualize the information in a textual way. The next image shows the textual mode view for _Metrics Data View_. In this version, this visualization includes some information to help the user understand the element (_Description_ column) and the rationale behind the assessment value (_Rationale_ column).
+For the data views, the “Textual” option in the view mode menu allows the user to visualize the information in a textual way. The next image shows the textual mode view for _Metrics Data View_. In this version, this visualization includes some information to help the user understand the element (_Description_ column) and the rationale behind the assessment value (_Rationale_ column). As in every table in the dashboard, this view includes a search area where the user can write text in order to filter the rows, and every header of the table is a button that allows the user to order the rows by the content of the column.
 
-![Metrics Data View - Current &Textual](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/dsi_current_graphical.png)
+![Metrics Data View - Current &Textual](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/metrics_current_textual.png)
 
 # Navigation
 
