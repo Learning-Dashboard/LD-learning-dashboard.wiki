@@ -35,6 +35,6 @@ In case that the system is configured with the location of the product backlog, 
 
 ## Step 5: Quality Requirements 
 
-Finally, the dashboard provides a list that shows all the Quality Requirements that have been added as a result of a decision taken by a user (details in Section 4.2[[Quality Requirements]]). 
+Finally, the dashboard provides a list that shows all the Quality Requirements that have been added as a result of a decision taken by a user (details in Section 4.2 [[Quality Requirements]]). 
 
 ![Quality Requirements list](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/qr_list.png)
