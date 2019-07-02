@@ -1,5 +1,5 @@
-:rewind: [[User Guide]] >> 8. Configuration >> 8.4 How to configure Categories <br>
-:arrow_backward: 8.3 [[How to manage Assessed projects]]
+:rewind: [[User Guide]] >> 6. Configuration >> 6.4 How to configure Categories <br>
+:arrow_backward: 6.3 [[How to manage Assessed projects]]
 
 ***
 
