@@ -1,5 +1,5 @@
 :rewind: [[User Guide]] >> 3.3. Simulation from Quality Requirements to Strategic Indicators <br>
-:arrow_backward: 3.2. [[Simulation from Metrics to Strategic Indicators]]  | 4. [[Quality Requirements Generation]]:arrow_forward:
+:arrow_backward: 3.2. [[Simulation from Metrics to Strategic Indicators]]  | 4. [[Quality Alerts]]:arrow_forward:
 
 ***
 
