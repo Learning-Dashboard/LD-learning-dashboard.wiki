@@ -7,7 +7,7 @@ In order to initiate improvements, based on a certain assessment, the tool provi
 
 ![New alert message](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/alert_message.png)
 
-When the user clicks this message, the Alerts view is shown. This view informs about all the alerts that have been received, highlighting the new ones in red. Next to the alert, if there is a quality requirement associated, a button “Quality Requirement” appears next to it.
+When the user clicks this message, the Alerts view is shown. This view informs about all the alerts that have been received, highlighting the new ones in red. If the user wants to analyze the evolution of the element that caused the alert, the Name field can be clicked in order to see the historic assessment of the element. Next to the alert, if there is a quality requirement associated, a button “Quality Requirement” appears next to it.
 
 ![New alert with quality requirement](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/alert_qr.png)
 
@@ -22,6 +22,6 @@ In case that the system is configured with the location of the product backlog, 
 
 Instead of adding or ignoring the Quality Requirement, the user can gain insight on the effects of it by performing a simulation. If the user clicks in the Simulate button at the bottom right of the suggested Quality Requirement view, the dashboard shows the Quality Requirements Simulation view with the Quality Requirement already loaded with its corresponding metric, ready to be changed by the user in order to simulate it as explained [here](https://github.com/q-rapids/qrapids-dashboard/wiki/Simulation-from-Quality-Requirements-to-Strategic-Indicators).
 
-Finally, the dashboard provides a list that shows all the Quality Requirements that have been added as a result of a decision taken by a user. This list contains, for every Quality Requirement, the requirement itself, the description, the goal and, if present, the backlog identifier and the backlog URL of the issue created in the backlog.
+Finally, the dashboard provides a list that shows all the Quality Requirements that have been added as a result of a decision taken by a user. This list contains, for every Quality Requirement, the requirement itself, the description, the goal and, if present, the backlog identifier and the backlog URL of the issue created in the backlog. The Alert button shows the information of the alert that motivated the Quality Requirement, if any.
 
 ![Quality Requirements list](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/qr_list.png)
