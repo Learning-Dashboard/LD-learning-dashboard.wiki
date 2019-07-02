@@ -12,15 +12,15 @@ This view informs about all the alerts that have been received, highlighting the
 (image missing - some filter applied)
 
 * **Clicking on the Column Name**: The alerts table is sorted by this column. The table is sorted by default per _Date_.
-* **Clicking on a concrete Name**: The historical view for the corresponding element is open from 7 days before the alert to today.
+* **Element Historical Assessment**: Clicking on a concrete _Name_ the historical view for the corresponding element raising the alert is open from 7 days before the alert to today. If _Type_=FACTOR, all the metrics impacting the factor will be included in the view.
 
 (image missing - historical data view)
 
-* **Quality Requirement button**: When there is a quality requirement associated
+* **Associated Quality Requirement**: When there is a quality requirement associated the _Quality Requirement_ button appears. This button shows the quality requirement candidates when the alert has not been processed yet.
 
 (image missing - quality requirement form)
 
-* **Dedicion button**: When a decision is taken based on the alert
+* **Dedicion**: When the alert has been processed and decision has been take, the _Decision_ button appears, showing the details of the decision (quality requirement and decision).
 
 (image missing - decision form)
 
