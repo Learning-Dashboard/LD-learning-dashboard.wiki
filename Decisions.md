@@ -11,6 +11,6 @@ For every decision, this list shows the date, the decision type (which can be ei
 ![Decisions list](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/decisions_list.png)
 
 ## Decisions in Historical Data Views
-The decisions are also shown in the historical views of the assessment. In order to see the effects of the decisions in the assessment of the elements of the quality model, the charts show points for every decision taken in the corresponding days. For both types ADD (**+**) and IGNORE (**-**), the information box inside the chart shows the Quality Requirement and the comments made by the user.
+The decisions are also shown in the historical views of the assessment. In order to see the effects of the decisions in the assessment of the elements of the quality model, the charts show points for every decision taken in the corresponding days. For both types ADD (**+**) and IGNORE (**x**), the information box inside the chart shows the Quality Requirement and the comments made by the user.
 
-![Decisions historical](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/decisions_historical.png)
+![Decisions chart](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/decisions_chart.png) ![Decisions chart info](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/decisions_chart_info.png)
