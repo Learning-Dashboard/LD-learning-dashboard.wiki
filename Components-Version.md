@@ -1,1 +1,20 @@
-Hi
+<table>
+  <tr>
+    <th>Component</th>
+    <th>S1</th>
+    <th>S2</th>
+    <th>S3</th>
+    <th>S4</th>
+    <th>S5</th>
+    <th>S6</th>
+    <th>S7</th>
+  </tr><tr>
+    <td>qr-dashboard</td>
+    <td>0.3.5</td>
+  </tr><tr>
+    <td>qr-qma</td>
+  </tr><tr>
+    <td>qr-si-assessment</td>
+  </tr><tr>
+    <td>qr-forecast</td>
+  </tr>
