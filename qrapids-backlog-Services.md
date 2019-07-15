@@ -39,11 +39,13 @@ Example of the REST API endpoint
 ### RESPONSE
 `[{`<br>
 &nbsp; &nbsp; &nbsp;`"milestone_date": "01/04/2019",`<br>
-&nbsp; &nbsp; &nbsp;`"milestone_description": "Version 1.2.5"`<br>
+&nbsp; &nbsp; &nbsp;`"milestone_name": "Version 1.2.5",`<br>
+&nbsp; &nbsp; &nbsp;`"milestone_description": "Release fixing some bugs"`<br>
 &nbsp; &nbsp; &nbsp;`"milestone_type": "Internal release",`<br>
 `},{`<br>
 &nbsp; &nbsp; &nbsp;`"milestone_date": "30/06/2019",`<br>
-&nbsp; &nbsp; &nbsp;`"milestone_description": "Version 1.3"`<br>
+&nbsp; &nbsp; &nbsp;`"milestone_name": "Version 1.3"`<br>
+&nbsp; &nbsp; &nbsp;`"milestone_description": "Version 1.3 adding new features"`<br>
 &nbsp; &nbsp; &nbsp;`"milestone_type": "Release",`<br>
 `}]`<br>
 
@@ -59,18 +61,17 @@ Example of the REST API endpoint
 ### RESPONSE
 `[{`<br>
 &nbsp; &nbsp; &nbsp;`"date_from": "01/04/2019",`<br>
-&nbsp; &nbsp; &nbsp;`"date_to": "07/04/2019"`<br>
-&nbsp; &nbsp; &nbsp;`"phase_description": "Srpint 23",`<br>
+&nbsp; &nbsp; &nbsp;`"date_to": "30/04/2019"`<br>
+&nbsp; &nbsp; &nbsp;`"phase_name": "Project set-up",`<br>
+&nbsp; &nbsp; &nbsp;`"phase_description": "Eliciting project goals & setting-up the infrastruture and teams",`<br>
 `},{`<br>
-&nbsp; &nbsp; &nbsp;`"date_from": "08/04/2019",`<br>
-&nbsp; &nbsp; &nbsp;`"date_to": "14/04/2019"`<br>
-&nbsp; &nbsp; &nbsp;`"phase_description": "Srpint 24",`<br>
+&nbsp; &nbsp; &nbsp;`"date_from": "01/05/2019",`<br>
+&nbsp; &nbsp; &nbsp;`"date_to": "15/05/2019"`<br>
+&nbsp; &nbsp; &nbsp;`"phase_name": "Design",`<br>
+&nbsp; &nbsp; &nbsp;`"phase_description": "Defining project requirements and initial design",`<br>
 `},{`<br>
-&nbsp; &nbsp; &nbsp;`"date_from": "15/04/2019",`<br>
-&nbsp; &nbsp; &nbsp;`"date_to": "21/04/2019"`<br>
-&nbsp; &nbsp; &nbsp;`"phase_description": "Srpint 25",`<br>
-`},{`<br>
-&nbsp; &nbsp; &nbsp;`"date_from": "22/04/2019",`<br>
-&nbsp; &nbsp; &nbsp;`"date_to": "28/04/2019"`<br>
-&nbsp; &nbsp; &nbsp;`"phase_description": "Srpint 26",`<br>
+&nbsp; &nbsp; &nbsp;`"date_from": "16/05/2019",`<br>
+&nbsp; &nbsp; &nbsp;`"date_to": "30/09/2019"`<br>
+&nbsp; &nbsp; &nbsp;`"phase_name": "Development",`<br>
+&nbsp; &nbsp; &nbsp;`"phase_description": "Development, Testing, and Releasing",`<br>
 `}]`<br>
