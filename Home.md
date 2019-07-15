@@ -29,6 +29,7 @@ In the Q-Rapids Strategic Dashboard Wiki you can find different kinds of documen
 <ul>
 <li>[[How to deploy the Strategic Dashboard]]</li>
 <li>[[Strategic Dashboard Configuration File]]</li>
+<li>[[Components Version]]</li>
 <li>[[qrapids-backlog Services]]</li>
 <li>[[Elasticsearch Indexes]]</li>
 </ul>
