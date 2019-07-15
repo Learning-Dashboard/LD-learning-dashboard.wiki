@@ -1,3 +1,4 @@
+## (Executable) Software Components
 <table>
   <tr>
     <th>Component</th>
@@ -18,3 +19,47 @@
   </tr><tr>
     <td>qr-forecast</td>
   </tr>
+</table>
+
+### Metadata
+* **S1**: Current software version 
+* **S2**: Permanent link to executables of this version
+* **S3**: Legal Software license GNU general public license
+* **S4**: Computing platform/Operating system
+* **S5**: Installation requirements & dependencies
+* **S6**: Link to user manual
+* **S7**: Support email for questions
+
+## Code Components
+<table>
+  <tr>
+    <th>Component</th>
+    <th>C1</th>
+    <th>C2</th>
+    <th>C3</th>
+    <th>C4</th>
+    <th>C5</th>
+    <th>C6</th>
+    <th>C7</th>
+    <th>C8</th>
+  </tr><tr>
+    <td>qr-dashboard</td>
+    <td>0.3.5</td>
+  </tr><tr>
+    <td>qr-qma</td>
+  </tr><tr>
+    <td>qr-si-assessment</td>
+  </tr><tr>
+    <td>qr-forecast</td>
+  </tr>
+</table>
+
+### Metadata
+* **C1**: Current code version
+* **C2**: Permanent link to code repository used of this code version 
+* **C3**: Legal code license
+* **C4**: Code versioning system used
+* **C5**: Software code languages, tools, and services used
+* **C6**: Compilation requirements, operating environments & dependencies
+* **C7**: Link to developer documentation/manual
+* **C8**: Support email for questions
