@@ -15,7 +15,9 @@
     <td>https://github.com/q-rapids/qrapids-dashboard/releases</td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
-    <td>A web server (e.g. Tomcat), Oracle Java JRE, PostgreSQL, Elastic Search</td>
+    <td>Apache Tomcat, Oracle Java JRE, PostgreSQL, Elastic Search</td>
+    <td>https://github.com/q-rapids/qrapids-dashboard/wiki</td>
+    <td>llopez@essi.upc.edu</td>
   </tr><tr>
     <td>qr-qma</td>
     <td>0.11</td>
@@ -23,20 +25,26 @@
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
     <td>Oracle Java JRE, Elastic Search</td>
+    <td>-</td>
+    <td>llopez@essi.upc.edu</td>
   </tr><tr>
     <td>qr-si-assessment</td>
     <td>0.4</td>
     <td>TBD</td>
     <td>GNU GPL v3</td>
     <td>Linux, Microsoft Windows, OS X</td>
-    <td>A web server (e.g. Tomcat), Oracle Java JRE</td>
+    <td>Apache Tomcat (for RESTful interface), Oracle Java JRE</td>
+    <td>-</td>
+    <td>mmanzano@essi.upc.edu</td>
   </tr><tr>
     <td>qr-forecast</td>
     <td>0.3</td>
     <td>TBD</td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
-    <td>A web server (e.g. Tomcat), Oracle Java JRE, R server</td>
+    <td>Apache Tomcat (for RESTful interface), Oracle Java JRE, R server</td>
+    <td>-</td>
+    <td>mmanzano@essi.upc.edu</td>
   </tr>
 </table>
 
@@ -67,13 +75,20 @@
     <td>https://github.com/q-rapids/qrapids-dashboard</td>
     <td>Apache License 2.0</td>
     <td>git</td>
-    <td>Java, 
+    <td>Java JDK, Spring Boot, AngularJS</td>
+    <td>Java JDK, Gradle, Chart.js, ElasticSearch java API</td>
+    <td>https://github.com/q-rapids/qrapids-dashboard/wiki</td>
+    <td>llopez@essi.upc.edu</td>
   </tr><tr>
     <td>qr-qma</td>
     <td>0.11</td>
     <td>https://github.com/q-rapids/qrapids-qma-elastic</td>
     <td>Apache License 2.0</td>
     <td>git</td>
+    <td>Java JDK, Spring Boot</td>
+    <td>Java JDK, Gradle, ElasticSearch java API</td>
+    <td>https://github.com/q-rapids/qrapids-qma-elastic</td>
+    <td>llopez@essi.upc.edu</td>
   </tr><tr>
     <td>qr-si-assessment</td>
     <td>0.4</td>
@@ -81,6 +96,11 @@
         https://github.com/q-rapids/qrapids-si_assessment-rest</td>
     <td>GNU GPL v3</td>
     <td>git</td>
+    <td>Java JDK, Spring Boot (for RESTful interface)</td>
+    <td>Java JDK, Gradle, UnBBayes</td>
+    <td>https://github.com/q-rapids/qrapids-si_assessment<br/> 
+        https://github.com/q-rapids/qrapids-si_assessment-rest</td>
+    <td>mmanzano@essi.upc.edu</td>
   </tr><tr>
     <td>qr-forecast</td>
     <td>0.3</td>
@@ -88,6 +108,11 @@
         https://github.com/q-rapids/qrapids-forecast-rest</td>
     <td>Apache License 2.0</td>
     <td>git</td>
+    <td>Java JDK, Spring Boot (for RESTful interface)</td>
+    <td>Java JDK, Gradle, Rserve, REngine</td>
+    <td>https://github.com/q-rapids/qrapids-forecast<br/>
+        https://github.com/q-rapids/qrapids-forecast-rest</td>
+    <td>mmanzano@essi.upc.edu</td>
   </tr>
 </table>
 
