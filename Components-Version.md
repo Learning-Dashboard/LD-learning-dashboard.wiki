@@ -50,10 +50,13 @@
     <td>0.3.5</td>
   </tr><tr>
     <td>qr-qma</td>
+    <td>0.11</td>
   </tr><tr>
     <td>qr-si-assessment</td>
+    <td>0.4</td>
   </tr><tr>
     <td>qr-forecast</td>
+    <td>0.3</td>
   </tr>
 </table>
 
