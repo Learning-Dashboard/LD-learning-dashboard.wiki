@@ -13,18 +13,29 @@
     <td>qr-dashboard</td>
     <td>0.3.5</td>
     <td>https://github.com/q-rapids/qrapids-dashboard/releases</td>
+    <td>Apache License 2.0</td>
+    <td>Linux, Microsoft Windows, OS X</td>
   </tr><tr>
     <td>qr-qma</td>
     <td>0.11</td>
     <td>TBD</td>
+    <td>Apache License 2.0</td>
+    <td>Linux, Microsoft Windows, OS X</td>
+
   </tr><tr>
     <td>qr-si-assessment</td>
     <td>0.4</td>
     <td>TBD</td>
+    <td>GNU GPL v3</td>
+    <td>Linux, Microsoft Windows, OS X</td>
+
   </tr><tr>
     <td>qr-forecast</td>
     <td>0.3</td>
     <td>TBD</td>
+    <td>Apache License 2.0</td>
+    <td>Linux, Microsoft Windows, OS X</td>
+
   </tr>
 </table>
 
@@ -53,18 +64,28 @@
     <td>qr-dashboard</td>
     <td>0.3.5</td>
     <td>https://github.com/q-rapids/qrapids-dashboard</td>
+    <td>Apache License 2.0</td>
+    <td>git</td>
   </tr><tr>
     <td>qr-qma</td>
     <td>0.11</td>
     <td>https://github.com/q-rapids/qrapids-qma-elastic</td>
+    <td>Apache License 2.0</td>
+    <td>git</td>
   </tr><tr>
     <td>qr-si-assessment</td>
     <td>0.4</td>
     <td>https://github.com/q-rapids/qrapids-si_assessment<br/> 
         https://github.com/q-rapids/qrapids-si_assessment-rest</td>
+    <td>GNU GPL v3</td>
+    <td>git</td>
   </tr><tr>
     <td>qr-forecast</td>
     <td>0.3</td>
+    <td>https://github.com/q-rapids/qrapids-forecast<br/>
+        https://github.com/q-rapids/qrapids-forecast-rest</td>
+    <td>Apache License 2.0</td>
+    <td>git</td>
   </tr>
 </table>
 
