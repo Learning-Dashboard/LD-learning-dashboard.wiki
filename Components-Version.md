@@ -16,7 +16,7 @@
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
     <td>Apache Tomcat, Oracle Java JRE, PostgreSQL, Elastic Search</td>
-    <td>https://github.com/q-rapids/qrapids-dashboard/wiki</td>
+    <td><a href="https://github.com/q-rapids/qrapids-dashboard/wiki">https://github.com/q-rapids/qrapids-dashboard/wiki</a></td>
     <td>llopez@essi.upc.edu</td>
   </tr><tr>
     <td>qr-qma</td>
@@ -72,46 +72,44 @@
   </tr><tr>
     <td>qr-dashboard</td>
     <td>0.3.5</td>
-    <td>https://github.com/q-rapids/qrapids-dashboard</td>
+    <td><a href="https://github.com/q-rapids/qrapids-dashboard">https://github.com/q-rapids/qrapids-dashboard</a></td>
     <td>Apache License 2.0</td>
     <td>git</td>
     <td>Java JDK, Spring Boot, AngularJS</td>
     <td>Java JDK, Gradle, Chart.js, ElasticSearch java API</td>
-    <td>https://github.com/q-rapids/qrapids-dashboard/wiki</td>
+    <td><a href="https://github.com/q-rapids/qrapids-dashboard/wiki">https://github.com/q-rapids/qrapids-dashboard/wiki</a></td>
     <td>llopez@essi.upc.edu</td>
   </tr><tr>
     <td>qr-qma</td>
     <td>0.11</td>
-    <td>https://github.com/q-rapids/qrapids-qma-elastic</td>
+    <td><a href="https://github.com/q-rapids/qrapids-qma-elastic">https://github.com/q-rapids/qrapids-qma-elastic</a></td>
     <td>Apache License 2.0</td>
     <td>git</td>
     <td>Java JDK, Spring Boot</td>
     <td>Java JDK, Gradle, ElasticSearch java API</td>
-    <td>https://github.com/q-rapids/qrapids-qma-elastic</td>
+    <td><a href="https://github.com/q-rapids/qrapids-qma-elastic">https://github.com/q-rapids/qrapids-qma-elastic</a></td>
     <td>llopez@essi.upc.edu</td>
   </tr><tr>
     <td>qr-si-assessment</td>
     <td>0.4</td>
-    <td>https://github.com/q-rapids/qrapids-si_assessment<br/> 
-        https://github.com/q-rapids/qrapids-si_assessment-rest</td>
+    <td><a href="https://github.com/q-rapids/qrapids-si_assessment">https://github.com/q-rapids/qrapids-si_assessment</a><br/><a href="https://github.com/q-rapids/qrapids-si_assessment-rest">https://github.com/q-rapids/qrapids-si_assessment-rest</a></td>
     <td>GNU GPL v3</td>
     <td>git</td>
     <td>Java JDK, Spring Boot (for RESTful interface)</td>
     <td>Java JDK, Gradle, UnBBayes</td>
-    <td>https://github.com/q-rapids/qrapids-si_assessment<br/> 
-        https://github.com/q-rapids/qrapids-si_assessment-rest</td>
+    <td><a href="https://github.com/q-rapids/qrapids-si_assessment">https://github.com/q-rapids/qrapids-si_assessment</a><br/><a href="https://github.com/q-rapids/qrapids-si_assessment-rest">https://github.com/q-rapids/qrapids-si_assessment-rest</a></td>
     <td>mmanzano@essi.upc.edu</td>
   </tr><tr>
     <td>qr-forecast</td>
     <td>0.3</td>
-    <td>https://github.com/q-rapids/qrapids-forecast<br/>
-        https://github.com/q-rapids/qrapids-forecast-rest</td>
+    <td><a href="https://github.com/q-rapids/qrapids-forecast">https://github.com/q-rapids/qrapids-forecast</a><br/>
+        <a href="https://github.com/q-rapids/qrapids-forecast-rest">https://github.com/q-rapids/qrapids-forecast-rest</a></td>
     <td>Apache License 2.0</td>
     <td>git</td>
     <td>Java JDK, Spring Boot (for RESTful interface)</td>
     <td>Java JDK, Gradle, Rserve, REngine</td>
-    <td>https://github.com/q-rapids/qrapids-forecast<br/>
-        https://github.com/q-rapids/qrapids-forecast-rest</td>
+    <td><a href="https://github.com/q-rapids/qrapids-forecast">https://github.com/q-rapids/qrapids-forecast</a><br/>
+        <a href="https://github.com/q-rapids/qrapids-forecast-rest">https://github.com/q-rapids/qrapids-forecast-rest</a></td>
     <td>mmanzano@essi.upc.edu</td>
   </tr>
 </table>
