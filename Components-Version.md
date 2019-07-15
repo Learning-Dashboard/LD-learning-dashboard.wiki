@@ -12,22 +12,26 @@
   </tr><tr>
     <td>qr-dashboard</td>
     <td>0.3.5</td>
+    <td>https://github.com/q-rapids/qrapids-dashboard/releases</td>
   </tr><tr>
     <td>qr-qma</td>
     <td>0.11</td>
+    <td>TBD</td>
   </tr><tr>
     <td>qr-si-assessment</td>
     <td>0.4</td>
+    <td>TBD</td>
   </tr><tr>
     <td>qr-forecast</td>
     <td>0.3</td>
+    <td>TBD</td>
   </tr>
 </table>
 
 ### Metadata
 * **S1**: Current software version 
 * **S2**: Permanent link to executables of this version
-* **S3**: Legal Software license GNU general public license
+* **S3**: Legal Software license
 * **S4**: Computing platform/Operating system
 * **S5**: Installation requirements & dependencies
 * **S6**: Link to user manual
@@ -48,12 +52,16 @@
   </tr><tr>
     <td>qr-dashboard</td>
     <td>0.3.5</td>
+    <td>https://github.com/q-rapids/qrapids-dashboard</td>
   </tr><tr>
     <td>qr-qma</td>
     <td>0.11</td>
+    <td>https://github.com/q-rapids/qrapids-qma-elastic</td>
   </tr><tr>
     <td>qr-si-assessment</td>
     <td>0.4</td>
+    <td>https://github.com/q-rapids/qrapids-si_assessment<br/> 
+        https://github.com/q-rapids/qrapids-si_assessment-rest</td>
   </tr><tr>
     <td>qr-forecast</td>
     <td>0.3</td>
