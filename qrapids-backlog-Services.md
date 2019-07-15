@@ -34,7 +34,12 @@ Example of the REST API endpoint
 `curl -XPOST <qr-issuetracker URL>/milestones -H 'Content-Type: application/json' -d '`<br>
 `{`<br>
 &nbsp; &nbsp; &nbsp;`"project_id": "PR_X12",`<br>
+&nbsp; &nbsp; &nbsp;`"date_from": "PR_X12",`<br>
 `}'`<br>
+
+date_from is optional:
+* filled: the result is the list of milestones from this day
+* not filled: the result is the list of all milestones associated to the project
 
 ### RESPONSE
 `[{`<br>
