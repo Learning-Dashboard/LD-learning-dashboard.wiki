@@ -15,27 +15,28 @@
     <td>https://github.com/q-rapids/qrapids-dashboard/releases</td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
+    <td>A web server (e.g. Tomcat), Oracle Java JRE, PostgreSQL, Elastic Search</td>
   </tr><tr>
     <td>qr-qma</td>
     <td>0.11</td>
     <td>TBD</td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
-
+    <td>Oracle Java JRE, Elastic Search</td>
   </tr><tr>
     <td>qr-si-assessment</td>
     <td>0.4</td>
     <td>TBD</td>
     <td>GNU GPL v3</td>
     <td>Linux, Microsoft Windows, OS X</td>
-
+    <td>A web server (e.g. Tomcat), Oracle Java JRE</td>
   </tr><tr>
     <td>qr-forecast</td>
     <td>0.3</td>
     <td>TBD</td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
-
+    <td>A web server (e.g. Tomcat), Oracle Java JRE, R server</td>
   </tr>
 </table>
 
@@ -66,6 +67,7 @@
     <td>https://github.com/q-rapids/qrapids-dashboard</td>
     <td>Apache License 2.0</td>
     <td>git</td>
+    <td>Java, 
   </tr><tr>
     <td>qr-qma</td>
     <td>0.11</td>
