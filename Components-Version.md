@@ -1,4 +1,4 @@
-# Q-Rapids Strategic Dashboard v0.3.5.
+# Q-Rapids Strategic Dashboard v0.3.5
 
 The last version of the dashboard is available at https://github.com/q-rapids/qrapids-dashboard/releases
 
