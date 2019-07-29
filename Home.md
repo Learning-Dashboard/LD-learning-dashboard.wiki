@@ -59,6 +59,7 @@ In the Q-Rapids Strategic Dashboard Wiki you can find different kinds of documen
     <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/team_developers_icon.png"  width="50"><br>Developers</th>
     <td>
 <ul>
+<li>[[Development Guidelines]]</li>
 <li>[[Strategic Dashboard Architecture]]</li>
 <li>[[How to deploy the Strategic Dashboard]]</li>
 <li>[[Components Version]]</li>
