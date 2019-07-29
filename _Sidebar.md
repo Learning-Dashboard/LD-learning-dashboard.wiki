@@ -14,6 +14,7 @@
 * [[How to manage Strategic Indicators]]
 
 ### Developers
+* [[Development Guidelines]]
 * [[Strategic Dashboard Architecture]] <br>
 * [[How to deploy the Strategic Dashboard]]<br>
 * [[Components Version]]
