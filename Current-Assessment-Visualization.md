@@ -18,6 +18,10 @@ In order to inspect the current project status, the dashboard provide the “Cur
 # Strategic Indicators
 ![Strategic Indicators Data View - Current & Graphical](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/si_current_graphical.png)
 
+![Strategic Indicators - Warning](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/si_warning.png)
+
+![Strategic Indicators - Warning - Tooltip](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/si_warning_tooltip.png)
+
 # Detailed Strategic Indicators
 ![Detailed Strategic Indicators Data View - Current & Graphical](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/dsi_current_graphical.png)
 

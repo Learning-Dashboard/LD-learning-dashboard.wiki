@@ -11,11 +11,15 @@ There are two different kind of visualizations:
 * Lines charts including one series that shows the evolution of the assessed value, when we only have one number to show. These charts are used in the _Strategic Indicators Data View_ and _Metrics Data View_.
 * Lines charts including several series that show the evolution of the assessed value for all the elements used to calculate the assessed element. These charts are used in the _Detailed Strategic Indicators Data View_, showing the assessed value for the factors used to calculate the strategic indicators, and in the _Quality Factors Data View_, showing the assessed value for the metrics used to calculate the factor.
 
-In the historical data view, the user can select the inspected period using the date filters at the top of the assessment area.
+Every chart also shows two straight lines, representing the lowest value of the highest category and the highest value of the lowest category, with the color of the corresponding categories.
+
+In the historical data view, the user can select the inspected period using the date filters at the top of the assessment area. The user can also select the _fit to content_ option, which changes the values of the _y_ axis of the charts so the values correspond to the lowest and grates value found in the data being displayed.
 
 # Strategic Indicators
 
 ![Strategic Indicators Data View - Historical & Graphical](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/si_historical_graphical.png)
+
+![Strategic Indicators Data View - Historical & Graphical - Fit](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/si_historical_graphical_fit.png)
 
 # Detailed Strategic Indicators
 

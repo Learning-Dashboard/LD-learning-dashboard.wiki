@@ -3,4 +3,6 @@
 
 ***
 
+![Strategic Indicator creation](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/si_creation.png)
 
+![Strategic Indicator edition](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/si_edit.png)
