@@ -18,9 +18,22 @@ In order to inspect the current project status, the dashboard provide the “Cur
 # Strategic Indicators
 ![Strategic Indicators Data View - Current & Graphical](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/si_current_graphical.png)
 
-![Strategic Indicators - Warning](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/si_warning.png)
+If there is information about the assessed project milestones, a note informs about the remaining time for the next milestone (yellow area at the top right corner) of the assessment area.
 
-![Strategic Indicators - Warning - Tooltip](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/si_warning_tooltip.png)
+The dashboard also inform if there has been some issue during the strategic indicator computation. A warning sign appear bellow the strategic indicator informing about the following situations:
+* When the strategic indicator is outdated: the assessment date (day when the SI was computed) is before yesterday
+* When the factors assessment is outdated: the factors' assessment date is before the strategic indicators' assessment date
+* When some factors were missing
+
+The warning reasons are shown when the user locate the mouse over the warning sign (tool-tip) and they are informed in the textual view.
+
+<table border="0" align="center">
+<tr>
+<td><img src="https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/si_warning.png"></th>
+<td><img src="https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/si_warning_tooltip.png""></th>
+</tr>
+</table>
+
 
 # Detailed Strategic Indicators
 ![Detailed Strategic Indicators Data View - Current & Graphical](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/dsi_current_graphical.png)
