@@ -29,7 +29,7 @@ The dashboard is configuring using an `application.properties` file. If you are 
 **pabre.url=**`<PABRE SERVICES URL>`
 
 ### #Backlog connection – Backlog RESTful services
-**backlog.url=**`<NEW ISSUE END POINT>`
+**backlog.url=**`<BACKLOG SERVICES URL>` this URL is used to communicate with the backlog tool (see [[qrapids backlog Services]] for the services it has to provide)
 
 ### #Help menu links
 **help.process=**`<Q-Rapids Process webpage>`<br>
