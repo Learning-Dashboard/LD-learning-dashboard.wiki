@@ -16,4 +16,13 @@ The user must write the name of the strategic indicator (mandatory), and he/she 
 
 The user must click on the **Save Strategic Indicator** button in order to save the new strategic indicator in the system.![Strategic Indicator creation](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/si_creation.png)
 
+# Edit Strategic Indicator
+
+In order to modify a strategic indicator from a concrete project, the user should select the project and then the strategic indicator from the list (on the left), and use the **Save** button (at the bottom).
+
 ![Strategic Indicator edition](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/si_edit.png)
+
+# Delete Strategic Indicator
+
+In order to delete a strategic indicator from a concrete project, the user should select the project and then the strategic indicator from the list (on the left), and use the **Delete** button (at the bottom).
+
