@@ -4,7 +4,7 @@ qrapids-backlog RESTful services are used to connect the dashboard with a concre
 * know the list of milestones for a project: Milestone is referring to important dates for the project (internal releases, releases, quality check points,...).
 * Know the list of phases for a project (**under development**): A phase is any kind of period of time (project phases, sprints, ...).
 
-In order to configure the connection to these services, you need to configure the `backlog.url` in the `application.properties` file (detailed information in [[Strategic Dashboard Configuration File]])
+In order to configure the connection to these services, you need to configure the `backlog.url` in the `application.properties` file (detailed information in [[Configuration File]])
 
 ## Export QR service
 Example of the REST API endpoint
