@@ -1,7 +1,7 @@
 # Q-Rapids Strategic Dashboard User's Guide
 
 &nbsp;0. [[Strategic Dashboard Layout]]<br>
-&nbsp;1. [[Quality Assessment Visualization]]<br>
+&nbsp;1. Quality Assessment Visualization<br>
 &nbsp;&nbsp;&nbsp;1.1 [[Current Assessment Visualization]] <img src="images/logos/youtube_social_icon_red.png" width="20" 
  alt="YouTube"> [Project Assessment Video Tutorial](https://www.youtube.com/watch?v=zKxr-FLfG_k)<br>
 &nbsp;&nbsp;&nbsp;1.2 [[Assessment Evolution Visualization]] <img src="images/logos/youtube_social_icon_red.png" width="20" alt="YouTube"> [Project Evolution Video Tutorial](https://www.youtube.com/watch?v=8xctgdKkkXs)<br>
