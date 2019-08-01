@@ -1,4 +1,4 @@
-:rewind: [[User Guide]] >> 1. Quality Assessment Visualization <br>
+:rewind: [[User Guide]] >> 0. Strategic Dashboard Layout <br>
 1.1 [[Current Assessment Visualization]]:arrow_forward:
 
 ***
