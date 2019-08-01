@@ -1,6 +1,6 @@
 The last version of the dashboard is available at https://github.com/q-rapids/qrapids-dashboard/releases
 
-# Q-Rapids Strategic Dashboard v0.3.6
+# Q-Rapids Strategic Dashboard (v0.3.6 & v0.3.5)
 ## (Executable) Software Components
 <table>
   <tr>
@@ -126,6 +126,3 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
 * **C6**: Compilation requirements, operating environments & dependencies
 * **C7**: Link to developer documentation/manual
 * **C8**: Support email for questions
-
-# Q-Rapids Strategic Dashboard Previous versions
-* [[Components Version v0.3.5]]
