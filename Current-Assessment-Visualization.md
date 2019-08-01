@@ -34,6 +34,7 @@ The warning reasons are shown when the user locate the mouse over the warning si
 </tr>
 </table>
 
+The strategic indicators' assessment date is included at the bottom and right corner of the assessment area.
 
 # Detailed Strategic Indicators
 ![Detailed Strategic Indicators Data View - Current & Graphical](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/dsi_current_graphical.png)
