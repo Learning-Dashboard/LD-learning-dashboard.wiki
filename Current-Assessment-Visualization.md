@@ -1,5 +1,5 @@
 :rewind: [[User Guide]] >> 1.1. Current Assessment Visualization <br>
-:arrow_backward: 1. [[Quality Assessment Visualization]]  | 1.2 [[Assessment Evolution Visualization]]:arrow_forward:
+:arrow_backward: 0. [[Strategic Dashboard Layout]]  | 1.2 [[Assessment Evolution Visualization]]:arrow_forward:
 
 ***
 
