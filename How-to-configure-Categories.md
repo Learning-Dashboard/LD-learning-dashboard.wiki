@@ -33,4 +33,10 @@ To finish the configuration, you need to click on the **Save** button
 
 # Redefine Categories
 
-If you want to define the categories again, you need to click on **Reset categories** button in the New Strategic Indicators Form. 
+If you want to define the categories again, you need to click on **Reset categories** button in the New Strategic Indicators Form.
+
+# New Categories menu
+
+![New Strategic Indicator Categories](images/screenshots/categories/new_SI_categories.png)
+
+![New Factor Categories](images/screenshots/categories/new_factor_categories.png)

@@ -29,8 +29,8 @@ The dashboard is configuring using an `application.properties` file. If you are 
 **pabre.url=**`<PABRE SERVICES URL>`
 
 ### #Backlog connection – Backlog RESTful services (see [[qrapids backlog Services]])
-**backlog.newIssue.url=**`<BACKLOG SERVICE - NEW QR>` (the dashboard provides the test service <DASHBOARD URL>/XXX)<br>
-**backlog.milestones.url=**`<BACKLOG SERVICES - MILESTONES LIST>` (the dashboard provides the test service <DASHBOARD URL>/XX)<br>
+**backlog.newIssue.url=**`<BACKLOG SERVICE - NEW QR>` (the dashboard provides the test service `<DASHBOARD URL>/api/createIssueTest`)<br>
+**backlog.milestones.url=**`<BACKLOG SERVICES - MILESTONES LIST>` (the dashboard provides the test service `<DASHBOARD URL>/api/milestonesTest`)<br>
 
 ### #Help menu links
 **help.process=**`<Q-Rapids Process webpage>`<br>
