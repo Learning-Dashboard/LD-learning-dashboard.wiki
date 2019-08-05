@@ -32,10 +32,6 @@ Example of the REST API endpoint
 
 ### REQUEST
 `curl -X GET ‘<qr-issuetracker-url>/milestones?project_id=1&date_from=2019-08-01’`<br>
-`{`<br>
-&nbsp; &nbsp; &nbsp;`"project_id": "PR_X12",`<br>
-&nbsp; &nbsp; &nbsp;`"date_from": "PR_X12",`<br>
-`}'`<br>
 
 date_from is optional:
 * filled: the result is the list of milestones from this day
