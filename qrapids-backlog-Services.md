@@ -31,7 +31,7 @@ The `project_id` paremeter is comming from the `Backlog Id` attribute from the p
 Example of the REST API endpoint
 
 ### REQUEST
-`curl -XPOST <qr-issuetracker URL>/milestones -H 'Content-Type: application/json' -d '`<br>
+`curl -X GET ‘<qr-issuetracker-url>/milestones?project_id=1&date_from=2019-08-01’`<br>
 `{`<br>
 &nbsp; &nbsp; &nbsp;`"project_id": "PR_X12",`<br>
 &nbsp; &nbsp; &nbsp;`"date_from": "PR_X12",`<br>
@@ -42,16 +42,22 @@ date_from is optional:
 * not filled: the result is the list of all milestones associated to the project
 
 ### RESPONSE
+
 `[{`<br>
-&nbsp; &nbsp; &nbsp;`"milestone_date": "01/04/2019",`<br>
-&nbsp; &nbsp; &nbsp;`"milestone_name": "Version 1.2.5",`<br>
-&nbsp; &nbsp; &nbsp;`"milestone_description": "Release fixing some bugs"`<br>
-&nbsp; &nbsp; &nbsp;`"milestone_type": "Internal release",`<br>
+&nbsp; &nbsp; &nbsp;`"date":"2019-08-04",`<br>
+&nbsp; &nbsp; &nbsp;`"name": "Version 1.3",`<br>
+&nbsp; &nbsp; &nbsp;`"description": "Version 1.3 adding new features",`<br>
+&nbsp; &nbsp; &nbsp;`"type":"Release"`<br>
 `},{`<br>
-&nbsp; &nbsp; &nbsp;`"milestone_date": "30/06/2019",`<br>
-&nbsp; &nbsp; &nbsp;`"milestone_name": "Version 1.3"`<br>
-&nbsp; &nbsp; &nbsp;`"milestone_description": "Version 1.3 adding new features"`<br>
-&nbsp; &nbsp; &nbsp;`"milestone_type": "Release",`<br>
+&nbsp; &nbsp; &nbsp;`"date": "2019-08-21",`<br>
+&nbsp; &nbsp; &nbsp;`"name": "Version 1.4",`<br>
+&nbsp; &nbsp; &nbsp;`"description":"Version 1.4 adding new features",`<br>
+&nbsp; &nbsp; &nbsp;`"type": "Release"`<br>
+`},{`<br>
+&nbsp; &nbsp; &nbsp;`"date":"2019-09-10",`<br>
+&nbsp; &nbsp; &nbsp;`"name":"Version 1.5",`<br>
+&nbsp; &nbsp; &nbsp;`"description": "Version 1.5 adding new features",`<br>
+&nbsp; &nbsp; &nbsp;`"type": "Release"`<br>
 `}]`<br>
 
 ## Import Phases
