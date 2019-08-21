@@ -9,17 +9,23 @@ If you see only needles when you open the dashboard means that the categories ar
 
 ![](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/dashboard_no_categories.png)
 
-## Step 1 - Click in the "New SI" button 
+## Step 1 - Click in the Configuration menu option
 
-You can find the *New SI* button in the *Assessment/Strategic Indicators* menu option, at the top-right of the form (just below the view mode menu)
+The configuration menu option is the last option of the menu (a configuration wheel icon).
 
-![](images/screenshots/categories/new_SI.png)
+![New Strategic Indicator Categories](images/screenshots/categories/new_SI_categories.png)
 
-## Step 2 - Configuring Categories (first time)
+## Step 2 - Select the categories to be configured
+
+The user can configure categories for strategic indicators, factors, and metrics. Select which categories to configure on the list at the left of the form 
+
+![New Factor Categories](images/screenshots/categories/new_factor_categories.png)
 
 ![](images/screenshots/categories/categories_form.png)
 
-This form only appears when the categories are not defined in the system, some categories are shown as default. You can choose as many categories as you need and you need to select the color for each one (the form includes three by default). For the factors, the width of the categories is defined introducing the thresholds. For the strategic indicators, the areas for each category will be automatically calculated to have areas with the same width.
+## Step 3 - Configuring Categories
+
+The first time, some categories are shown as default. You can choose as many categories as you need and you need to select the color for each one (the form includes three by default). For the factors and metrics, the width of the categories is defined introducing the thresholds. For the strategic indicators, the areas for each category will be automatically calculated to have areas with the same width.
 
 In the categories form, you have the following options:
 * ![](images/screenshots/categories/plus.png): this button allows the user to create a new category (strategic indicator or factor)
@@ -31,12 +37,3 @@ In the categories form, you have the following options:
 
 To finish the configuration, you need to click on the **Save** button
 
-# Redefine Categories
-
-If you want to define the categories again, you need to click on **Reset categories** button in the New Strategic Indicators Form.
-
-# New Categories menu
-
-![New Strategic Indicator Categories](images/screenshots/categories/new_SI_categories.png)
-
-![New Factor Categories](images/screenshots/categories/new_factor_categories.png)
