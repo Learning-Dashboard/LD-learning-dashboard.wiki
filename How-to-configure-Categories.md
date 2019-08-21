@@ -17,7 +17,7 @@ The configuration menu option is the last option of the menu (a configuration wh
 
 ## Step 2 - Select the categories to be configured
 
-The user can configure categories for strategic indicators, factors, and metrics. Select which categories to configure on the list at the left of the form 
+The user can configure categories for strategic indicators, factors, and metrics. Select which categories to configure on the list at the left of the form.
 
 ![New Factor Categories](images/screenshots/categories/new_factor_categories.png)
 
