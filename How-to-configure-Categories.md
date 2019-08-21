@@ -11,7 +11,7 @@ If you see only needles when you open the dashboard means that the categories ar
 
 ## Step 1 - Click in the Configuration menu option
 
-The configuration menu option is the last option of the menu (a configuration wheel icon).
+The configuration menu option is the last option of the menu (a configuration wheel icon). And then, select "Categories" in the contextual menu below.
 
 ![New Strategic Indicator Categories](images/screenshots/categories/new_SI_categories.png)
 
