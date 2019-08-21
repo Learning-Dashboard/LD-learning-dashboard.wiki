@@ -21,8 +21,6 @@ The user can configure categories for strategic indicators, factors, and metrics
 
 ![New Factor Categories](images/screenshots/categories/new_factor_categories.png)
 
-![](images/screenshots/categories/categories_form.png)
-
 ## Step 3 - Configuring Categories
 
 The first time, some categories are shown as default. You can choose as many categories as you need and you need to select the color for each one (the form includes three by default). For the factors and metrics, the width of the categories is defined introducing the thresholds. For the strategic indicators, the areas for each category will be automatically calculated to have areas with the same width.
