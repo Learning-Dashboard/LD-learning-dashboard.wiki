@@ -3,7 +3,7 @@
 
 ***
 
-The user can define the categories for the assessment of the strategic indicators and factors. These categories are visible in the [Strategic Indicators data views](https://github.com/q-rapids/qrapids-dashboard/wiki/Quality-Assessment-Visualization).
+The user can define the categories for the assessment of the strategic indicators, factors, and metrics. These categories are visible in the [Strategic Indicators data views](https://github.com/q-rapids/qrapids-dashboard/wiki/Quality-Assessment-Visualization).
 
 If you see only needles when you open the dashboard means that the categories are not defined yet.
 
