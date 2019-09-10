@@ -11,7 +11,7 @@ After you finish creating a local copy of a repository, e.g. qrapids-dashboard, 
 ## 3. Run the project
 To make it work correctly, you need to run the project in the following way: Gradle-Tasks-application-bootRun.
 
-![](https://ibb.co/WnwZC7R)
+![](https://i.ibb.co/BLxbkvY/bootRun.png)
 
 You can see the web application work on http://localhost:8080.
 
