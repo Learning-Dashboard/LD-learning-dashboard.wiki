@@ -14,7 +14,7 @@ Add a personal configuration file named `application.properties` to `src/main/re
 **Important:** this file will contain private configuration information, so take care to not upload it with your commits.
 
 ## 4. Run the project
-To make it work correctly, you need to run the project in the following way: Gradle-Tasks-application-bootRun.
+To make it work correctly, you need to run the project in the following way: `Gradle-Tasks-application-bootRun`.
 
 Remember if you want to have data on you dashboard, you may have the connection to Elasticsearch. For it you can consult the detailed information about the Elasticsearch indexes accessed by the dashboard in [[Elasticsearch Indexes]].
 
