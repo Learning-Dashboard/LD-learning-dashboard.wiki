@@ -18,6 +18,8 @@ To make it work correctly, you need to run the project in the following way: Gra
 
 ![](https://i.ibb.co/BLxbkvY/bootRun.png)
 
+Remember if you want to have data on you dashboard, you may have the connection to Elasticsearch. For it can consult the detailed information aobut the Elasticsearch indexes accessed by the dashboard in [[Elasticsearch Indexes]].
+
 You can see the web application work on http://localhost:8080.
 
 
