@@ -10,8 +10,7 @@ After you finish creating a local copy of a repository, e.g. qrapids-dashboard, 
 
 ## 3. Configure the dashboard
 Add a personal configuration file named `application.properties` to `src/main/resources`. More details about the dashboard configuration you can find in [[Configuration file]].
-
-! Important: this file will contain private configuration information, so take care to not upload it with the commits.
+**Important:** this file will contain private configuration information, so take care to not upload it with your commits.
 
 ## 4. Run the project
 To make it work correctly, you need to run the project in the following way: Gradle-Tasks-application-bootRun.
