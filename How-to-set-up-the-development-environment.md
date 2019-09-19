@@ -3,10 +3,10 @@
 ## 1. Install necessary software
 - Java integrated development environment (IDE), e.g. IntelliJ IDEA
 - Git, a distributed version-control system for tracking changes in source code during software development.
-- PostgreSQL, an open source object-relational database system. The information that you are going to need to configure the connection to the database is: URL and PORT where PostgreSQL is accessible, username, and password
+- PostgreSQL, an open source object-relational database system. The information that you are going to need to configure the connection to the database is: URL and PORT where PostgreSQL is accessible, username and password
 
 ## 2. Clone a repository
-After you finish creating a local copy of a repository, e.g. qrapids-dashboard, on your computer. Open it in you Java IDE and let it build necessary Gradle files, it’s important for the next step.
+After you finish creating a local copy of a repository, e.g. qrapids-dashboard, on your computer. Open it in you Java IDE and let it build necessary Gradle files, it’s important for the last step.
 
 ## 3. Configure the dashboard
 More details about the dashboard configuration you can find in [[Configuration file]].
