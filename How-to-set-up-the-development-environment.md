@@ -16,7 +16,7 @@ Add a personal configuration file named `application.properties` to `src/main/re
 ## 4. Run the project
 To make it work correctly, you need to run the project in the following way: Gradle-Tasks-application-bootRun.
 
-Remember if you want to have data on you dashboard, you may have the connection to Elasticsearch. For it can consult the detailed information about the Elasticsearch indexes accessed by the dashboard in [[Elasticsearch Indexes]].
+Remember if you want to have data on you dashboard, you may have the connection to Elasticsearch. For it you can consult the detailed information about the Elasticsearch indexes accessed by the dashboard in [[Elasticsearch Indexes]].
 
 Finally you can see the web application work on http://localhost:8080.
 
