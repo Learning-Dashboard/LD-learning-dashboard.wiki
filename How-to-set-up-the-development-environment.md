@@ -7,6 +7,7 @@
 
 ## 2. Clone a repository
 After you finish creating a local copy of a repository, e.g. qrapids-dashboard, on your computer. Open it in you Java IDE and let it build necessary Gradle files, it’s important for the next step.
+
 ![](https://i.ibb.co/jJ67m6F/lo-de-gradle.png)
 
 Also you will need to add a personal application.properties file to src/main/resources. 
