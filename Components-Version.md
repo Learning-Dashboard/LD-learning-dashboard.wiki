@@ -24,7 +24,7 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
   </tr><tr>
     <td>qr-qma</td>
     <td>0.11</td>
-    <td>TBD</td>
+    <td>(included in QR dashboard release)</td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
     <td>Oracle Java JRE, Elastic Search</td>
@@ -33,7 +33,7 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
   </tr><tr>
     <td>qr-si-assessment</td>
     <td>0.4</td>
-    <td>TBD</td>
+    <td>(included in QR dashboard release)</td>
     <td>GNU GPL v3</td>
     <td>Linux, Microsoft Windows, OS X</td>
     <td>Apache Tomcat (for RESTful interface), Oracle Java JRE</td>
@@ -42,7 +42,7 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
   </tr><tr>
     <td>qr-forecast</td>
     <td>0.3</td>
-    <td>TBD</td>
+    <td>(included in QR dashboard release)</td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
     <td>Apache Tomcat (for RESTful interface), Oracle Java JRE, R server</td>
