@@ -46,7 +46,7 @@ In the Q-Rapids Strategic Dashboard Wiki you can find different kinds of documen
     <td>
 <ul>
 <li>[[How to manage Strategic Indicators]]</li>
-<li><a href="https://github.com/q-rapids/q-rapids/wiki/Quality-Modeller-Guidelines">Quality Model</a></li>
+<li><a href="https://github.com/q-rapids/q-rapids/wiki/Quality-Model-Configuration-Guidelines">Quality Model</a></li>
 </ul>
 </td>
 <td>
