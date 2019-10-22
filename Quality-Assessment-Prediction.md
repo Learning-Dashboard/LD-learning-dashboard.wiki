@@ -1,5 +1,5 @@
 :rewind: [[User Guide]] >> 2. Quality Assessment Prediction <br>
-:arrow_backward: 1.2. [[Assessment Evolution Visualization]]  | 3.1 [[Simulation from Factors to Strategic Indicators]]:arrow_forward:
+:arrow_backward: 1.3. [[Phases Assessment Evolution Visualization]]  | 3.1 [[Simulation from Factors to Strategic Indicators]]:arrow_forward:
 
 ***
 
