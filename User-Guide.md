@@ -5,7 +5,7 @@
 &nbsp;&nbsp;&nbsp;1.1 [[Current Assessment Visualization]] <img src="images/logos/youtube_social_icon_red.png" width="20" 
  alt="YouTube"> [Project Assessment Video Tutorial](https://www.youtube.com/watch?v=zKxr-FLfG_k)<br>
 &nbsp;&nbsp;&nbsp;1.2 [[Assessment Evolution Visualization]] <img src="images/logos/youtube_social_icon_red.png" width="20" alt="YouTube"> [Project Evolution Video Tutorial](https://www.youtube.com/watch?v=8xctgdKkkXs)<br>
-&nbsp;&nbsp;&nbsp;1.3 [[Assessment Phases Evolution Visualization]]<br>
+&nbsp;&nbsp;&nbsp;1.3 [[Phases Assessment Evolution Visualization]]<br>
 &nbsp;2. [[Quality Assessment Prediction]] <img src="images/logos/youtube_social_icon_red.png" width="20" 
  alt="YouTube"> [Assessment Prediction Video Tutorial](https://www.youtube.com/watch?v=uVumzekT4-s)<br>
 &nbsp;3. Simulation (what-if analysis)<br>
