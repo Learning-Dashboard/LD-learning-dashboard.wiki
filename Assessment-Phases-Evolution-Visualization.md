@@ -9,4 +9,4 @@ In this screen there is a project selector that determines the heatmap chart of 
 
 # Phases
 
-![Phases Data View - Historical & Graphical](url_screenshot_phases - https:///github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/si_historical_graphical.png)
+![Phases Data View - Historical & Graphical](https://i.imgur.com/gWVDszD.png)
