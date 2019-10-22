@@ -1,4 +1,4 @@
-:rewind: [[User Guide]] >> 1.3. Assessment Phases Evolution Visualization <br>
+:rewind: [[User Guide]] >> 1.3. Phases Assessment Evolution Visualization <br>
 :arrow_backward: 1.2. [[Assessment Evolution Visualization]]  | 2. [[Quality Assessment Prediction]]:arrow_forward:
 
 The Phases Evolution feature allows the user to observe how it is changing Strategic Indicators Assessment during the phases of a project through a heatmap chart. This feature can only be used if you have implemented the corresponding backlog service, in order to get more information see [QRapids Backlog Services](https://github.com/q-rapids/qrapids-dashboard/wiki/qrapids-backlog-Services).
