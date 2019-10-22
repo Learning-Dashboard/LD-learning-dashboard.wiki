@@ -31,6 +31,7 @@ The dashboard is configuring using an `application.properties` file. If you are 
 ### #Backlog connection – Backlog RESTful services (see [[qrapids backlog Services]])
 **backlog.newIssue.url=**`<BACKLOG SERVICE - NEW QR>` (the dashboard provides the test service `<DASHBOARD URL>/api/createIssueTest`)<br>
 **backlog.milestones.url=**`<BACKLOG SERVICES - MILESTONES LIST>` (the dashboard provides the test service `<DASHBOARD URL>/api/milestonesTest`)<br>
+**backlog.phases.url=**`<BACKLOG SERVICES - PHASES LIST>` (the dashboard provides the test service `<DASHBOARD URL>/api/phasesTest`)<br>
 
 ### #Help menu links
 **help.process=**`<Q-Rapids Process webpage>`<br>
