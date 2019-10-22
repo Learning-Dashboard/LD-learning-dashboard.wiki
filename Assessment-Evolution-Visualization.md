@@ -1,5 +1,5 @@
 :rewind: [[User Guide]] >> 1.2. Assessment Evolution Visualization <br>
-:arrow_backward: 1.1. [[Current Assessment Visualization]]  | 2. [[Quality Assessment Prediction]]:arrow_forward:
+:arrow_backward: 1.1. [[Current Assessment Visualization]]  | 1.3. [[Assessment Phases Evolution Visualization]]:arrow_forward:
 
 ***
 
