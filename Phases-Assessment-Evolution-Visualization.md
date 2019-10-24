@@ -9,4 +9,5 @@ In this screen there is a project selector that determines the heatmap chart of 
 
 # Phases
 
-![Phases Data View - Historical & Graphical](https://i.imgur.com/gWVDszD.png)
+![Phases Data View - Historical & Graphical](https://user-images.githubusercontent.com/48628943/67461568-ecee7800-f63d-11e9-91ff-8229e034bcaa.png)
+
