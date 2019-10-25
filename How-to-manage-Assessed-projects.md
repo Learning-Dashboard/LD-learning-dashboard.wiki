@@ -19,7 +19,7 @@ If the tool is configured to export the generated quality requirements, the **Ba
 
 # Project Context from Backog Tool
 
-There are two buttons which show information about milestones and phases of selected project if you have implemented the corresponding backlog services, in order to get more information see [QRapids Backlog Services](https://github.com/q-rapids/qrapids-dashboard/wiki/qrapids-backlog-Services). If the backlog services aren't implemented you will see the next error message: "_There is no information to show about milestones_".
+There are two buttons which show information about milestones and phases of selected project if you have implemented the corresponding backlog services, in order to get more information see [QRapids Backlog Services](https://github.com/q-rapids/qrapids-dashboard/wiki/qrapids-backlog-Services). If the backlog services aren't implemented you will see the next error messages: "_There is no information to show about milestones_" or "_There is no information to show about phases_".
 
 **Show milestones** button display a modal table with the following information: date when milestone ends, type of milestone, milestone name and description. 
 
