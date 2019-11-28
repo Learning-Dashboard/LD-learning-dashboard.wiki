@@ -31,7 +31,7 @@ The `project_id` paremeter is comming from the `Backlog Id` attribute from the p
 Example of the REST API endpoint
 
 ### REQUEST
-`curl -X GET ‘<qr-issuetracker-url>/milestones?project_id=1&date_from=2019-08-01’`<br>
+`curl -X GET ‘<qr-issuetracker-url>/milestones?project_id=PR_X12&date_from=2019-08-01’`<br>
 
 date_from is optional:
 * filled: the result is the list of milestones from this day
@@ -60,10 +60,7 @@ date_from is optional:
 Example of the REST API endpoint
 
 ### REQUEST
-`curl -XPOST <qr-issuetracker URL>/phases -H 'Content-Type: application/json' -d '`<br>
-`{`<br>
-&nbsp; &nbsp; &nbsp;`"project_id": "PR_X12",`<br>
-`}'`<br>
+`curl -X GET ‘<qr-issuetracker-url>/phases?project_id=PR_X12`<br>
 
 ### RESPONSE
 `[{`<br>
