@@ -60,7 +60,7 @@ date_from is optional:
 Example of the REST API endpoint
 
 ### REQUEST
-`curl -X GET ‘<qr-issuetracker-url>/phases?project_id=PR_X12&date_from=2019-09-01`<br>
+`curl -X GET ‘<qr-issuetracker-url>/phases?project_id=PR_X12&date_from=2019-09-01’`<br>
 
 date_from is optional:
 * filled: the result is the list of phases which start from this day (excluded)
