@@ -68,18 +68,18 @@ date_from is optional:
 
 ### RESPONSE
 `[{`<br>
-&nbsp; &nbsp; &nbsp;`"date_from": "01/04/2019",`<br>
-&nbsp; &nbsp; &nbsp;`"date_to": "30/04/2019"`<br>
-&nbsp; &nbsp; &nbsp;`"phase_name": "Project set-up",`<br>
-&nbsp; &nbsp; &nbsp;`"phase_description": "Eliciting project goals & setting-up the infrastruture and teams",`<br>
+&nbsp; &nbsp; &nbsp;`"dateFrom": "2019-04-01",`<br>
+&nbsp; &nbsp; &nbsp;`"dateTo": "2019-04-30",`<br>
+&nbsp; &nbsp; &nbsp;`"name": "Project set-up",`<br>
+&nbsp; &nbsp; &nbsp;`"description": "Eliciting project goals & setting-up the infrastruture and teams",`<br>
 `},{`<br>
-&nbsp; &nbsp; &nbsp;`"date_from": "01/05/2019",`<br>
-&nbsp; &nbsp; &nbsp;`"date_to": "15/05/2019"`<br>
-&nbsp; &nbsp; &nbsp;`"phase_name": "Design",`<br>
-&nbsp; &nbsp; &nbsp;`"phase_description": "Defining project requirements and initial design",`<br>
+&nbsp; &nbsp; &nbsp;`"dateFrom": "2019-05-01",`<br>
+&nbsp; &nbsp; &nbsp;`"dateTo": "2019-05-15",`<br>
+&nbsp; &nbsp; &nbsp;`"name": "Design",`<br>
+&nbsp; &nbsp; &nbsp;`"description": "Defining project requirements and initial design",`<br>
 `},{`<br>
-&nbsp; &nbsp; &nbsp;`"date_from": "16/05/2019",`<br>
-&nbsp; &nbsp; &nbsp;`"date_to": "30/09/2019"`<br>
-&nbsp; &nbsp; &nbsp;`"phase_name": "Development",`<br>
-&nbsp; &nbsp; &nbsp;`"phase_description": "Development, Testing, and Releasing",`<br>
+&nbsp; &nbsp; &nbsp;`"dateFrom": "2019-05-16",`<br>
+&nbsp; &nbsp; &nbsp;`"dateTo": "2019-09-30",`<br>
+&nbsp; &nbsp; &nbsp;`"name": "Development",`<br>
+&nbsp; &nbsp; &nbsp;`"description": "Development, Testing, and Releasing",`<br>
 `}]`<br>
