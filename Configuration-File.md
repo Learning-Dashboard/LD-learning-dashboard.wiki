@@ -38,6 +38,9 @@ The dashboard is configuring using an `application.properties` file. If you are 
 **help.userguide=**`<User Guide page in the dashboard wiki>`<br>
 **help.support=**`<Issues section of the dashboard repository>`
 
+### #About custom information
+**about.custom.text=**`<Custom text, that will be shown in About section>`
+
 ### Web Server
 **server.url=**`<DASHBOARD SERVICE URL>`<br>
 **server.port=**`<WEBSERVER PORT>`
