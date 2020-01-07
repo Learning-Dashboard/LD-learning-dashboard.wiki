@@ -23,7 +23,7 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
     <td>llopez@essi.upc.edu</td>
   </tr><tr>
     <td>qr-qma</td>
-    <td>0.11</td>
+    <td>0.16</td>
     <td>(included in QR dashboard release)</td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
@@ -84,7 +84,7 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
     <td>llopez@essi.upc.edu</td>
   </tr><tr>
     <td>qr-qma</td>
-    <td>0.11</td>
+    <td>0.16</td>
     <td><a href="https://github.com/q-rapids/qrapids-qma-elastic">https://github.com/q-rapids/qrapids-qma-elastic</a></td>
     <td>Apache License 2.0</td>
     <td>git</td>
