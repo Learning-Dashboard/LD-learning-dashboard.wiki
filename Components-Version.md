@@ -14,7 +14,7 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
     <th>S7</th>
   </tr><tr>
     <td>qr-dashboard</td>
-    <td>1.0</td>
+    <td>1.1</td>
     <td><a href="https://github.com/q-rapids/qrapids-dashboard/releases/tag/v1.0">https://github.com/q-rapids/qrapids-dashboard/releases/1.0</a></td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
@@ -74,7 +74,7 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
     <th>C8</th>
   </tr><tr>
     <td>qr-dashboard</td>
-    <td>1.0</td>
+    <td>1.1</td>
     <td><a href="https://github.com/q-rapids/qrapids-dashboard">https://github.com/q-rapids/qrapids-dashboard</a></td>
     <td>Apache License 2.0</td>
     <td>git</td>
