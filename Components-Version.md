@@ -15,7 +15,7 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
   </tr><tr>
     <td>qr-dashboard</td>
     <td>1.1</td>
-    <td><a href="https://github.com/q-rapids/qrapids-dashboard/releases/tag/v1.0">https://github.com/q-rapids/qrapids-dashboard/releases/1.0</a></td>
+    <td><a href="https://github.com/q-rapids/qrapids-dashboard/releases/tag/v.1.1">https://github.com/q-rapids/qrapids-dashboard/releases/1.1</a></td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
     <td>Apache Tomcat, Oracle Java JRE, PostgreSQL, Elastic Search</td>
