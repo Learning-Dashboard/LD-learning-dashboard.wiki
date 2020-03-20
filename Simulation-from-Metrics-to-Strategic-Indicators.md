@@ -12,4 +12,4 @@ This view works very similarly to the Factors view:
 * Strategic Indicators, on the right, the user can see the impact on each Strategic Indicator
 
 
-![Metrics Simulation View](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/metrics_simulation.png)
+![Metrics Simulation View](https://user-images.githubusercontent.com/48628943/77187851-65664180-6ad5-11ea-8206-b25db0beed4a.png)
