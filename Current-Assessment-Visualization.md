@@ -56,6 +56,10 @@ When the user is navigating through the quality model elements, the name of the 
 
 # Quality Model View
 
-In order to see an overview of all the assessed elements shown in the dashboard, the _Quality Model View_ provides a graph which displays the names and the values of all the Strategic Indicators, Quality Factors and Metrics, as well as the relations between them that indicate what are the elements that compose each other. For the Strategic Indicators, the colour of the category in which the assessment fits is also shown. The relations between Metrics and Quality Factors inform about the ponderation of the Metrics in the calculation of each Quality Factor.
+In order to see an overview of all the assessed elements shown in the dashboard, the _Quality Model View_ provides a graph which displays the names and the values of all the Strategic Indicators, Quality Factors and Metrics, as well as the relations between them that indicate what are the elements that compose each other. For the Strategic Indicators, the colour of the category in which the assessment fits is also shown. The relations between Metrics and Quality Factors inform about the ponderation of the Metrics in the calculation of each Quality Factor. And the relations between Quality Factors and Strategic Indicators inform about the ponderation of the Quality Factors in the calculation of each Strategic Indicator. 
 
-![Quality Model View](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/quality_model.png)
+![Quality Model View Graph Chart](https://user-images.githubusercontent.com/48628943/77180460-3dbdac00-6aca-11ea-8ad8-cbd4c3b21842.png)
+
+Another mode of visualization for Quality Model information is the zoomable sunburst chart. This chart has three levels representing Strategic Indicators, Quality Factors and Mertrics respectively from inner radius to external radius. Each piece of circle represents the contribution in upper level and tooltips show the real value of Strategic Indicators, Quality Factors or Mertrics and the percentage of contribution in case Quality Factors for Strategic Indicator and Mertrics for Quality Factor. 
+
+![Quality Model View Sunburst Chart](https://user-images.githubusercontent.com/48628943/77180839-cb999700-6aca-11ea-9693-c482e46f2521.png)
