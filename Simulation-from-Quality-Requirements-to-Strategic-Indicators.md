@@ -11,4 +11,4 @@ This view works very similarly to the Factors view:
 * Quality Factors on the left, second column, the user can see which Metrics affect to each Factor
 * Detailed Strategic Indicators, third column, the user can see which Quality Factors affect to each Strategic Indicator. * Strategic Indicators, on the right, the user can see the impact on each Strategic Indicator
 
-![Quality Requirements Simulation View](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/qr_simulation.png)
+![Quality Requirements Simulation View](https://user-images.githubusercontent.com/48628943/77188041-abbba080-6ad5-11ea-82c3-1973d7f0b8fb.png)
