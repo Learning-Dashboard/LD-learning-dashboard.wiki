@@ -10,10 +10,12 @@ The assessment features allow the user to inspect the result of the current and 
 
 In addition, the contextual menu includes different view mode options in order to select how the data should be shown. The options allow graphical and textual visualization (two options on the left) of the current status or the historical data (two options on the right).
 
-In order to inspect the current project status, the dashboard provide the “Current” mode in all the data views. There are two different visualizations:
+In order to inspect the current project status, the dashboard provide the “Current” mode in all the data views. There are two different visualizations, but in case of Detailed Strategic Indicators and Factors we have a third type of visulization:
 
 * Using gauge charts: showing the current value, when we only have one number to show. These charts are used in the Strategic Indicators Data View and in the Metrics Data View.
-* Using radar charts: showing the current value for all the elements used to calculate the assessed element. These charts are used in the Detailed Strategic Indicators Data View, showing the assessed value for the factors used to calculate the SI, and in the Quality Factors Data View, showing the assessed value for the metrics used to calculate the factor.
+* Using radar charts: showing the current value for all the elements used to calculate the assessed element. These charts are used in the Detailed Strategic Indicators Data View, showing the assessed value for the factors used to calculate the SI, and in the Quality Factors Data View, showing the assessed value for the metrics used to calculate the factor. This charts also represent the categories of the system by colouring the axis with the corresponding colors for defined categories.
+* Using stacked bar charts: showing the weighted value for all the elements used to calculate the assessed element. These charts are used in the Detailed Strategic Indicators Data View, showing the weighted value and the especific weight in percentage for the factors used to calculate the SI, and in the Quality Factors Data View, showing the same information for the metrics used to calculate the factor.
+
 
 # Strategic Indicators
 ![Strategic Indicators Data View - Current & Graphical](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/si_current_graphical.png)
@@ -37,7 +39,8 @@ The warning reasons are shown when the user locate the mouse over the warning si
 The strategic indicators' assessment date is included at the bottom and right corner of the assessment area.
 
 # Detailed Strategic Indicators
-![Detailed Strategic Indicators Data View - Current & Graphical](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/dsi_current_graphical.png)
+![Detailed Strategic Indicators Data View - Current & Graphical Radar](https://user-images.githubusercontent.com/48628943/77185723-2682bc80-6ad2-11ea-8dcc-a9a2cf8fd8a4.png)
+![Detailed Strategic Indicators Data View - Current & Graphical Stacked](https://user-images.githubusercontent.com/48628943/77185662-0eab3880-6ad2-11ea-8348-47b858e8f9e4.png)
 
 For the data views, the “Textual” option in the view mode menu allows the user to visualize the information in a textual way. The next image shows the textual mode view for _Metrics Data View_. In this version, this visualization includes some information to help the user understand the element (_Description_ column) and the rationale behind the assessment value (_Rationale_ column). As in every table in the dashboard, this view includes a search area where the user can write text in order to filter the rows, and every header of the table is a button that allows the user to order the rows by the content of the column.
 
