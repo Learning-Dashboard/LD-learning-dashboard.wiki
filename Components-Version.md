@@ -24,7 +24,7 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
   </tr><tr>
     <td>qr-qma</td>
     <td>0.16</td>
-    <td>(included in QR dashboard release)</td>
+    <td></td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
     <td>Oracle Java JRE, Elastic Search</td>
@@ -33,7 +33,7 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
   </tr><tr>
     <td>qr-qr_generator (TO REVIEW)</td>
     <td>0.???</td>
-    <td>(included in QR dashboard release)</td>
+    <td></td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
     <td>Oracle Java JRE, Elastic Search</td>
