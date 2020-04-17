@@ -28,12 +28,12 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
     <td>Oracle Java JRE, Elastic Search</td>
-    <td> </td>
+    <td>integrated into qr-dashboard</td>
     <td>llopez@essi.upc.edu</td>
   </tr><tr>
     <td>qr-qr_generator (TO REVIEW)</td>
     <td>0.???</td>
-    <td></td>
+    <td>integrated into qr-dashboard</td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
     <td>Oracle Java JRE, Elastic Search</td>
