@@ -31,7 +31,16 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
     <td>-</td>
     <td>llopez@essi.upc.edu</td>
   </tr><tr>
-    <td>qr-si-assessment</td>
+    <td>qr-qr_generator (TO REVIEW)</td>
+    <td>0.???</td>
+    <td>(included in QR dashboard release)</td>
+    <td>Apache License 2.0</td>
+    <td>Linux, Microsoft Windows, OS X</td>
+    <td>Oracle Java JRE, Elastic Search</td>
+    <td>-</td>
+    <td>moriol@essi.upc.edu</td>
+  </tr><tr>
+    <td>qr-si-assessment-rest</td>
     <td>0.4</td>
     <td>(included in QR dashboard release)</td>
     <td>GNU GPL v3</td>
@@ -40,7 +49,7 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
     <td>-</td>
     <td>mmanzano@essi.upc.edu</td>
   </tr><tr>
-    <td>qr-forecast</td>
+    <td>qr-forecast-rest</td>
     <td>0.3</td>
     <td>(included in QR dashboard release)</td>
     <td>Apache License 2.0</td>
