@@ -31,12 +31,12 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
     <td>-</td>
     <td>llopez@essi.upc.edu</td>
   </tr><tr>
-    <td>qrapids-qr_generation (TO REVIEW)</td>
+    <td>qrapids-qr_generation</td>
     <td>0.2</td>
     <td>(integrated into qrapids-dashboard)</td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
-    <td> (TO REVIEW) </td>
+    <td> Oracle Java JRE, PABRE-WS </td>
     <td>-</td>
     <td>moriol@essi.upc.edu</td>
   </tr><tr>
@@ -82,7 +82,7 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
     <th>C7</th>
     <th>C8</th>
   </tr><tr>
-    <td>qrapids-dashboard</td>
+    <td>qr-dashboard</td>
     <td>1.2</td>
     <td><a href="https://github.com/q-rapids/qrapids-dashboard">https://github.com/q-rapids/qrapids-dashboard</a></td>
     <td>Apache License 2.0</td>
@@ -92,7 +92,7 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
     <td><a href="https://github.com/q-rapids/qrapids-dashboard/wiki">https://github.com/q-rapids/qrapids-dashboard/wiki</a></td>
     <td>llopez@essi.upc.edu</td>
   </tr><tr>
-    <td>qrapids-qma-elastic</td>
+    <td>qr-qma-elastic</td>
     <td>0.18</td>
     <td><a href="https://github.com/q-rapids/qrapids-qma-elastic">https://github.com/q-rapids/qrapids-qma-elastic</a></td>
     <td>Apache License 2.0</td>
@@ -102,17 +102,17 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
     <td><a href="https://github.com/q-rapids/qrapids-qma-elastic">https://github.com/q-rapids/qrapids-qma-elastic</a></td>
     <td>llopez@essi.upc.edu</td>
   </tr><tr>
-    <td>qrapids-qr_generation (TO REVIEW)</td>
+    <td>qr-qr_generation</td>
     <td>0.2</td>
     <td><a href="https://github.com/q-rapids/qrapids-qr_generation">https://github.com/q-rapids/qrapids-qr_generation</a></td>
     <td>Apache License 2.0</td>
     <td>git</td>
-    <td> (TO REVIEW) </td>
-    <td> (TO REVIEW) </td>
+    <td> Java JDK, Spring Boot, PABRE-WS </td>
+    <td> Java JDK, Gradle </td>
     <td><a href="https://github.com/q-rapids/qrapids-qr_generation">https://github.com/q-rapids/qrapids-qr_generation</a></td>
     <td>moriol@essi.upc.edu</td>
   </tr><tr>
-    <td>qrapids-si_assessment</td>
+    <td>qr-si_assessment</td>
     <td>0.4</td>
     <td><a href="https://github.com/q-rapids/qrapids-si_assessment">https://github.com/q-rapids/qrapids-si_assessment</a><br/><a href="https://github.com/q-rapids/qrapids-si_assessment-rest">https://github.com/q-rapids/qrapids-si_assessment-rest</a></td>
     <td>GNU GPL v3</td>
@@ -122,7 +122,7 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
     <td><a href="https://github.com/q-rapids/qrapids-si_assessment">https://github.com/q-rapids/qrapids-si_assessment</a><br/><a href="https://github.com/q-rapids/qrapids-si_assessment-rest">https://github.com/q-rapids/qrapids-si_assessment-rest</a></td>
     <td>mmanzano@essi.upc.edu</td>
   </tr><tr>
-    <td>qrapids-forecast</td>
+    <td>qr-forecast</td>
     <td>0.3</td>
     <td><a href="https://github.com/q-rapids/qrapids-forecast">https://github.com/q-rapids/qrapids-forecast</a><br/>
         <a href="https://github.com/q-rapids/qrapids-forecast-rest">https://github.com/q-rapids/qrapids-forecast-rest</a></td>
