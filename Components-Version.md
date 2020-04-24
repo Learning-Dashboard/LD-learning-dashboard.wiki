@@ -1,6 +1,6 @@
 The last version of the dashboard is available at https://github.com/q-rapids/qrapids-dashboard/releases
 
-The old information of the components version is available at https://github.com/q-rapids/qrapids-dashboard/wiki/Components-Version-Old
+The old information of components version is available at https://github.com/q-rapids/qrapids-dashboard/wiki/Components-Version-Old
 
 # Q-Rapids Strategic Dashboard (v1.3 or higher)
 ## (Executable) Software Components
