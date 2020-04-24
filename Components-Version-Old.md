@@ -41,7 +41,7 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
     <td>moriol@essi.upc.edu</td>
   </tr><tr>
     <td>qrapids-si_assessment-rest</td>
-    <td>0.4</td>
+    <td>0.1</td>
     <td>(included in QR dashboard release)</td>
     <td>GNU GPL v3</td>
     <td>Linux, Microsoft Windows, OS X</td>
@@ -113,7 +113,7 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
     <td>moriol@essi.upc.edu</td>
   </tr><tr>
     <td>qr-si_assessment</td>
-    <td>0.4</td>
+    <td>0.1</td>
     <td><a href="https://github.com/q-rapids/qrapids-si_assessment">https://github.com/q-rapids/qrapids-si_assessment</a><br/><a href="https://github.com/q-rapids/qrapids-si_assessment-rest">https://github.com/q-rapids/qrapids-si_assessment-rest</a></td>
     <td>GNU GPL v3</td>
     <td>git</td>
