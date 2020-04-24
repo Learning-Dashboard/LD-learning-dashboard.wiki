@@ -17,7 +17,7 @@ The old information of components version is available at https://github.com/q-r
   </tr><tr>
     <td>qrapids-dashboard</td>
     <td>1.3</td>
-    <td><a href="https://github.com/q-rapids/qrapids-dashboard/releases/tag/v.1.3">https://github.com/q-rapids/qrapids-dashboard/releases/1.2</a></td>
+    <td><a href="https://github.com/q-rapids/qrapids-dashboard/releases/tag/v.1.3">https://github.com/q-rapids/qrapids-dashboard/releases/1.3</a></td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
     <td>Apache Tomcat, Oracle Java JRE, PostgreSQL, Elastic Search</td>
@@ -52,7 +52,7 @@ The old information of components version is available at https://github.com/q-r
     <td>mmanzano@essi.upc.edu</td>
   </tr><tr>
     <td>qrapids-forecast-rest</td>
-    <td>0.3</td>
+    <td>0.4</td>
     <td>(included in QR dashboard release)</td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
@@ -125,7 +125,7 @@ The old information of components version is available at https://github.com/q-r
     <td>mmanzano@essi.upc.edu</td>
   </tr><tr>
     <td>qr-forecast</td>
-    <td>0.3</td>
+    <td>0.4</td>
     <td><a href="https://github.com/q-rapids/qrapids-forecast">https://github.com/q-rapids/qrapids-forecast</a><br/>
         <a href="https://github.com/q-rapids/qrapids-forecast-rest">https://github.com/q-rapids/qrapids-forecast-rest</a></td>
     <td>Apache License 2.0</td>
