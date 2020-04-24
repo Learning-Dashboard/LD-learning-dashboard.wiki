@@ -16,8 +16,8 @@ The old information of components version is available at https://github.com/q-r
     <th>S7</th>
   </tr><tr>
     <td>qrapids-dashboard</td>
-    <td>1.2</td>
-    <td><a href="https://github.com/q-rapids/qrapids-dashboard/releases/tag/v.1.2">https://github.com/q-rapids/qrapids-dashboard/releases/1.2</a></td>
+    <td>1.3</td>
+    <td><a href="https://github.com/q-rapids/qrapids-dashboard/releases/tag/v.1.3">https://github.com/q-rapids/qrapids-dashboard/releases/1.2</a></td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
     <td>Apache Tomcat, Oracle Java JRE, PostgreSQL, Elastic Search</td>
@@ -43,7 +43,7 @@ The old information of components version is available at https://github.com/q-r
     <td>moriol@essi.upc.edu</td>
   </tr><tr>
     <td>qrapids-si_assessment-rest</td>
-    <td>0.4</td>
+    <td>0.1</td>
     <td>(included in QR dashboard release)</td>
     <td>GNU GPL v3</td>
     <td>Linux, Microsoft Windows, OS X</td>
@@ -85,7 +85,7 @@ The old information of components version is available at https://github.com/q-r
     <th>C8</th>
   </tr><tr>
     <td>qr-dashboard</td>
-    <td>1.2</td>
+    <td>1.3</td>
     <td><a href="https://github.com/q-rapids/qrapids-dashboard">https://github.com/q-rapids/qrapids-dashboard</a></td>
     <td>Apache License 2.0</td>
     <td>git</td>
@@ -115,7 +115,7 @@ The old information of components version is available at https://github.com/q-r
     <td>moriol@essi.upc.edu</td>
   </tr><tr>
     <td>qr-si_assessment</td>
-    <td>0.4</td>
+    <td>0.1</td>
     <td><a href="https://github.com/q-rapids/qrapids-si_assessment">https://github.com/q-rapids/qrapids-si_assessment</a><br/><a href="https://github.com/q-rapids/qrapids-si_assessment-rest">https://github.com/q-rapids/qrapids-si_assessment-rest</a></td>
     <td>GNU GPL v3</td>
     <td>git</td>
