@@ -7,7 +7,7 @@ The Simulation feature allows the user to observe what is the effect that certai
 
 The contextual menu shows three different options: **Factors**, **Metrics**, and **Quality Requirements**). Each one allowing the customization of one type of element. 
 
-In the **Factors **view, the dashboard allows to simulate the Strategic Indicators assessed values based on the user’s modification of the Quality Factors that compose them. This view shows:
+In the **Factors** view, the dashboard allows to simulate the Strategic Indicators assessed values based on the user’s modification of the Quality Factors that compose them. This view shows:
 * Quality Factors on the left, with their values represented by a slider that can be adjusted to the user’s choice.
 * Detailed Strategic Indicators, in the middle, the user can see which Quality Factors affect to each Strategic Indicator. * Strategic Indicators, on the right, the user can see the impact on each Strategic Indicator
 
