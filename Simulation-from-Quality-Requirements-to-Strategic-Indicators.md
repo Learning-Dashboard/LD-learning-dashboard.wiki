@@ -8,7 +8,7 @@ The last option in the Simulation contextual menu is Quality Requirements. In th
 In this view, the user must select one Quality Requirement from the list that appears when the button next to the text Quality Requirement Candidate is clicked. After that, the content of the Quality Requirement is shown in the fields of the left column, with the slider corresponding to the Metric affected by this requirement below it. The subsequent columns show the same information as in the Metrics view:
 This view works very similarly to the Factors view:
 * Quality Requirement and related Metrics on the left, with the metrics values represented by a slider that can be adjusted to the user’s choice.
-* Quality Factors on the left, second column, the user can see which Metrics affect to each Factor
-* Detailed Strategic Indicators, third column, the user can see which Quality Factors affect to each Strategic Indicator. * Strategic Indicators, on the right, the user can see the impact on each Strategic Indicator
+* Quality Factors on the left, second column, the user can see which Metrics affect to each Factor.
+* Detailed Strategic Indicators, third column, the user can see which Quality Factors affect to each Strategic Indicator. * Strategic Indicators, on the right, the user can see the impact on each Strategic Indicator.
 
-![Quality Requirements Simulation View](https://user-images.githubusercontent.com/48628943/77188041-abbba080-6ad5-11ea-82c3-1973d7f0b8fb.png)
+![Quality Requirements Simulation View](https://user-images.githubusercontent.com/48628943/80359077-9cbad180-887d-11ea-851e-b588df836cfb.png)
