@@ -9,6 +9,7 @@ In this view, the user must select one Quality Requirement from the list that ap
 This view works very similarly to the Factors view:
 * Quality Requirement and related Metrics on the left, with the metrics values represented by a slider that can be adjusted to the user’s choice.
 * Quality Factors on the left, second column, the user can see which Metrics affect to each Factor.
-* Detailed Strategic Indicators, third column, the user can see which Quality Factors affect to each Strategic Indicator. * Strategic Indicators, on the right, the user can see the impact on each Strategic Indicator.
+* Detailed Strategic Indicators, third column, the user can see which Quality Factors affect to each Strategic Indicator. 
+* Strategic Indicators, on the right, the user can see the impact on each Strategic Indicator.
 
 ![Quality Requirements Simulation View](https://user-images.githubusercontent.com/48628943/80359077-9cbad180-887d-11ea-851e-b588df836cfb.png)
