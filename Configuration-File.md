@@ -41,6 +41,11 @@ The dashboard is configuring using an `application.properties` file. If you are 
 ### #About custom information
 **about.custom.text=**`<Custom text, that will be shown in About section>`
 
-### Web Server
+### #JasperServer connection
+**jasperServer.url=**`<JASPER SERVICE URL>`<br>
+**jasperserver.user=**`<JASPER SERVER USERNAME>`<br>
+**jasperserver.password=**`<JASPER SERVER PASSWORD>`
+
+### #Web Server
 **server.url=**`<DASHBOARD SERVICE URL>`<br>
 **server.port=**`<WEBSERVER PORT>`
