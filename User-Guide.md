@@ -22,6 +22,7 @@
 &nbsp;&nbsp;&nbsp;6.2 [[How to manage Products portfolio]]<br>
 &nbsp;&nbsp;&nbsp;6.3 [[How to manage Assessed projects]]<br>
 &nbsp;&nbsp;&nbsp;6.4 [[How to configure Categories]]<br>
+&nbsp;&nbsp;&nbsp;6.5 [[How to manage Jaspersoft reports]]<br>
 
 
 
