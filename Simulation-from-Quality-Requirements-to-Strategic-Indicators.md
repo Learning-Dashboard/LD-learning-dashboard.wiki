@@ -12,4 +12,4 @@ This view works very similarly to the Factors view:
 * Detailed Strategic Indicators, third column, the user can see which Quality Factors affect to each Strategic Indicator. 
 * Strategic Indicators, on the right, the user can see the impact on each Strategic Indicator.
 
-![Quality Requirements Simulation View](https://user-images.githubusercontent.com/48628943/80359077-9cbad180-887d-11ea-851e-b588df836cfb.png)
+![Quality Requirements Simulation View](https://user-images.githubusercontent.com/48628943/84942114-a96fdf00-b0e2-11ea-933b-6e6fd43c5239.png)
