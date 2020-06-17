@@ -12,4 +12,4 @@ This view works very similarly to the Factors view:
 * Strategic Indicators, on the right, the user can see the impact on each Strategic Indicator.
 
 
-![Metrics Simulation View](https://user-images.githubusercontent.com/48628943/80358652-0f777d00-887d-11ea-8ef3-dddab7baa952.png)
+![Metrics Simulation View](https://user-images.githubusercontent.com/48628943/84941875-41b99400-b0e2-11ea-88b8-5db7d25a60c8.png)
