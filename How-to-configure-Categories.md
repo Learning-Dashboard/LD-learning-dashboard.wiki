@@ -7,7 +7,7 @@ The user can define the categories for the assessment of the strategic indicator
 
 If you see only needles when you open the dashboard means that the categories are not defined yet.
 
-![](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/dashboard_no_categories.png)
+![](https://user-images.githubusercontent.com/48628943/84942560-50ed1180-b0e3-11ea-9384-7d5e1becadea.png)
 
 ## Step 1 - Click in the Configuration menu option
 
@@ -31,7 +31,7 @@ In the categories form, you have the following options:
 * ![](images/screenshots/categories/double_arrow.png): these buttons allow the user to move categories. The list of categories should be ordered descendant, i.e. first category corresponds to the best value
 * ![](images/screenshots/categories/colour_button.png): this button allows the user to select the color that will be used in the graphical representation, e.g. the gauge charts in the graphical view for the current strategic indicator assessment
 
-## Step 4: Save
+## Step 4 - Save
 
 To finish the configuration, you need to click on the **Save** button
 
