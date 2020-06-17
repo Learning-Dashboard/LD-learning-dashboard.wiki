@@ -14,4 +14,4 @@ In the **Factors** view, the dashboard allows to simulate the Strategic Indicato
 
 When the user clicks **Apply** button, the simulated assessment based on the customized values appears on top of the old one, appearing in a different colour for both the Detailed Strategic Indicators and the Strategic Indicators. It's also shown some icons that indicate how it is the simulation value respect the original value and it's shown the percentage of improvement. If the user wants to undo all the modifications, the **Restore** button will place the sliders back to its original values and will remove the current simulation. 
 
-![Factors Simulation View](https://user-images.githubusercontent.com/48628943/80356347-a04c5980-8879-11ea-95e2-fb6d53d71df2.png)
+![Factors Simulation View](https://user-images.githubusercontent.com/48628943/84941287-72e59480-b0e1-11ea-899c-0fe28af949b6.png)
