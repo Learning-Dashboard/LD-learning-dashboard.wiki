@@ -18,16 +18,16 @@ On views of **Strategic Indicators** and **Metrics** is available the special op
 
 # Strategic Indicators 
 
-![Strategic Indicators Data View – Prediction](https://user-images.githubusercontent.com/48628943/80363670-d8a56500-8884-11ea-9613-c554f4a0e489.png)
+![Strategic Indicators Data View – Prediction](https://user-images.githubusercontent.com/48628943/84939729-108b9480-b0df-11ea-95dd-c169fc87271a.png)
 
 # Detailed Strategic Indicators 
 
-![Detailed Strategic Indicators Data View – Prediction](https://user-images.githubusercontent.com/48628943/80362896-b65f1780-8883-11ea-8a72-73dc3c9e283b.png)
+![Detailed Strategic Indicators Data View – Prediction](https://user-images.githubusercontent.com/48628943/84939193-411efe80-b0de-11ea-987c-47f1dc853690.png)
 
 # Factors 
 
-![Factors Data View – Prediction](https://user-images.githubusercontent.com/48628943/80363570-b3b0f200-8884-11ea-80f3-bb9f55659643.png)
+![Factors Data View – Prediction](https://user-images.githubusercontent.com/48628943/84939393-8f340200-b0de-11ea-9a30-d0df3ac7a280.png)
 
 # Metrics 
 
-![Metrics Data View – Prediction](https://user-images.githubusercontent.com/48628943/80363449-88c69e00-8884-11ea-852e-8d93fb890b31.png)
+![Metrics Data View – Prediction](https://user-images.githubusercontent.com/48628943/84940002-7ed05700-b0df-11ea-8b3d-4221b5e1ddaa.png)
