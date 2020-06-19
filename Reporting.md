@@ -1,5 +1,5 @@
-:rewind: [[User Guide]] >> 6. Configuration >> 6.5 How to manage Jaspersoft reports <br>
-:arrow_backward: 6.4 [[How to configure Categories]]
+:rewind: [[User Guide]] >> 6. Reporting <br>
+:arrow_backward: 5. [[Product Portfolio Quality Assessment Visualization]] | 7.1 [[How to manage Strategic Indicators]] :arrow_forward:
 
 ***
 In order to see or export dashboard data as Jaspersoft report, the user has to open a **Reporting** tab in main menu bar. 
