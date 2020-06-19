@@ -17,12 +17,13 @@
 &nbsp;&nbsp;&nbsp;4.2 [[Quality Requirements]]<br>
 &nbsp;&nbsp;&nbsp;4.3 [[Decisions]]<br>
 &nbsp;5. [[Product Portfolio Quality Assessment Visualization]]<br>
-&nbsp;6. Configuration<br>
-&nbsp;&nbsp;&nbsp;6.1 [[How to manage Strategic Indicators]]<br>
-&nbsp;&nbsp;&nbsp;6.2 [[How to manage Products portfolio]]<br>
-&nbsp;&nbsp;&nbsp;6.3 [[How to manage Assessed projects]]<br>
-&nbsp;&nbsp;&nbsp;6.4 [[How to configure Categories]]<br>
-&nbsp;&nbsp;&nbsp;6.5 [[How to manage Jaspersoft reports]]<br>
+&nbsp;6. [[Reporting]]<br>
+&nbsp;7. Configuration<br>
+&nbsp;&nbsp;&nbsp;7.1 [[How to manage Strategic Indicators]]<br>
+&nbsp;&nbsp;&nbsp;7.2 [[How to manage Products portfolio]]<br>
+&nbsp;&nbsp;&nbsp;7.3 [[How to manage Assessed projects]]<br>
+&nbsp;&nbsp;&nbsp;7.4 [[How to configure Categories]]<br>
+
 
 
 
