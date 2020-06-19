@@ -1,5 +1,5 @@
 :rewind: [[User Guide]] >> 5. Product Portfolio Quality Assessment Configuration <br>
-:arrow_backward: 4.3. [[Decisions]]  | 6.1 [[How to manage Strategic Indicators]]:arrow_forward:
+:arrow_backward: 4.3. [[Decisions]]  | 6 [[Reporting]] :arrow_forward:
 
 ***
 
