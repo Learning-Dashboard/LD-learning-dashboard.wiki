@@ -41,7 +41,7 @@ The dashboard is configuring using an `application.properties` file. If you are 
 ### #About custom information
 **about.custom.text=**`<Custom text, that will be shown in About section>`
 
-### #JasperServer connection - Reporting feature (detailed info for configuring reports](https://github.com/q-rapids/qrapids-dashboard_reports))
+### #JasperServer connection - Reporting feature (see [configuring reports](https://github.com/q-rapids/qrapids-dashboard_reports))
 **jasperServer.url=**`<JASPER SERVICE URL>`<br>
 **jasperserver.user=**`<JASPER SERVER USERNAME>`<br>
 **jasperserver.password=**`<JASPER SERVER PASSWORD>`
