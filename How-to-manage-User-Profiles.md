@@ -39,4 +39,4 @@ In order to modify a profile, the user should select the profile from list (on t
 
 # Delete Profile
 
-In order to delete a concrete profile, the user should select the profile from the list (on the left), and use the **Delete** button (at the bottom). After that you have to confirm your action, if you accept so this profile will be deleted from data base and you won't be able to use it on dashboard.
+In order to delete a concrete profile, the user should select the profile from the list (on the left), and use the **Delete Profile** button (at the bottom). After that you have to confirm your action, if you accept so this profile will be deleted from data base and you won't be able to use it on dashboard.
