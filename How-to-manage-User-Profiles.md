@@ -33,6 +33,10 @@ Finally the user must click on the **Save Profile** button in order to save the 
 
 # Edit Profile
 
+In order to modify a profile, the user should select the profile from list (on the left), and use the **Save Profile** button (at the bottom) to persist the changes.
+
+![Edit Profile](https://user-images.githubusercontent.com/48628943/92584909-89405e00-f294-11ea-8d95-af97832b20fe.png)
+
 # Delete Profile
 
 In order to delete a concrete profile, the user should select the profile from the list (on the left), and use the **Delete** button (at the bottom). After that you have to confirm your action, if you accept so this profile will be deleted from data base and you won't be able to use it on dashboard.
