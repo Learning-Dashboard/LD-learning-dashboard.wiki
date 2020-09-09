@@ -36,5 +36,3 @@ In order to modify if this strategic indicator use weighted average of its facto
 
 In order to delete a strategic indicator from a concrete project, the user should select the project and then the strategic indicator from the list (on the left), and use the **Delete** button (at the bottom). After that you have to confirm your action, if you accept so this strategic indicator will be deleted from data base and you won't be able to see it on dashboard.
 
-![Strategic Indicator delete](https://user-images.githubusercontent.com/48628943/80365176-7732c580-8887-11ea-859a-74b25889797c.png)
-
