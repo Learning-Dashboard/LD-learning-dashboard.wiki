@@ -1,6 +1,6 @@
 # Q-Rapids Strategic Dashboard User's Guide
 
-&nbsp;0. Strategic Dashboard<br>
+&nbsp;0. Generic Information<br>
 &nbsp;&nbsp;&nbsp;0.1 [[Strategic Dashboard Layout]]<br>
 &nbsp;&nbsp;&nbsp;0.2 [[Strategic Dashboard Initialization]]<br>
 &nbsp;1. Quality Assessment Visualization<br>
