@@ -15,14 +15,19 @@ Inside this view, the user must click on the New Profile button, and the system 
 
 In order to fill general information, the user must write the name of the profile (mandatory) and he/she can write a description. Then it is necessary to specify profile permissions, which consisting of different parts.
 
-* **Quality Level** - This field has three options, each one specify which levels of the Quality Model will be shown on dashboard. Depending of this, it will be filtered the visible views on main menu.
-* **Allowed Projects** - This field shows which projects the user of this profile will be able to see from all available projects in the system. In order to select the projects, the user must click on the button with edit icon. Then it will open a **Select Projects** modal, where it is necessary to choose the projects for a new profile by selecting them from the **Available Projects** column and placing them in the **Allowed Projects** column.
+**Quality Level** - This field has three options, each one specify which levels of the Quality Model will be shown on dashboard. Depending of this, it will be filtered the visible views on main menu.
 
-![Select Projects modal](https://user-images.githubusercontent.com/48628943/92582008-b559e000-f290-11ea-9e7e-d5c8bac6c8e0.png)
+**Allowed Projects** - This field shows which projects the user of this profile will be able to see from all available projects in the system. In order to select the projects, the user must click on the button with edit icon. Then it will open a **Select Projects** modal, where it is necessary to choose the projects for a new profile by selecting them from the **Available Projects** column and placing them in the **Allowed Projects** column.
 
-* **Allowed Strategic Indicators** - This field shows by projects which strategic indicators the user of this profile will be able to see. In order to select the strategic indicators, first the user must select one project from **Allowed Projects** column, then she/he must click on the corresponding button with edit icon. In the same way as in the previous option it will be open the **Select Strategic Indicators** modal, where the user have to specify allowed strategic indicators (by default all strategic indicators are allowed).
+<p align="center">
+<img src="https://user-images.githubusercontent.com/48628943/92582008-b559e000-f290-11ea-9e7e-d5c8bac6c8e0.png" width="40%" height="40%">
+</p>
 
-![Allowed Strategic Indicators](https://user-images.githubusercontent.com/48628943/92583457-a116e280-f292-11ea-997f-f1d4c889aef9.png)
+**Allowed Strategic Indicators** - This field shows by projects which strategic indicators the user of this profile will be able to see. In order to select the strategic indicators, first the user must select one project from **Allowed Projects** column, then she/he must click on the corresponding button with edit icon. In the same way as in the previous option it will be open the **Select Strategic Indicators** modal, where the user have to specify allowed strategic indicators (by default all strategic indicators are allowed).
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/48628943/92583457-a116e280-f292-11ea-997f-f1d4c889aef9.png" width="60%" height="60%">
+</p>
 
 Finally the user must click on the **Save Profile** button in order to save the new user profile in the system.
 
