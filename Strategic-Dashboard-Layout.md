@@ -1,5 +1,5 @@
-:rewind: [[User Guide]] >> 0. Strategic Dashboard Layout <br>
-1.1 [[Current Assessment Visualization]]:arrow_forward:
+:rewind: [[User Guide]] >> 0.1 Strategic Dashboard Layout <br>
+0.2 [[Strategic Dashboard Initialization]]:arrow_forward:
 
 ***
 
