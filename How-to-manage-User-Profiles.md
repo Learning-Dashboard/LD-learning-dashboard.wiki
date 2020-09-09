@@ -13,15 +13,14 @@ The **New Profile** button allows to create a new user profile. The view guides 
 
 ![Profile Creation Steps](https://user-images.githubusercontent.com/48628943/92582255-02d64d00-f291-11ea-9d18-afba83770428.png)
 
-**Quality Level**: Each option specify the level or levels of the Quality Model visible through the dashboard.
-
-**Allowed Projects**: Projects that are allowed to visualise. In order to select the allowed projects, the user should click on the button with edit icon (pencil). The allowed projects should be selected from the **Available Projects** column and to the **Allowed Projects** column.
+* **Quality Level**: Each option specify the level or levels of the Quality Model visible through the dashboard.
+* **Allowed Projects**: Projects that are allowed to visualise. In order to select the allowed projects, the user should click on the button with edit icon (pencil). The allowed projects should be selected from the **Available Projects** column and to the **Allowed Projects** column.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/48628943/92582008-b559e000-f290-11ea-9e7e-d5c8bac6c8e0.png" width="40%" height="40%">
 </p>
 
-**Allowed Strategic Indicators**: Strategic indicators, defined for the concrete project, that are allowed ot visualise. In order to select the strategic indicators, first the user should select one project from **Allowed Projects** column, then she/he should click on the corresponding button with edit icon (pencil). In the same way as for the projects, the user can specify concreteallowed strategic indicators (by default all strategic indicators are allowed).
+* **Allowed Strategic Indicators**: Strategic indicators, defined for the concrete project, that are allowed ot visualise. In order to select the strategic indicators, first the user should select one project from **Allowed Projects** column, then she/he should click on the corresponding button with edit icon (pencil). In the same way as for the projects, the user can specify concreteallowed strategic indicators (by default all strategic indicators are allowed).
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/48628943/92583457-a116e280-f292-11ea-997f-f1d4c889aef9.png" width="60%" height="60%">
