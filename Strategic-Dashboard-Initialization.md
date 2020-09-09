@@ -3,12 +3,8 @@
 
 ***
 
-When the strategic dashboard is opened by the first time, it will show an special modal for profile and project selection. By default the user will see all available projects in the system and there is no profile selected. 
+Strategic Dashboard allows to define user profiles to customise the available data to be shown to the user. When the strategic dashboard starts, the user should select the profile and the project to visualise its assessment. By default, the user can see all available projects in the system and there is no profile selected ("Without profile"). 
 
-In case there are previously defined profiles in the dashboard, the user can select them by making a click on **Profile** drop-down button. Bellow it will change the **Available Projects** list depending on selected profile. 
-
-To quit from this modal and continue working with  the strategic dashboard, the user must click on concrete project from the following list. 
-
-In order to navigate between the projects there is a **Project Selector** (explained in [Strategic Dashboard Layout](https://github.com/q-rapids/qrapids-dashboard/wiki/Strategic-Dashboard-Layout)) and if she/he wants to change the profile there is a special button next to selector, which will open the **Profile and Project Selection** modal.
+Project can be changed using the **Project Selector** at the left-top corner of the **Assessment area** (see [Strategic Dashboard Layout](https://github.com/q-rapids/qrapids-dashboard/wiki/Strategic-Dashboard-Layout)). The user should use the button next to the **Project Selector** to change the profile.
 
 ![Profile and Project Selection Modal](https://user-images.githubusercontent.com/48628943/92588932-09b58d80-f29a-11ea-8837-5f0fa78ec820.png)
