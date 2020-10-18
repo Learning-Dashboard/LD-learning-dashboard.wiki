@@ -31,7 +31,7 @@ In order to modify if this factor use weighted average of its metrics to calcula
 
 ![Quality Factor edition](https://user-images.githubusercontent.com/48628943/96372554-a60b6380-1167-11eb-86bc-4772ad11baeb.png)
 
-# Delete Quality factor
+# Delete Quality Factor
 
 In order to delete a quality factor from a concrete project, the user should select the project and then the factor from the list (on the left), and use the **Delete Quality Factor** button (at the bottom). 
 
