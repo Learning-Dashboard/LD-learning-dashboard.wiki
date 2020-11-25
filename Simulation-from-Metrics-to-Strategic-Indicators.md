@@ -7,9 +7,17 @@ The second option in the Simulation contextual menu is Metrics, which allows the
 
 This view works very similarly to the Factors view:
 * Metrics on the left, with their values represented by a slider that can be adjusted to the user’s choice.
-* Quality Factors on the left, second column, the user can see which Metrics affect to each Factor.
+* Detailed Factors on the left, second column, the user can see which Metrics affect to each Factor.
 * Detailed Strategic Indicators, third column, the user can see which Quality Factors affect to each Strategic Indicator.
 * Strategic Indicators, on the right, the user can see the impact on each Strategic Indicator.
 
+![Metrics Simulation View](https://user-images.githubusercontent.com/48628943/100221472-020c9900-2f19-11eb-9004-39da95b19ebc.png)
 
-![Metrics Simulation View](https://user-images.githubusercontent.com/48628943/84941875-41b99400-b0e2-11ea-88b8-5db7d25a60c8.png)
+In case when selected profile specifies that only Factors and Metrics information is shown, this view becomes the one that allows the user to simulate the Quality Factors assessed values based on the user’s modification of the Metrics that compose it.
+
+So this view shows:
+* Metrics on the left, with their values represented by a slider that can be adjusted to the user’s choice.
+* Detailed Factors on the left, second column, the user can see which Metrics affect to each Factor.
+* Factors, on the right, the user can see the impact on each Factor.
+
+![Metrics Simulation View (Factors & Metrics profile)](https://user-images.githubusercontent.com/48628943/100222807-ea361480-2f1a-11eb-8e58-d429b95aa660.png)
