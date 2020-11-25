@@ -3,18 +3,19 @@
 
 ***
 
-The assessment features allow the user to inspect the result of the current and past status of the project assessments. In order to include role-dependents views, the contextual menu includes five different data views: **Strategic Indicators**, **Detailed Strategic Indicators**, **Factors**, **Metrics**, and **Quality Model**. These views are complemnted with and an additional link to Kibana Dashboards (Raw Data). These views allow the user to inspect different level of abstraction that could be more adequate to his/her role.
+The assessment features allow the user to inspect the result of the current and past status of the project assessments. In order to include role-dependents views, the contextual menu includes six different data views: **Strategic Indicators**, **Detailed Strategic Indicators**, **Factors**, **Detailed Factors**, **Metrics**, and **Quality Model**. These views are complemnted with and an additional link to Kibana Dashboards (Raw Data). These views allow the user to inspect different level of abstraction that could be more adequate to his/her role.
 
 <img src="images/logos/youtube_social_icon_red.png" width="20" 
  alt="YouTube"> [Project Assessment Video Tutorial](https://www.youtube.com/watch?v=zKxr-FLfG_k)
 
 In addition, the contextual menu includes different view mode options in order to select how the data should be shown. The options allow graphical and textual visualization (two options on the left) of the current status or the historical data (two options on the right).
 
-In order to inspect the current project status, the dashboard provide the “Current” mode in all the data views. There are two different visualizations, but in case of Detailed Strategic Indicators and Factors we have a third type of visulization:
+In order to inspect the current project status, the dashboard provide the “Current” mode in all the data views. There are two different visualizations, but in case of Detailed Strategic Indicators and Detailed Factors we have an extra type of visulization:
 
-* Using gauge charts: showing the current value, when we only have one number to show. These charts are used in the Strategic Indicators Data View and in the Metrics Data View.
-* Using radar charts: showing the current value for all the elements used to calculate the assessed element. These charts are used in the Detailed Strategic Indicators Data View, showing the assessed value for the factors used to calculate the SI, and in the Quality Factors Data View, showing the assessed value for the metrics used to calculate the factor. This charts also represent the categories of the system by colouring the axis with the corresponding colors for defined categories.
-* Using stacked bar charts: showing the weighted value for all the elements used to calculate the assessed element. These charts are used in the Detailed Strategic Indicators Data View, showing the weighted value and the especific weight in percentage for the factors used to calculate the SI, and in the Quality Factors Data View, showing the same information for the metrics used to calculate the factor.
+* Using **gauge charts**: showing the current value, when we only have one number to show. These charts are used in the _Strategic Indicators Data View_, _Factors Data View_ and in the _Metrics Data View_.
+* Using **radar charts**: showing the current value for all the elements used to calculate the assessed element. These charts are used in the _Detailed Strategic Indicators Data View_, showing the assessed value for the factors used to calculate the SI, and in the _Detailed Factors Data View_, showing the assessed value for the metrics used to calculate the factor. This charts also represent the categories of the system by colouring the axis with the corresponding colors for defined categories.
+* Using **stacked bar charts**: showing the weighted value for all the elements used to calculate the assessed element. These charts are used in the _Detailed Strategic Indicators Data View_, showing the weighted value and the especific weight in percentage for the factors used to calculate the SI, and in the _Detailed Factors Data View_, showing the same information for the metrics used to calculate the factor.
+* Using **polar charts**: showing how the weighted value of all the elements used to calculate contribute on the assessed element. These charts are used in the _Detailed Strategic Indicators Data View_, showing the weighted value and the specific weight in percentage for the factors used to calculate the SI, and in the _Detailed Factors Data View_, showing the same information for the metrics used to calculate the factor.
 
 
 # Strategic Indicators
@@ -38,9 +39,12 @@ The warning reasons are shown when the user locate the mouse over the warning si
 
 The strategic indicators' assessment date is included at the bottom and right corner of the assessment area.
 
-# Detailed Strategic Indicators
-![Detailed Strategic Indicators Data View - Current & Graphical Radar](https://user-images.githubusercontent.com/48628943/77185723-2682bc80-6ad2-11ea-8dcc-a9a2cf8fd8a4.png)
-![Detailed Strategic Indicators Data View - Current & Graphical Stacked](https://user-images.githubusercontent.com/48628943/77185662-0eab3880-6ad2-11ea-8348-47b858e8f9e4.png)
+# Detailed Strategic Indicators (radar chart)
+![Detailed Strategic Indicators Data View - Current & Graphical Radar](https://user-images.githubusercontent.com/48628943/100232997-6b94a380-2f29-11eb-8c14-593ec0182f72.png)
+# Detailed Strategic Indicators (stacked bar chart)
+![Detailed Strategic Indicators Data View - Current & Graphical Stacked](https://user-images.githubusercontent.com/48628943/100233171-a5fe4080-2f29-11eb-95ed-5147df201e82.png)
+# Detailed Strategic Indicators (polar chart)
+![Detailed Strategic Indicators Data View - Current & Graphical Polar](https://user-images.githubusercontent.com/48628943/100233258-c4643c00-2f29-11eb-989e-7843096d0d70.png)
 
 For the data views, the “Textual” option in the view mode menu allows the user to visualize the information in a textual way. The next image shows the textual mode view for _Metrics Data View_. In this version, this visualization includes some information to help the user understand the element (_Description_ column) and the rationale behind the assessment value (_Rationale_ column). As in every table in the dashboard, this view includes a search area where the user can write text in order to filter the rows, and every header of the table is a button that allows the user to order the rows by the content of the column.
 
