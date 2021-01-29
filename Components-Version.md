@@ -16,8 +16,8 @@ The old information about components version is available at https://github.com/
     <th>S7</th>
   </tr><tr>
     <td>qrapids-dashboard</td>
-    <td>1.6</td>
-    <td><a href="https://github.com/q-rapids/qrapids-dashboard/releases/tag/v.1.6">https://github.com/q-rapids/qrapids-dashboard/releases/1.6</a></td>
+    <td>1.6.1</td>
+    <td><a href="https://github.com/q-rapids/qrapids-dashboard/releases/tag/v.1.6.1">https://github.com/q-rapids/qrapids-dashboard/releases/1.6.1</a></td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
     <td>Apache Tomcat, Oracle Java JRE, PostgreSQL, Elastic Search</td>
@@ -25,7 +25,7 @@ The old information about components version is available at https://github.com/
     <td>llopez@essi.upc.edu</td>
   </tr><tr>
     <td>qrapids-qma-elastic</td>
-    <td>1.0</td>
+    <td>1.1</td>
     <td>(integrated into qrapids-dashboard)</td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
@@ -85,7 +85,7 @@ The old information about components version is available at https://github.com/
     <th>C8</th>
   </tr><tr>
     <td>qr-dashboard</td>
-    <td>1.6</td>
+    <td>1.6.1</td>
     <td><a href="https://github.com/q-rapids/qrapids-dashboard">https://github.com/q-rapids/qrapids-dashboard</a></td>
     <td>Apache License 2.0</td>
     <td>git</td>
@@ -95,7 +95,7 @@ The old information about components version is available at https://github.com/
     <td>llopez@essi.upc.edu</td>
   </tr><tr>
     <td>qr-qma-elastic</td>
-    <td>1.0</td>
+    <td>1.1</td>
     <td><a href="https://github.com/q-rapids/qrapids-qma-elastic">https://github.com/q-rapids/qrapids-qma-elastic</a></td>
     <td>Apache License 2.0</td>
     <td>git</td>
