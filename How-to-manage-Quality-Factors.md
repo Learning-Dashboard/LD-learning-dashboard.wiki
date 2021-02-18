@@ -34,7 +34,7 @@ Finally the user must click on the **Save Quality Factor** button in order to sa
 In order to modify a factor from a concrete project, the user should select the project and then the factor from the list (on the left), and use the **Save Quality Factor** button (at the bottom). 
 In order to modify if this factor use weighted average of its metrics to calculate it or not, it's possible to use the same form as explained previously in quality factors creation section.
 
-![Quality Factor edition](https://user-images.githubusercontent.com/48628943/108366167-595c9580-71f8-11eb-8892-9819fde29ebc.png)
+![Quality Factor edition](https://user-images.githubusercontent.com/48628943/108366320-8446e980-71f8-11eb-8732-680d1cea756f.png)
 
 # Delete Quality Factor
 
