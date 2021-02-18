@@ -12,9 +12,9 @@ First, the user needs to select the project on the left side of the view, the st
 
 Then, the user must click on the **New Strategic Indicator** button, and the system will guide the user through the necessary steps in order to create a new strategic indicator. 
 
-The user must write the name of the strategic indicator (mandatory), and he/she can write a description or specify minimum acceptable value for the strategic indicator (threshold). Then, it is necessary to choose the factors to compute the strategic indicator by selecting them from the **Available Factors** column and placing them in the **Selected Factors** column. In the case that the strategic indicator assessment is computed using a Bayesian network, the assessment model file (Bayesian network) must be uploaded. 
+The user must write the name of the strategic indicator (mandatory), and he/she can write a description or specify minimum acceptable value for the strategic indicator (threshold related with **Quality Alerts** functionality). Then, it is necessary to choose the factors to compute the strategic indicator by selecting them from the **Available Factors** column and placing them in the **Selected Factors** column. In the case that the strategic indicator assessment is computed using a Bayesian network, the assessment model file (Bayesian network) must be uploaded. 
 
-![Strategic Indicator creation](https://user-images.githubusercontent.com/48628943/80364415-2cfd1480-8886-11ea-93a4-5b2aa66a5569.png)
+![Strategic Indicator creation](https://user-images.githubusercontent.com/48628943/108364839-cec76680-71f6-11eb-8a5a-1a5a2ccd0b8a.png)
 If the user wants to define this strategic indicator with weighted average, he/she have to select de corresponding option under **Selected Factors** column. It will be shown the corresponding form, where the user can especify the weights for factors which compose this strategic indicator. Otherwise dashboard will calculate this strategic indicator with a normal average as default option.
 
 ![Weighted Strategic Indicator creation](https://user-images.githubusercontent.com/48628943/80366864-4d2ed280-888a-11ea-91c4-70444ddf62f1.png)
@@ -30,7 +30,7 @@ Finally the user must click on the **Save Strategic Indicator** button in order 
 In order to modify a strategic indicator from a concrete project, the user should select the project and then the strategic indicator from the list (on the left), and use the **Save** button (at the bottom). 
 In order to modify if this strategic indicator use weighted average of its factors to calculate it or not, it's possible to use the same form as explained previously in strategic indicator creation section.
 
-![Strategic Indicator edition](https://user-images.githubusercontent.com/48628943/80364734-b14f9780-8886-11ea-90ed-09595b6a23f0.png)
+![Strategic Indicator edition](https://user-images.githubusercontent.com/48628943/108365223-40071980-71f7-11eb-985f-15200e900af6.png)
 
 # Delete Strategic Indicator
 
