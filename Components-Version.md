@@ -2,7 +2,7 @@ The last version of the dashboard is available at https://github.com/q-rapids/qr
 
 The old information about components version is available at https://github.com/q-rapids/qrapids-dashboard/wiki/Components-Version-Old
 
-# Q-Rapids Strategic Dashboard (v1.3 or higher)
+# Q-Rapids Strategic Dashboard (v2.0 or higher)
 ## (Executable) Software Components
 <table>
   <tr>
@@ -16,8 +16,8 @@ The old information about components version is available at https://github.com/
     <th>S7</th>
   </tr><tr>
     <td>qrapids-dashboard</td>
-    <td>1.6.1</td>
-    <td><a href="https://github.com/q-rapids/qrapids-dashboard/releases/tag/v.1.6.1">https://github.com/q-rapids/qrapids-dashboard/releases/1.6.1</a></td>
+    <td>2.0</td>
+    <td><a href="https://github.com/q-rapids/qrapids-dashboard/releases/tag/v.2.0">https://github.com/q-rapids/qrapids-dashboard/releases/2.0</a></td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
     <td>Apache Tomcat, Oracle Java JRE, PostgreSQL, Elastic Search</td>
@@ -32,6 +32,15 @@ The old information about components version is available at https://github.com/
     <td>Oracle Java JRE, Elastic Search</td>
     <td>-</td>
     <td>llopez@essi.upc.edu</td>
+  </tr><tr>
+    <td>qrapids-eval</td>
+    <td>2.0</td>
+    <td>(integrated into qrapids-dashboard)</td>
+    <td>Apache License 2.0</td>
+    <td>Linux, Microsoft Windows, OS X</td>
+    <td>Oracle Java JRE, Elastic Search</td>
+    <td>-</td>
+    <td>moriol@essi.upc.edu</td>
   </tr><tr>
     <td>qrapids-qr_generation</td>
     <td>0.2</td>
@@ -85,7 +94,7 @@ The old information about components version is available at https://github.com/
     <th>C8</th>
   </tr><tr>
     <td>qr-dashboard</td>
-    <td>1.6.1</td>
+    <td>2.0</td>
     <td><a href="https://github.com/q-rapids/qrapids-dashboard">https://github.com/q-rapids/qrapids-dashboard</a></td>
     <td>Apache License 2.0</td>
     <td>git</td>
@@ -103,6 +112,16 @@ The old information about components version is available at https://github.com/
     <td>Java JDK, Gradle, ElasticSearch java API</td>
     <td><a href="https://github.com/q-rapids/qrapids-qma-elastic">https://github.com/q-rapids/qrapids-qma-elastic</a></td>
     <td>llopez@essi.upc.edu</td>
+  </tr><tr>
+    <td>qr-eval</td>
+    <td>2.0</td>
+    <td><a href="https://github.com/q-rapids/qrapids-eval">https://github.com/q-rapids/qrapids-eval</a></td>
+    <td>Apache License 2.0</td>
+    <td>git</td>
+    <td>Java JDK</td>
+    <td>Java JDK, Maven, ElasticSearch java API</td>
+    <td><a href="https://github.com/q-rapids/qrapids-eval">https://github.com/q-rapids/qrapids-eval</a></td>
+    <td>moriol@essi.upc.edu</td>
   </tr><tr>
     <td>qr-qr_generation</td>
     <td>0.2</td>
