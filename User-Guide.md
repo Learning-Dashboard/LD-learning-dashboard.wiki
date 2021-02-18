@@ -23,10 +23,11 @@
 &nbsp;7. Configuration<br>
 &nbsp;&nbsp;&nbsp;7.1 [[How to manage Strategic Indicators]]<br>
 &nbsp;&nbsp;&nbsp;7.2 [[How to manage Quality Factors]]<br>
-&nbsp;&nbsp;&nbsp;7.3 [[How to manage Products portfolio]]<br>
-&nbsp;&nbsp;&nbsp;7.4 [[How to manage Assessed projects]]<br>
-&nbsp;&nbsp;&nbsp;7.5 [[How to configure Categories]]<br>
-&nbsp;&nbsp;&nbsp;7.6 [[How to manage User Profiles]]<br>
+&nbsp;&nbsp;&nbsp;7.3 [[How to manage Metrics]]<br>
+&nbsp;&nbsp;&nbsp;7.4 [[How to manage Products portfolio]]<br>
+&nbsp;&nbsp;&nbsp;7.5 [[How to manage Assessed projects]]<br>
+&nbsp;&nbsp;&nbsp;7.6 [[How to configure Categories]]<br>
+&nbsp;&nbsp;&nbsp;7.7 [[How to manage User Profiles]]<br>
 
 
 
