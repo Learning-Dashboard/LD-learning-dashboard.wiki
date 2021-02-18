@@ -12,9 +12,9 @@ First, the user needs to select the project on the left side of the view, the qu
 
 Then, the user must click on the **New Quality Factor** button, and the system will guide the user through the necessary steps in order to create a new quality factor. 
 
-The user must write the name of the quality factor (mandatory), and he/she can write a description. Then, it is necessary to choose the metrics to compute the factor by selecting them from the **Available Metrics** column and placing them in the **Selected Metrics** column.  
+The user must write the name of the quality factor (mandatory), and he/she can write a description or specify minimum acceptable value for the quality factor (threshold related with _Quality Alerts_ functionality). Then, it is necessary to choose the metrics to compute the factor by selecting them from the **Available Metrics** column and placing them in the **Selected Metrics** column.  
 
-![Quality Factors creation](https://user-images.githubusercontent.com/48628943/96372041-4449fa00-1165-11eb-9907-56de7be744a8.png)
+![Quality Factors creation](https://user-images.githubusercontent.com/48628943/108365841-f66afe80-71f7-11eb-89bf-5ac4a9bd46c3.png)
 If the user wants to define this factor with weighted average, he/she have to select de corresponding option under **Selected Metrics** column. It will be shown the corresponding form, where the user can especify the weights for metrics which compose this quality factor. Otherwise dashboard will calculate this quality factor with a normal average as default option.
 
 <p align="center">
@@ -34,7 +34,7 @@ Finally the user must click on the **Save Quality Factor** button in order to sa
 In order to modify a factor from a concrete project, the user should select the project and then the factor from the list (on the left), and use the **Save Quality Factor** button (at the bottom). 
 In order to modify if this factor use weighted average of its metrics to calculate it or not, it's possible to use the same form as explained previously in quality factors creation section.
 
-![Quality Factor edition](https://user-images.githubusercontent.com/48628943/96372554-a60b6380-1167-11eb-86bc-4772ad11baeb.png)
+![Quality Factor edition](https://user-images.githubusercontent.com/48628943/108366167-595c9580-71f8-11eb-8892-9819fde29ebc.png)
 
 # Delete Quality Factor
 
