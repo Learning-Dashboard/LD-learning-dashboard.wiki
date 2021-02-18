@@ -1,5 +1,5 @@
-:rewind: [[User Guide]] >> 7. Configuration >> 7.6 How to manage User Profiles <br>
-:arrow_backward: 7.5 [[How to configure Categories]] 
+:rewind: [[User Guide]] >> 7. Configuration >> 7.7 How to manage User Profiles <br>
+:arrow_backward: 7.6 [[How to configure Categories]] 
 
 ***
 
