@@ -46,6 +46,11 @@ The dashboard is configuring using an `application.properties` file. If you are 
 **jasperserver.user=**`<JASPER SERVER USERNAME>`<br>
 **jasperserver.password=**`<JASPER SERVER PASSWORD>`
 
+### #Schedule and config of qr-eval execution
+
+**cron.expression=**`<CRON EXPRESSION>` specifying when quality model evaluation must be done, e.g.  0 0 2 * * ? (every day at 2am) <br>
+**projects.dir=**`<PROJECTS FOLDER PATH>`
+
 ### #Web Server
 **server.url=**`<DASHBOARD SERVICE URL>`<br>
 **server.port=**`<WEBSERVER PORT>`
