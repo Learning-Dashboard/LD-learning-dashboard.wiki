@@ -10,9 +10,10 @@ The assessment features allow the user to inspect the result of the current and 
 
 In addition, the contextual menu includes different view mode options in order to select how the data should be shown. The options allow graphical and textual visualization (two options on the left) of the current status or the historical data (two options on the right).
 
-In order to inspect the current project status, the dashboard provide the “Current” mode in all the data views. There are two different visualizations, but in case of Detailed Strategic Indicators and Detailed Factors we have an extra type of visulization:
+In order to inspect the current project status, the dashboard provide the “Current” mode in all the data views. There are two different visualizations, but in case of Detailed Strategic Indicators and Detailed Factors, and also Metrics we have an extra type of visulization:
 
 * Using **gauge charts**: showing the current value, when we only have one number to show. These charts are used in the _Strategic Indicators Data View_, _Factors Data View_ and in the _Metrics Data View_.
+* Using **slider charts**: showing the current value, when we only have one number to show. These charts are used only in the _Metrics Data View_.
 * Using **radar charts**: showing the current value for all the elements used to calculate the assessed element. These charts are used in the _Detailed Strategic Indicators Data View_, showing the assessed value for the factors used to calculate the SI, and in the _Detailed Factors Data View_, showing the assessed value for the metrics used to calculate the factor. This charts also represent the categories of the system by colouring the axis with the corresponding colors for defined categories.
 * Using **stacked bar charts**: showing the weighted value for all the elements used to calculate the assessed element. These charts are used in the _Detailed Strategic Indicators Data View_, showing the weighted value and the especific weight in percentage for the factors used to calculate the SI, and in the _Detailed Factors Data View_, showing the same information for the metrics used to calculate the factor.
 * Using **polar charts**: showing how the weighted value of all the elements used to calculate contribute on the assessed element. These charts are used in the _Detailed Strategic Indicators Data View_, showing the weighted value and the specific weight in percentage for the factors used to calculate the SI, and in the _Detailed Factors Data View_, showing the same information for the metrics used to calculate the factor.
@@ -59,7 +60,7 @@ For example, if the user clicks in the name of strategic indicator named _Proces
 
 When the user is navigating through the quality model elements, the name of the element is used for forward navigation (Strategic Indicator --> Detailed Strategic Indicators --> Quality Factors --> Metrics), and the system includes the path that the user followed at the top of the assessment area. The links in the navigation path can be used to navigate backwards to the origin elements. For example, the next image shows the metrics related to the _Activities Completion_ quality factor, the user arrived to the _Activities Completion_ inspecting the strategic indicator _Product Readiness_. At this point, the user could return to the _Quality Factors Data View_ (viewing the _Activities Completion_ metrics) or to the _Strategic Indicators Data View_.
 
-![Metrics for Activities Completion Quality Factor](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/single_factor.png)
+![Metrics for Development Performance Quality Factor](https://user-images.githubusercontent.com/48628943/119493517-9046c800-bd60-11eb-830c-33dedda41d55.png)
 
 # Quality Model View
 
