@@ -3,12 +3,12 @@
 
 ***
 
-Quality Requirements Patterns are used to 
+Quality Requirements Patterns are used to ...
 
 The quality requirements patterns management is available in the **Configuration** menu, **Quality Requirements Patterns** option. 
 
-# New 
+# New ...
 
-# Edit 
+# Edit ...
 
-# Delete 
+# Delete ...
