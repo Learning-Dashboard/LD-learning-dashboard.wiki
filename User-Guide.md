@@ -28,6 +28,7 @@
 &nbsp;&nbsp;&nbsp;7.5 [[How to manage Assessed projects]]<br>
 &nbsp;&nbsp;&nbsp;7.6 [[How to configure Categories]]<br>
 &nbsp;&nbsp;&nbsp;7.7 [[How to manage User Profiles]]<br>
+&nbsp;&nbsp;&nbsp;7.8 [[How to manage Quality Requirements Patterns]]<br>
 
 
 
