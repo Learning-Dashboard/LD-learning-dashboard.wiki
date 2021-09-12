@@ -16,8 +16,8 @@ The old information about components version is available at https://github.com/
     <th>S7</th>
   </tr><tr>
     <td>qrapids-dashboard</td>
-    <td>2.0.1</td>
-    <td><a href="https://github.com/q-rapids/qrapids-dashboard/releases/tag/v.2.0">https://github.com/q-rapids/qrapids-dashboard/releases/2.0</a></td>
+    <td>2.2</td>
+    <td><a href="https://github.com/q-rapids/qrapids-dashboard/releases/tag/v.2.2">https://github.com/q-rapids/qrapids-dashboard/releases/2.2</a></td>
     <td>Apache License 2.0</td>
     <td>Linux, Microsoft Windows, OS X</td>
     <td>Apache Tomcat, Oracle Java JRE, PostgreSQL, Elastic Search</td>
@@ -94,7 +94,7 @@ The old information about components version is available at https://github.com/
     <th>C8</th>
   </tr><tr>
     <td>qr-dashboard</td>
-    <td>2.0.1</td>
+    <td>2.2</td>
     <td><a href="https://github.com/q-rapids/qrapids-dashboard">https://github.com/q-rapids/qrapids-dashboard</a></td>
     <td>Apache License 2.0</td>
     <td>git</td>
