@@ -18,8 +18,7 @@ In the Learning Dashboard Wiki you can find different kinds of documentation acc
 </td>
 <td>
 <ul>
-<li><a href="https://github.com/orgs/q-rapids/teams/q-rapids-users">Q-Rapids Users Team</a></li>
-<li><a href="https://github.com/q-rapids/qrapids-dashboard/issues">adding issues</a>
+<li><a href="https://github.com/Learning-Dashboard/LD-learning-dashboard/issues">Adding issues</a>
 </ul>
     </td>
   </tr>
@@ -36,8 +35,7 @@ In the Learning Dashboard Wiki you can find different kinds of documentation acc
 </td>
 <td>
 <ul>
-<li><a href="https://github.com/orgs/q-rapids/teams/q-rapids-development">Q-Rapids Configuration Team</a></li>
-<li><a href="https://github.com/q-rapids/qrapids-dashboard/issues">adding issues</a>
+<li><a href="https://github.com/Learning-Dashboard/LD-learning-dashboard/issues">Adding issues</a>
 </ul>
 </td> 
   </tr>
@@ -51,8 +49,7 @@ In the Learning Dashboard Wiki you can find different kinds of documentation acc
 </td>
 <td>
 <ul>
-<li><a href="https://github.com/orgs/q-rapids/teams/q-rapids-knowledge">Q-Rapids Knowledge Team</a></li>
-<li><a href="https://github.com/q-rapids/qrapids-dashboard/issues">adding issues</a>
+<li><a href="https://github.com/Learning-Dashboard/LD-learning-dashboard/issues">Adding issues</a>
 </ul>
 </td>
   </tr>
@@ -71,8 +68,7 @@ In the Learning Dashboard Wiki you can find different kinds of documentation acc
 </td>
 <td>
 <ul>
-<li><a href="https://github.com/orgs/q-rapids/teams/q-rapids-development">Q-Rapids Developers Team</a></li>
-<li><a href="https://github.com/q-rapids/qrapids-dashboard/issues">adding issues</a>
+<li><a href="https://github.com/Learning-Dashboard/LD-learning-dashboard/issues">Adding issues</a>
 </ul>
 
 </td>
