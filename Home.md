@@ -67,7 +67,7 @@ In the Q-Rapids Strategic Dashboard Wiki you can find different kinds of documen
 <li>[[Configuration File]]</li>
 <li>[[qrapids-backlog Services]]</li>
 <li>[[Elasticsearch Indexes]]</li>
-<li><a href="https://q-rapids.github.io/qrapids-dashboard/">Strategic Dashboard RESTful API</a></li>
+<li><a href="https://learning-dashboard.github.io/LD-learning-dashboard/">Learning Dashboard RESTful API</a></li>
 </td>
 <td>
 <ul>
