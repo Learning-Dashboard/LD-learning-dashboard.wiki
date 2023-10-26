@@ -1,4 +1,4 @@
-# <img src="images/qrapids.png" width="30"> Q-Rapids Strategic Dashboard
+# <img src="images/qrapids.png" width="30"> Learning Dashboard
 
 In the Q-Rapids Strategic Dashboard Wiki you can find different kinds of documentation according to your role.
 
