@@ -1,6 +1,6 @@
 # <img src="images/qrapids.png" width="30"> Learning Dashboard
 
-In the Q-Rapids Strategic Dashboard Wiki you can find different kinds of documentation according to your role.
+In the Learning Dashboard Wiki you can find different kinds of documentation according to your role.
 
 <table style="width:100%" border="0">
 <tr>
