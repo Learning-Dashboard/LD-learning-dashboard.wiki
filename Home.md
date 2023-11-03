@@ -1,4 +1,4 @@
-# <img src="images/qrapids.png" width="30"> Learning Dashboard
+# Learning Dashboard
 
 In the Learning Dashboard Wiki you can find different kinds of documentation according to your role.
 
@@ -16,11 +16,9 @@ In the Learning Dashboard Wiki you can find different kinds of documentation acc
 <li>[[User Guide]]</li>
 </ul>
 </td>
-<td>
-<ul>
-<li><a href="https://github.com/Learning-Dashboard/LD-learning-dashboard/issues">Adding issues</a>
-</ul>
-    </td>
+<td align="center">
+<a href="https://github.com/Learning-Dashboard/LD-learning-dashboard/issues">Adding issues</a>
+</td>
   </tr>
   <tr>
     <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/team_configuration.png" width="50"><br>System Admin</th> 
@@ -33,10 +31,8 @@ In the Learning Dashboard Wiki you can find different kinds of documentation acc
 <li>[[Elasticsearch Indexes]]</li>
 </ul>
 </td>
-<td>
-<ul>
-<li><a href="https://github.com/Learning-Dashboard/LD-learning-dashboard/issues">Adding issues</a>
-</ul>
+<td align="center">
+<a align="center" href="https://github.com/Learning-Dashboard/LD-learning-dashboard/issues">Adding issues</a>
 </td> 
   </tr>
   <tr>
@@ -47,10 +43,8 @@ In the Learning Dashboard Wiki you can find different kinds of documentation acc
 <li><a href="https://github.com/q-rapids/q-rapids/wiki/Quality-Model-Configuration-Guidelines">Quality Model</a></li>
 </ul>
 </td>
-<td>
-<ul>
-<li><a href="https://github.com/Learning-Dashboard/LD-learning-dashboard/issues">Adding issues</a>
-</ul>
+<td align="center">
+<a href="https://github.com/Learning-Dashboard/LD-learning-dashboard/issues">Adding issues</a>
 </td>
   </tr>
   <tr>
@@ -66,14 +60,8 @@ In the Learning Dashboard Wiki you can find different kinds of documentation acc
 <li>[[Elasticsearch Indexes]]</li>
 <li><a href="https://learning-dashboard.github.io/LD-learning-dashboard/">Learning Dashboard RESTful API</a></li>
 </td>
-<td>
-<ul>
-<li><a href="https://github.com/Learning-Dashboard/LD-learning-dashboard/issues">Adding issues</a>
-</ul>
-
+<td align="center">
+<a href="https://github.com/Learning-Dashboard/LD-learning-dashboard/issues">Adding issues</a>
 </td>
   </tr>
 </table>
-
-
-Remember that you have guidelines for general contribution in the  [CONTRIBUTING.md file](https://github.com/q-rapids/q-rapids/blob/master/CONTRIBUTING.md)
