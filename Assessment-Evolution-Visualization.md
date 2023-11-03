@@ -11,7 +11,7 @@ There are two different kind of visualizations:
 * Lines charts including one series that shows the evolution of the assessed value, when we only have one number to show. These charts are used in the _Strategic Indicators Data View_, _Factors Data View_ and _Metrics Data View_.
 * Lines charts including several series that show the evolution of the assessed value for all the elements used to calculate the assessed element. These charts are used in the _Detailed Strategic Indicators Data View_, showing the assessed value for the factors used to calculate the strategic indicators, and in the _Detailed Factors Data View_, showing the assessed value for the metrics used to calculate the factor.
 
-Every chart also shows two straight lines, representing the lowest value of the highest category and the highest value of the lowest category, with the color of the corresponding categories.
+Every chart also shows a set of straight lines, representing the different thresholds of the category associated to that element, with the color of the corresponding threshold.
 
 In addition for each series of the graph, independent of its kind, there is a dotted line, representing a trendline of showed data.
 
