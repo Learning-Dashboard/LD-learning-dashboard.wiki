@@ -1,5 +1,5 @@
 :rewind: [[User Guide]] >> 1.1. Current Assessment Visualization <br>
-:arrow_backward: [[Strategic Dashboard Initialization]]  | 1.2 [[Assessment Evolution Visualization]]:arrow_forward:
+:arrow_backward: [[Learning Dashboard Initialization]]  | 1.2 [[Assessment Evolution Visualization]]:arrow_forward:
 
 ***
 
