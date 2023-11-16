@@ -1,5 +1,5 @@
-:rewind: [[User Guide]] >> 7. Configuration >> 7.6 How to configure Categories <br>
-:arrow_backward: 7.5 [[How to manage Assessed projects]] | 7.7 [[How to manage User Profiles]]:arrow_forward:
+:rewind: [[User Guide]] >> 5. Configuration >> 5.6 How to configure Categories <br>
+:arrow_backward: 5.5 [[How to manage Assessed projects]] | 5.7 [[How to manage User Profiles]]:arrow_forward:
 
 ***
 
