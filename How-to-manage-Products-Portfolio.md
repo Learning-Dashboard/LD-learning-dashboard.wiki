@@ -1,5 +1,5 @@
-:rewind: [[User Guide]] >> 7. Configuration >> 7.4 How to manage Products portfolio <br>
-:arrow_backward: 7.3 [[How to manage Metrics]] | 7.5 [[How to manage Assessed projects]]:arrow_forward:
+:rewind: [[User Guide]] >> 5. Configuration >> 5.4 How to manage Products portfolio <br>
+:arrow_backward: 5.3 [[How to manage Metrics]] | 5.5 [[How to manage Assessed projects]]:arrow_forward:
 
 ***
 
