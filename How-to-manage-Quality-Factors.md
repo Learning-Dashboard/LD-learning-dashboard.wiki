@@ -12,10 +12,10 @@ First, the user needs to select the project on the left side of the view, the qu
 
 Then, the user must click on the **New Quality Factor** button, and the system will guide the user through the necessary steps in order to create a new quality factor. 
 
-The user must write the name of the quality factor (mandatory), and he/she can write a description or specify minimum acceptable value for the quality factor (threshold related with _Quality Alerts_ functionality). Then, it is necessary to choose the metrics to compute the factor by selecting them from the **Available Metrics** column and placing them in the **Selected Metrics** column.  
+The user must write the name of the quality factor (mandatory), and they can write a description or specify minimum acceptable value for the quality factor (threshold related with _Alerts_ functionality). Then, it is necessary to choose the metrics to compute the factor by selecting them from the **Available Metrics** column and placing them in the **Selected Metrics** column.  
 
 ![Quality Factors creation](https://user-images.githubusercontent.com/48628943/108365841-f66afe80-71f7-11eb-89bf-5ac4a9bd46c3.png)
-If the user wants to define this factor with weighted average, he/she have to select de corresponding option under **Selected Metrics** column. It will be shown the corresponding form, where the user can especify the weights for metrics which compose this quality factor. Otherwise dashboard will calculate this quality factor with a normal average as default option.
+If the user wants to define this factor with weighted average, thay have to select de corresponding option under **Selected Metrics** column. It will be shown the corresponding form, where the user can especify the weights for metrics which compose this quality factor. Otherwise dashboard will calculate this quality factor with a normal average as default option.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/48628943/96372203-229d4280-1166-11eb-85e2-e6a61fb538e8.png" width="40%" height="40%">

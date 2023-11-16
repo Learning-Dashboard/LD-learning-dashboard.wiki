@@ -4,7 +4,7 @@
 * [[User Guide]]<br>
 
 ### System Admin
-* [[How to deploy the Strategic Dashboard]]<br>
+* [[How to deploy the Learning Dashboard]]<br>
 * [[Components Version]]
 * [[Configuration File]]<br>
 * [[qrapids-backlog Services]]<br>
@@ -16,7 +16,7 @@
 ### Developers
 * [[Development Guidelines]]
 * [[Strategic Dashboard Architecture]] <br>
-* [[How to deploy the Strategic Dashboard]]<br>
+* [[How to deploy the Learning Dashboard]]<br>
 * [[Components Version]]
 * [[Configuration File]]<br>
 * [[qrapids-backlog Services]]<br>

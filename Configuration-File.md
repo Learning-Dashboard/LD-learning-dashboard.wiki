@@ -1,56 +1,123 @@
-The dashboard is configuring using an `application.properties` file. If you are using Tomcat as a Web Server, this file is located at: `<Tomcat folder>\webapps\qrapids-dasbhoard-X.Y.Z\ WEB-INF\classes`.
+The dashboard is configured using an `application.properties` file. If you are using Tomcat as a Web Server, this file is located at: `<Tomcat folder>\webapps\LD-learning-dashboard\WEB-INF\classes`.
 
-### #Local database connection
-**spring.datasource.url=** `jdbc:postgresql://<postgresql IP>:<postgresql PORT>/<DATABASE NAME>`<br>
-**spring.datasource.username=**`<postgresql user>`<br>
-**spring.datasource.password=**`<postgresql password>`<br>
+# JPA connection
 
+**spring.jpa.database-platform**= org.hibernate.dialect.PostgreSQLDialect
 
-### #QMA (Quality Model Assessment), connection to the elasticsearch
-**qma.ip=**`AAA.BB.CC.CC`<br>
-**qma.port=**`XXX`<br>
-**qma.path=**`YYY`<br>
-**qma.prefix**=prefix used in the indexes name(if necessary)<br>
-**qma.username=**(if necessary)<br>
-**qma.password=**(if necessary)<br>
+**spring.jpa.database**= POSTGRESQL
 
-### #URL where the raw data dashboards are accessible
-**rawdata.dashboard=**`<KIBANA IP>:<KIBANA PORT>/app/kibana#/dashboards?_g=()`<br>
+**spring.jpa.show-sql**= false
 
-### #Forecast connection – prediction RESTful services
-**forecast.url=**`<FORECAST SERVICES URL>`<br>
+# Local connection
 
-**forecast.technique=** default technique to be applied for forecasting. The possible values are: ARIMA, ARIMA_FORCE_SEASONALITY, THETA, ETS, ETSDAMPED, BAGGEDETS, STL, NN, HYBRID, PROPHET)<br>
+**spring.datasource.driver-class-name**= org.postgresql.Driver
 
-### #SI Assessment connection - si_asssessment RESTful services
-**assessSI.url=**`<SI_ASSESSMENT SERVICES URL>`
+**spring.datasource.platform**= postgres
 
-### #PABRE connection
-**pabre.url=**`<PABRE SERVICES URL>`
+**spring.datasource.url**= jdbc:postgresql://\<postgreSQL IP>:\<postgreSQL PORT>/\<postgreSQL database name>
 
-### #Backlog connection – Backlog RESTful services (see [[qrapids backlog Services]])
-**backlog.newIssue.url=**`<BACKLOG SERVICE - NEW QR>` (the dashboard provides the test service `<DASHBOARD URL>/api/createIssueTest`)<br>
-**backlog.milestones.url=**`<BACKLOG SERVICES - MILESTONES LIST>` (the dashboard provides the test service `<DASHBOARD URL>/api/milestonesTest`)<br>
-**backlog.phases.url=**`<BACKLOG SERVICES - PHASES LIST>` (the dashboard provides the test service `<DASHBOARD URL>/api/phasesTest`)<br>
+**spring.datasource.username**= \<postgreSQL username>
 
-### #Help menu links
-**help.process=**`<Q-Rapids Process webpage>`<br>
-**help.userguide=**`<User Guide page in the dashboard wiki>`<br>
-**help.support=**`<Issues section of the dashboard repository>`
+**spring.datasource.password**= \<postgreSQL password>
 
-### #About custom information
-**about.custom.text=**`<Custom text, that will be shown in About section>`
+# QMA (Quality Model Assessment), connection to the MongoDB database where the assessment data is stored
 
-### #JasperServer connection - Reporting feature (see [configuring reports](https://github.com/q-rapids/qrapids-dashboard_reports))
-**jasperServer.url=**`<JASPER SERVICE URL>`<br>
-**jasperserver.user=**`<JASPER SERVER USERNAME>`<br>
-**jasperserver.password=**`<JASPER SERVER PASSWORD>`
+**qma.ip**= \<MongoDB IP>
 
-### #Schedule and config of qr-eval execution
+**qma.port**= \<MongoDB PORT>
 
-**cron.expression=**`<CRON EXPRESSION>` specifying when quality model evaluation must be done, e.g.  0 0 2 * * ? (every day at 2am) <br>
-**projects.dir=**`<PROJECTS FOLDER PATH>`
+**qma.database.name**= \<MongoDB database name>
 
-### #Web Server
-**server.url=**`<DASHBOARD SERVICE URL>`<br>
-**server.port=**`<WEBSERVER PORT>`
+**qma.username**= \<MongoDB username> [Optional]
+
+**qma.password**= \<MongoDB password> [Optional]
+
+# Forecast connection - restful service providing prediction functionality
+
+**forecast.url**= http://\<ForecastService IP>:\<ForecastService PORT>/LD-forecast-rest-0.5
+
+**forecast.technique**= Default technique to be applied for forecasting. The possible values are: ARIMA, ARIMA_FORCE_SEASONALITY, THETA, ETS, ETSDAMPED, BAGGEDETS, STL, NN, HYBRID and PROPHET.
+
+**forecast.ip**= \<MongoDB IP>
+
+**forecast.port**= \<MongoDB PORT>
+
+**forecast.database**= \<MongoDB database name>
+
+**forecast.username**= \<MongoDB username> [Optional]
+
+**forecast.password**= \<MongoDB password> [Optional]
+
+# Rserve connection
+
+**Rserve.host**= \<Rserver IP>
+
+**Rserve.port**= \<Rserver PORT>
+
+**Rscripts.location**= \<R script location> (Location inside the Rserve container)
+
+# Assessment SI connetion - restful service providing assessment functionality
+
+**assessSI.url**=http://\<AssessSIService IP>:\<AssessSIService PORT>/LD-si_assessment-rest-0.1
+
+# Backlog connection - restful service providing functionality to add a new QualityRequirement in the backlog and get milestones and phases for one project
+
+**backlog.newIssue.url**= \<Backlog Services - New QR> (The LD provides the test service at '/api/createIssueTest')
+
+**backlog.milestones.url**= \<Backlog Service - Milestones list> (The LD provides the test service at '/api/milestonesTest')
+
+**backlog.phases.url**= \<Backlog Service - Phases list> (The LD provides the test service at '/api/phasesTest')
+
+# Pabre connection
+
+**pabre.url**= http://gessi3.cs.upc.edu/pabre-ws
+
+# Show demo content into the app
+
+**demoMode**= false
+
+# Security Shield
+
+**security.enable**= true
+
+**security.api.enable**= true
+
+# Anonymization encryption method
+
+**database.encryption.key**= \<AES encryption key>
+
+**database.encryption.initvector**= \<AES encryption init vector>
+
+**database.encryption.algorithm**= AES/CBC/PKCS5PADDING
+
+# Help menu links
+
+**help.process**= \<Learning Dashboard website>
+
+**help.userguide**= \<User manual in the Learning Dashboard wiki>
+
+**help.support**= \<Issues section of the Learning Dashboard repository>
+
+# About custom information
+
+**about.custom.text**= \<Custom text, that will be shown in the About section>
+
+# Server information
+
+**server.port**= \<Learning Dashboard service PORT>
+
+**server.url**= http://\<Learning Dashboard IP>:\<Learning Dashboard PORT>
+
+# JasperServer connection
+
+**jasperServer.url**= \<Jasper service URL>
+
+**jasperserver.user**= \<Jasper service username>
+
+**jasperserver.password**= \<Jasper service password>
+
+# Schedule and config of qr-eval execution
+
+**cron.expression**= \<Cron expression> (Specifying when Quality Model evaluation must be done. E.g. '0 0 2 * * ?', which is every day at 2 a.m.)
+
+**projects.dir**= \<Projects folder path>

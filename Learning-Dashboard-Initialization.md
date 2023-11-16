@@ -3,7 +3,7 @@
 
 ***
 
-Strategic Dashboard allows to define user profiles to customise the available data to be shown to the user. When the strategic dashboard starts, the user should select the profile and the project to visualise its assessment. By default, the user can see all available projects in the system and there is no profile selected ("Without profile"). 
+The Learning Dashboard allows to define user profiles to customise the available data to be shown to the user. When the dashboard starts, the user should select the profile and the project to visualise its assessment. By default, the user can see all available projects in the system and there is no profile selected ("Without profile"). 
 
 Project can be changed using the **Project Selector** at the left-top corner of the **Assessment area** (see [Strategic Dashboard Layout](https://github.com/q-rapids/qrapids-dashboard/wiki/Strategic-Dashboard-Layout)). The user should use the button next to the **Project Selector** to change the profile.
 

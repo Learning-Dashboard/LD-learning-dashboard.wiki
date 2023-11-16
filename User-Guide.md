@@ -15,7 +15,7 @@
 &nbsp;&nbsp;&nbsp;3.2 [[Simulation from Metrics to Strategic Indicators]]<br>
 &nbsp;&nbsp;&nbsp;3.3 [[Simulation from Quality Requirements to Strategic Indicators]]<br>
 &nbsp;4. [[Quality Requirements Generation]]<br>
-&nbsp;&nbsp;&nbsp;4.1 [[Quality Alerts]]<br>
+&nbsp;&nbsp;&nbsp;4.1 [[Alerts]]<br>
 &nbsp;&nbsp;&nbsp;4.2 [[Quality Requirements]]<br>
 &nbsp;&nbsp;&nbsp;4.3 [[Decisions]]<br>
 &nbsp;5. [[Product Portfolio Quality Assessment Visualization]]<br>

@@ -3,7 +3,7 @@
 
 ***
 
-The assessment features allow the user to inspect the result of the current and past status of the project assessments. In order to include role-dependents views, the contextual menu includes six different data views: **Strategic Indicators**, **Detailed Strategic Indicators**, **Factors**, **Detailed Factors**, **Metrics**, and **Quality Model**. These views are complemnted with and an additional link to Kibana Dashboards (Raw Data). These views allow the user to inspect different level of abstraction that could be more adequate to his/her role.
+The assessment features allow the user to inspect the result of the current and past status of the project assessments. In order to include role-dependents views, the contextual menu includes six different data views: **Strategic Indicators**, **Detailed Strategic Indicators**, **Factors**, **Detailed Factors**, **Metrics**, and **Quality Model**. These views allow the user to inspect different level of abstraction that could be more adequate to their role.
 
 <img src="images/logos/youtube_social_icon_red.png" width="20" 
  alt="YouTube"> [Project Assessment Video Tutorial](https://www.youtube.com/watch?v=zKxr-FLfG_k)
@@ -22,12 +22,13 @@ In order to inspect the current project status, the dashboard provide the “Cur
 # Strategic Indicators
 ![Strategic Indicators Data View - Current & Graphical](https://github.com/q-rapids/qrapids-dashboard/wiki/images/screenshots/si_current_graphical.png)
 
-If there is information about the assessed project milestones, a note informs about the remaining time for the next milestone (yellow area at the top right corner) of the assessment area.
+The dashboard informs if there has been some issue during the strategic indicator computation. A warning sign appear bellow the strategic indicator informing about the following situations:
 
-The dashboard also inform if there has been some issue during the strategic indicator computation. A warning sign appear bellow the strategic indicator informing about the following situations:
-* When the strategic indicator is outdated: the assessment date (day when the SI was computed) is before yesterday
-* When the factors assessment is outdated: the factors' assessment date is before the strategic indicators' assessment date
-* When some factors were missing
+* When the strategic indicator is outdated: the assessment date (day when the SI was computed) is before yesterday.
+
+* When the factors assessment is outdated: the factors' assessment date is before the strategic indicators' assessment date.
+
+* When some factors were missing.
 
 The warning reasons are shown when the user locate the mouse over the warning sign (tool-tip) and they are informed in the textual view.
 

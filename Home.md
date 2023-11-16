@@ -24,11 +24,11 @@ In the Learning Dashboard Wiki you can find different kinds of documentation acc
     <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/team_configuration.png" width="50"><br>System Admin</th> 
     <td>
 <ul>
-<li>[[How to deploy the Strategic Dashboard]]</li>
+<li>[[How to deploy the Learning Dashboard]]</li>
 <li>[[Components Version]]</li>
 <li>[[Configuration File]]</li>
 <li>[[qrapids-backlog Services]]</li>
-<li>[[Elasticsearch Indexes]]</li>
+<li>[[MongoDB Collections]]</li>
 </ul>
 </td>
 <td align="center">
@@ -53,11 +53,11 @@ In the Learning Dashboard Wiki you can find different kinds of documentation acc
 <ul>
 <li>[[Development Guidelines]]</li>
 <li>[[Strategic Dashboard Architecture]]</li>
-<li>[[How to deploy the Strategic Dashboard]]</li>
+<li>[[How to deploy the Learning Dashboard]]</li>
 <li>[[Components Version]]</li>
 <li>[[Configuration File]]</li>
 <li>[[qrapids-backlog Services]]</li>
-<li>[[Elasticsearch Indexes]]</li>
+<li>[[MongoDB Collections]]</li>
 <li><a href="https://learning-dashboard.github.io/LD-learning-dashboard/">Learning Dashboard RESTful API</a></li>
 </td>
 <td align="center">

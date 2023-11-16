@@ -11,7 +11,7 @@ The contextual menu shows the **Metrics** option, which shows the view that enab
 
 First, the user needs to select the project on the left side of the view, the metrics already created for that project will be listed below in table format. 
 
-She/he can specify minimum acceptable value for the quality factor (threshold related with _Quality Alerts_ functionality) for each metric. There is also the posibility of associate metric with an external website, specifing its url in corresponding column. 
+They can specify minimum acceptable value for the quality factor (threshold related with _Alerts_ functionality) for each metric. There is also the posibility of associate metric with an external website, specifing its url in corresponding column. 
 
 Finally the user must click on the **Save Metric** button in order to save the changes in the system.
 
