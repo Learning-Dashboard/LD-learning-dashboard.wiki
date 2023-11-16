@@ -58,7 +58,7 @@ In order to install the dashboard, you need to have the following files:
 `install_version("prophet", version="1.0")`<br>
 `install_version("Rserve", version="1.8-11")`<br>
 `install_version("mongolite", version="2.7.2")`<br>
-    1. If you deployed the .R script file (GPL version) from [LD-forecast-RScript](https://github.com/learning-dashboard/LS-forecast-RScript) repository:<br>
+    1. If you deployed the .R script file (GPL version) from [LD-forecast-RScript](https://github.com/learning-dashboard/LD-forecast-RScript) repository:<br>
 `install.packages("devtools")`<br>
 `library(devtools)`<br>
 `install_version("forecast", version="8.21")`<br>
