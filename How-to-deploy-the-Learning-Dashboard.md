@@ -33,7 +33,7 @@ The data is ingested and analysed by the following components
 * Data Analysis component ([LD-eval](https://github.com/learning-dashboard/LD-eval))
 
 # Deployment Steps
-The instructions included in this deployment guidelines explain how to deploy the dashboard using all the needed war files. The needed war files can be found in the installation package included in the [Learning Dashboard releases](https://github.com/learning-dashboard/LD-learning-dashboard/releases) or you can generate them by yourself following the [How to make your own Learning Dashboard deployment](https://github.com/q-rapids/qrapids-dashboard/wiki/How-to-make-your-own-Learning-Dashboard-deployment).
+The instructions included in this deployment guidelines explain how to deploy the dashboard using all the needed war files. The needed war files can be found in the installation package included in the [Learning Dashboard releases](https://github.com/learning-dashboard/LD-learning-dashboard/releases) or you can generate them by yourself following the [How to make your own Learning Dashboard deployment](https://github.com/learning-dashboard/LD-learning-dashboard/wiki/How-to-make-your-own-Learning-Dashboard-deployment).
 
 In order to install the dashboard, you need to have the following files:
 * **LD-learning-dashboard.war**
@@ -58,7 +58,7 @@ In order to install the dashboard, you need to have the following files:
 `install_version("prophet", version="1.0")`<br>
 `install_version("Rserve", version="1.8-11")`<br>
 `install_version("mongolite", version="2.7.2")`<br>
-    1. If you deployed the .R script file (GPL version) from [qrapids-forecast-R_script](https://github.com/q-rapids/qrapids-forecast-R_script) repository:<br>
+    1. If you deployed the .R script file (GPL version) from [LD-forecast-RScript](https://github.com/learning-dashboard/LS-forecast-RScript) repository:<br>
 `install.packages("devtools")`<br>
 `library(devtools)`<br>
 `install_version("forecast", version="8.21")`<br>
