@@ -1,5 +1,5 @@
 :rewind: [[User Guide]] >> 3.2. Simulation from Metrics to Strategic Indicators <br>
-:arrow_backward: 3.1. [[Simulation from Factors to Strategic Indicators]]  | 3.3. [[Simulation from Quality Requirements to Strategic Indicators]]:arrow_forward:
+:arrow_backward: 3.1. [[Simulation from Factors to Strategic Indicators]]  | 4. [[Alerts]]:arrow_forward:
 
 ***
 
