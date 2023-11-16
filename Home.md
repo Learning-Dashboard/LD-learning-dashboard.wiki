@@ -27,7 +27,6 @@ In the Learning Dashboard Wiki you can find different kinds of documentation acc
 <li>[[How to deploy the Learning Dashboard]]</li>
 <li>[[Components Version]]</li>
 <li>[[Configuration File]]</li>
-<li>[[qrapids-backlog Services]]</li>
 <li>[[MongoDB Collections]]</li>
 </ul>
 </td>
@@ -52,11 +51,10 @@ In the Learning Dashboard Wiki you can find different kinds of documentation acc
     <td>
 <ul>
 <li>[[Development Guidelines]]</li>
-<li>[[Strategic Dashboard Architecture]]</li>
+<li>[[Learning Dashboard Architecture]]</li>
 <li>[[How to deploy the Learning Dashboard]]</li>
 <li>[[Components Version]]</li>
 <li>[[Configuration File]]</li>
-<li>[[qrapids-backlog Services]]</li>
 <li>[[MongoDB Collections]]</li>
 <li><a href="https://learning-dashboard.github.io/LD-learning-dashboard/">Learning Dashboard RESTful API</a></li>
 </td>
