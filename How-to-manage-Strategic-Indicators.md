@@ -1,5 +1,5 @@
-:rewind: [[User Guide]] >> 7. Configuration >> 7.1 How to manage Strategic Indicators <br>
-:arrow_backward: 6. [[Reporting]] | 7.2 [[How to manage Quality Factors]] :arrow_forward:
+:rewind: [[User Guide]] >> 5. Configuration >> 5.1 How to manage Strategic Indicators <br>
+:arrow_backward: 4. [[Alerts]] | 5.2 [[How to manage Quality Factors]] :arrow_forward:
 
 ***
 
