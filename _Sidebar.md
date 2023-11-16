@@ -7,17 +7,15 @@
 * [[How to deploy the Learning Dashboard]]<br>
 * [[Components Version]]
 * [[Configuration File]]<br>
-* [[qrapids-backlog Services]]<br>
-* [[Elasticsearch Indexes]] <br>
+* [[MongoDB Collections]] <br>
 
 ### Quality Modelers
 * [[How to manage Strategic Indicators]]
 
 ### Developers
 * [[Development Guidelines]]
-* [[Strategic Dashboard Architecture]] <br>
+* [[Learning Dashboard Architecture]] <br>
 * [[How to deploy the Learning Dashboard]]<br>
 * [[Components Version]]
 * [[Configuration File]]<br>
-* [[qrapids-backlog Services]]<br>
-* [[Elasticsearch Indexes]] <br>
+* [[MongoDB Collections]] <br>
