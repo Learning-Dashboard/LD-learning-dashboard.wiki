@@ -1,5 +1,5 @@
 :rewind: [[User Guide]] >> Strategic Dashboard Layout <br>
-[[Strategic Dashboard Initialization]]:arrow_forward:
+[[Learning Dashboard Initialization]]:arrow_forward:
 
 ***
 
