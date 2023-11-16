@@ -1,5 +1,5 @@
-:rewind: [[User Guide]] >> 7. Configuration >> 7.3 How to manage Metrics <br>
-:arrow_backward: 7.2. [[How to manage Quality Factors]] | 7.4 [[How to manage Products portfolio]] :arrow_forward:
+:rewind: [[User Guide]] >> 5. Configuration >> 5.3 How to manage Metrics <br>
+:arrow_backward: 5.2. [[How to manage Quality Factors]] | 5.4 [[How to manage Products portfolio]] :arrow_forward:
 
 ***
 
