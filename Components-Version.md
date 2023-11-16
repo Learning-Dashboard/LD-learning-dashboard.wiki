@@ -141,7 +141,7 @@ The last version of the Learning Dashboard application is available at https://g
     <td>Java JDK, Gradle, Rserve, REngine</td>
     <td>
       <a href="https://github.com/learning-dashboard/LD-forecast">https://github.com/learning-dashboard/LD-forecast</a>
-      <br/></br>
+      <br/><br/>
       <a href="https://github.com/learning-dashboard/LD-forecast-rest">https://github.com/learning-dashboard/LD-forecast-rest</a>
     </td>
   </tr>
